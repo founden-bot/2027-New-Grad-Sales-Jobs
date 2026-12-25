@@ -13,7 +13,7 @@ Read from the companies' own careers pages. [Colorado on SalesJobs.Now](https://
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-92f752b29a5b?utm_source=github&utm_medium=new-grad-sales-list) | Denver, CO |  | Dec 17 |
+| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-92f752b29a5b?utm_source=github&utm_medium=new-grad-sales-list) | Denver, CO | $55,000/yr | Dec 17 |
 | Rexel | [2027 Sales & Operations Development Program (Starting June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-starting-june-2027-58454c6011cd?utm_source=github&utm_medium=new-grad-sales-list) | Denver, CO | $26.44–$30/hr | Dec 11 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-4330ab0e7905?utm_source=github&utm_medium=new-grad-sales-list) | Loveland, CO | $53,000/yr | Dec 10 |
 | Johnson Controls | [BEST Technical Sales Trainee - HVAC Controls- Colorado Springs, CO](https://salesjobs.now/jobs/best-technical-sales-trainee-hvac-controls-colorado-springs-co-c78eaca0b378?utm_source=github&utm_medium=new-grad-sales-list) | Colorado Springs, CO | $98,600/yr | Dec 10 |

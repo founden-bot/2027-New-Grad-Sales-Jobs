@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in North Carolina (2027)"
-description: "39 open new grad sales jobs and training programs in North Carolina, at Kemper, Mutual of Omaha Mortgage, Sherwin-Williams and others. Updated every day."
+description: "38 open new grad sales jobs and training programs in North Carolina, at Kemper, Mutual of Omaha Mortgage, Sherwin-Williams and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in North Carolina (2027)
 
-**39 open at 21 companies, newest first. Updated Dec 25, 2026.**
+**38 open at 21 companies, newest first. Updated Dec 25, 2026.**
 
 Read from the companies' own careers pages. [North Carolina on SalesJobs.Now](https://salesjobs.now/programs?state=north-carolina&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -19,7 +19,7 @@ Read from the companies' own careers pages. [North Carolina on SalesJobs.Now](ht
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-96866d74a1b0?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Dec 14 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-977847470a38?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC |  | Dec 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-b185d35aa5ee?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC |  | Dec 11 |
-| Coca-Cola Consolidated | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-7d7b2e8c3c15?utm_source=github&utm_medium=new-grad-sales-list) | Greensboro, NC | $203/hr | Dec 11 |
+| Coca-Cola Consolidated | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-7d7b2e8c3c15?utm_source=github&utm_medium=new-grad-sales-list) | Greensboro, NC | $203/day | Dec 11 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-04d0fdce4987?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Dec 9 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-0ad1539dd5e5?utm_source=github&utm_medium=new-grad-sales-list) | Kinston, NC |  | Dec 9 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-fdce03925dca?utm_source=github&utm_medium=new-grad-sales-list) | Goldsboro, NC |  | Dec 9 |
@@ -30,7 +30,6 @@ Read from the companies' own careers pages. [North Carolina on SalesJobs.Now](ht
 | Mills Auto Group | [Sales Associate / Finance Trainee](https://salesjobs.now/jobs/sales-associate-finance-trainee-0a61c8373d31?utm_source=github&utm_medium=new-grad-sales-list) | Smithfield, NC |  | Nov 17 |
 | Lenovo | [Lenovo Accelerated Sales Rotational Program Associate (LASR) US Full-time](https://salesjobs.now/jobs/lenovo-accelerated-sales-rotational-program-associate-lasr-us-full-time-43b80597306a?utm_source=github&utm_medium=new-grad-sales-list) | Morrisville, NC |  | Nov 17 |
 | Builders FirstSource | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-562dd857e721?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Nov 12 |
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/?job=9653ace4-a91e-4971-94f3-b79654683fc5&utm_source=github&utm_medium=new-grad-sales-list) | Wilmington, NC |  | Nov 10 |
 | Drees Homes | [New Home Sales Trainee](https://salesjobs.now/jobs/new-home-sales-trainee-eaaaf63c803b?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Nov 10 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-8201d865a7e6?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Nov 7 |
 | US Foods | [Sales Pathway Program 2027 - Norfolk/Chesapeake, Virginia](https://salesjobs.now/jobs/sales-pathway-program-2027-norfolk-chesapeake-virginia-864c294e8155?utm_source=github&utm_medium=new-grad-sales-list) | Zebulon, NC | $55,000–$95,000/yr | Nov 5 |

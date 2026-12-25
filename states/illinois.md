@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Illinois (2027)"
-description: "57 open new grad sales jobs and training programs in Illinois, at Enterprise Mobility, Sherwin-Williams, JX Enterprises and others. Updated every day."
+description: "56 open new grad sales jobs and training programs in Illinois, at Enterprise Mobility, Sherwin-Williams, JX Enterprises and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Illinois (2027)
 
-**57 open at 21 companies, newest first. Updated Dec 25, 2026.**
+**56 open at 21 companies, newest first. Updated Dec 25, 2026.**
 
 Read from the companies' own careers pages. [Illinois on SalesJobs.Now](https://salesjobs.now/programs?state=illinois&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -20,11 +20,11 @@ Read from the companies' own careers pages. [Illinois on SalesJobs.Now](https://
 | Sysco | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-494a12963564?utm_source=github&utm_medium=new-grad-sales-list) | Greco, IL | $48,600–$81,000/yr | Dec 10 |
 | Salesforce | [Sales Development Representative, Nonprofit (Early Career)](https://salesjobs.now/jobs/sales-development-representative-nonprofit-early-career-826dbb93d1ff?utm_source=github&utm_medium=new-grad-sales-list) | Chicago, IL | $56,850–$76,125/yr | Dec 9 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-75fe1d9d6fd4?utm_source=github&utm_medium=new-grad-sales-list) | Arlington Heights, IL |  | Dec 1 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-10211cd6a0e9?utm_source=github&utm_medium=new-grad-sales-list) | Bloomington, IL | $25/hr | Nov 26 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-87949c11a6d0?utm_source=github&utm_medium=new-grad-sales-list) | Elmhurst, IL | $27/hr | Nov 26 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-97810ca974b1?utm_source=github&utm_medium=new-grad-sales-list) | Wadsworth, IL | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-10211cd6a0e9?utm_source=github&utm_medium=new-grad-sales-list) | Bloomington, IL | $25/hr | Nov 25 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-72e75790a5be?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL | $27/hr | Nov 25 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-87949c11a6d0?utm_source=github&utm_medium=new-grad-sales-list) | Elmhurst, IL | $27/hr | Nov 25 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-5537a41ef38b?utm_source=github&utm_medium=new-grad-sales-list) | Rockford, IL | $25/hr | Nov 25 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-97810ca974b1?utm_source=github&utm_medium=new-grad-sales-list) | Wadsworth, IL | $25/hr | Nov 25 |
 | Salesforce | [Business Development Associate, Early Career](https://salesjobs.now/jobs/business-development-associate-early-career-4353178bc800?utm_source=github&utm_medium=new-grad-sales-list) | Chicago, IL | $69,500/yr | Nov 20 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-1cbcc11b2549?utm_source=github&utm_medium=new-grad-sales-list) | Rockford, IL | $25/hr | Nov 20 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-2be40ed37a6e?utm_source=github&utm_medium=new-grad-sales-list) | Arlington Heights, IL |  | Nov 18 |
@@ -32,7 +32,6 @@ Read from the companies' own careers pages. [Illinois on SalesJobs.Now](https://
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-5411c5aa52ce?utm_source=github&utm_medium=new-grad-sales-list) | Rockford, IL | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-a6e5ee676184?utm_source=github&utm_medium=new-grad-sales-list) | Springfield, IL | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-a79cb9320241?utm_source=github&utm_medium=new-grad-sales-list) | Peoria, IL | $100,000/yr | Nov 17 |
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/?job=1a171b6b-56d6-4ed5-a48e-6f34701acb52&utm_source=github&utm_medium=new-grad-sales-list) | Bedford Park, IL | $25/hr | Nov 13 |
 | Enterprise Mobility | [Sales Management Trainee - Springfield, IL](https://salesjobs.now/jobs/sales-management-trainee-springfield-il-ab29a6980a19?utm_source=github&utm_medium=new-grad-sales-list) | Illinois | $49,202.40/yr | Nov 10 |
 | Enterprise Mobility | [Sales Management Trainee - Rockford, IL](https://salesjobs.now/jobs/sales-management-trainee-rockford-il-9c14354a124a?utm_source=github&utm_medium=new-grad-sales-list) | Illinois | $49,202.40/yr | Nov 10 |
 | Enterprise Mobility | [Sales Management Trainee - Peoria, IL](https://salesjobs.now/jobs/sales-management-trainee-peoria-il-ecc653727091?utm_source=github&utm_medium=new-grad-sales-list) | Illinois | $49,202.40/yr | Nov 10 |

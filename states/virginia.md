@@ -14,9 +14,9 @@ Read from the companies' own careers pages. [Virginia on SalesJobs.Now](https://
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Rexel | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-da156801b8e6?utm_source=github&utm_medium=new-grad-sales-list) | Richmond, VA |  | Dec 23 |
-| Coca-Cola Consolidated | [Trainee Route Sales](https://salesjobs.now/jobs/trainee-route-sales-56ea38e69877?utm_source=github&utm_medium=new-grad-sales-list) | Staunton, VA | $179–$180.72/hr | Dec 17 |
+| Coca-Cola Consolidated | [Trainee Route Sales](https://salesjobs.now/jobs/trainee-route-sales-56ea38e69877?utm_source=github&utm_medium=new-grad-sales-list) | Staunton, VA |  | Dec 17 |
 | Terminix | [100713D - Sales Trainee Resi](https://salesjobs.now/jobs/100713d-sales-trainee-resi-2c0f44aa3b26?utm_source=github&utm_medium=new-grad-sales-list) | Manassas, VA |  | Dec 15 |
-| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-23963a174713?utm_source=github&utm_medium=new-grad-sales-list) | Harrisonburg, VA |  | Dec 15 |
+| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-23963a174713?utm_source=github&utm_medium=new-grad-sales-list) | Harrisonburg, VA | $55,000/yr | Dec 15 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-07832fbd9e53?utm_source=github&utm_medium=new-grad-sales-list) | Richmond, VA | $27/hr | Dec 15 |
 | Sherwin-Williams | [2027 Management & Sales Training Program- Roanoke](https://salesjobs.now/jobs/2027-management-sales-training-program-roanoke-68734721c6c6?utm_source=github&utm_medium=new-grad-sales-list) | Roanoke, VA and 3 more places |  | Dec 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-bdf93ff3d82d?utm_source=github&utm_medium=new-grad-sales-list) | Norfolk, VA |  | Dec 3 |

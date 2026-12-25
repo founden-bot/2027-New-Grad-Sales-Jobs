@@ -15,7 +15,7 @@ Read from the companies' own careers pages. [Arkansas on SalesJobs.Now](https://
 |---|---|---|---|---|
 | Sherwin-Williams | [2027 Management & Sales Training Program - Texarkana](https://salesjobs.now/jobs/2027-management-sales-training-program-texarkana-448627f5d609?utm_source=github&utm_medium=new-grad-sales-list) | Bossier City, LA and 7 more places |  | Dec 14 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Springfield District)](https://salesjobs.now/jobs/2027-management-sales-training-program-springfield-district-fcf31406c8e0?utm_source=github&utm_medium=new-grad-sales-list) | Springfield, MO and 4 more places |  | Dec 7 |
-| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-e9843f38ce50?utm_source=github&utm_medium=new-grad-sales-list) | Little Rock, AR |  | Dec 4 |
+| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-e9843f38ce50?utm_source=github&utm_medium=new-grad-sales-list) | Little Rock, AR | $55,000/yr | Dec 4 |
 | Enterprise Mobility | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-85b1055b3491?utm_source=github&utm_medium=new-grad-sales-list) | Arkansas | $47,500–$55,547/yr | Nov 10 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Arkansas District)](https://salesjobs.now/jobs/2027-management-sales-training-program-arkansas-district-e8a25b49dfe3?utm_source=github&utm_medium=new-grad-sales-list) | Little Rock, AR and 2 more places |  | Oct 23 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-b1aed0d5e2c9?utm_source=github&utm_medium=new-grad-sales-list) | El Dorado, AR |  | Oct 9 |

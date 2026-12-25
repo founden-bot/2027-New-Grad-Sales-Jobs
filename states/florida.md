@@ -13,14 +13,14 @@ Read from the companies' own careers pages. [Florida on SalesJobs.Now](https://s
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-8e43bee67f45?utm_source=github&utm_medium=new-grad-sales-list) | Melbourne, FL |  | Dec 21 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-0429f3ac6219?utm_source=github&utm_medium=new-grad-sales-list) | Jupiter, FL and 2 more places |  | Dec 21 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-28a9f52545d4?utm_source=github&utm_medium=new-grad-sales-list) | Lake Worth, FL and 2 more places |  | Dec 21 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-76f5f362150f?utm_source=github&utm_medium=new-grad-sales-list) | Port Saint Lucie, FL |  | Dec 21 |
-| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-8e43bee67f45?utm_source=github&utm_medium=new-grad-sales-list) | Melbourne, FL |  | Dec 21 |
 | Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-3c8df47673e0?utm_source=github&utm_medium=new-grad-sales-list) | Tallahassee, FL |  | Dec 18 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-e35788c692e7?utm_source=github&utm_medium=new-grad-sales-list) | Cape Coral, FL |  | Dec 17 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-e7e4a277e507?utm_source=github&utm_medium=new-grad-sales-list) | Jacksonville, FL |  | Dec 17 |
-| Trane Technologies | [Technical Sales Associate Development Program - Services](https://salesjobs.now/jobs/technical-sales-associate-development-program-services-457b48902194?utm_source=github&utm_medium=new-grad-sales-list) | Miramar, FL |  | Dec 14 |
+| Trane Technologies | [Technical Sales Associate Development Program - Services](https://salesjobs.now/jobs/technical-sales-associate-development-program-services-457b48902194?utm_source=github&utm_medium=new-grad-sales-list) | Miramar, FL | $73,000/yr OTE | Dec 14 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-58e685863b99?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL |  | Dec 11 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-0c0b21103778?utm_source=github&utm_medium=new-grad-sales-list) | Fort Myers, FL | $25.00/hr | Dec 11 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-1ddd38f229ba?utm_source=github&utm_medium=new-grad-sales-list) | Ft Myers, FL |  | Dec 10 |

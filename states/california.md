@@ -5,7 +5,7 @@ description: "72 open new grad sales jobs and training programs in California, a
 
 # New grad sales jobs and training programs in California (2027)
 
-**72 open at 29 companies, newest first. Updated Dec 25, 2026.**
+**72 open at 28 companies, newest first. Updated Dec 25, 2026.**
 
 Read from the companies' own careers pages. [California on SalesJobs.Now](https://salesjobs.now/programs?state=california&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,7 +13,7 @@ Read from the companies' own careers pages. [California on SalesJobs.Now](https:
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Flexport | [Rotational Development Program](https://salesjobs.now/?job=6ba79c9d-e52f-49c8-b245-e4df825db8f2&utm_source=github&utm_medium=new-grad-sales-list) | San Francisco, CA | $78,000/yr | Dec 23 |
+| Tencent | [Tencent Cloud Sales Trainee](https://salesjobs.now/jobs/tencent-cloud-sales-trainee-2c9b943bedd0?utm_source=github&utm_medium=new-grad-sales-list) | California-Palo Alto, CA | $79,800.00–$97,700.00/yr | Dec 24 |
 | Patsnap | [Sales Development Representative (Life Science Graduates)](https://salesjobs.now/jobs/sales-development-representative-life-science-graduates-6c4fd5105d00?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $72,384/yr | Dec 22 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-3786b4eb6da3?utm_source=github&utm_medium=new-grad-sales-list) | Los Angeles, CA | $21.62–$23.96/hr | Dec 18 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-8dd87e0d4319?utm_source=github&utm_medium=new-grad-sales-list) | Laguna Hills, CA | $50,000–$60,000/yr | Dec 18 |

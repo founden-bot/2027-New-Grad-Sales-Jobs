@@ -13,10 +13,10 @@ Read from its own careers page. [Sherwin-Williams on SalesJobs.Now](https://sale
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-8e43bee67f45?utm_source=github&utm_medium=new-grad-sales-list) | Melbourne, FL |  | Dec 21 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-0429f3ac6219?utm_source=github&utm_medium=new-grad-sales-list) | Jupiter, FL and 2 more places |  | Dec 21 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-28a9f52545d4?utm_source=github&utm_medium=new-grad-sales-list) | Lake Worth, FL and 2 more places |  | Dec 21 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-76f5f362150f?utm_source=github&utm_medium=new-grad-sales-list) | Port Saint Lucie, FL |  | Dec 21 |
-| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-8e43bee67f45?utm_source=github&utm_medium=new-grad-sales-list) | Melbourne, FL |  | Dec 21 |
 | Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-3c8df47673e0?utm_source=github&utm_medium=new-grad-sales-list) | Tallahassee, FL |  | Dec 18 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-e35788c692e7?utm_source=github&utm_medium=new-grad-sales-list) | Cape Coral, FL |  | Dec 17 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-e7e4a277e507?utm_source=github&utm_medium=new-grad-sales-list) | Jacksonville, FL |  | Dec 17 |

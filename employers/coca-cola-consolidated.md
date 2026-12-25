@@ -13,10 +13,10 @@ Read from its own careers page. [Coca-Cola Consolidated on SalesJobs.Now](https:
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Coca-Cola Consolidated | [Trainee Delivery Route Sales](https://salesjobs.now/jobs/trainee-delivery-route-sales-0b617fcfb788?utm_source=github&utm_medium=new-grad-sales-list) | Louisville, KY | $112–$140/hr | Dec 18 |
-| Coca-Cola Consolidated | [Trainee Route Sales](https://salesjobs.now/jobs/trainee-route-sales-56ea38e69877?utm_source=github&utm_medium=new-grad-sales-list) | Staunton, VA | $179–$180.72/hr | Dec 17 |
-| Coca-Cola Consolidated | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-7d7b2e8c3c15?utm_source=github&utm_medium=new-grad-sales-list) | Greensboro, NC | $203/hr | Dec 11 |
-| Coca-Cola Consolidated | [Trainee Route Sales](https://salesjobs.now/jobs/trainee-route-sales-454fecf9595b?utm_source=github&utm_medium=new-grad-sales-list) | Hagerstown, MD | $192–$193.36/hr | Dec 9 |
-| Coca-Cola Consolidated | [Trainee Driver Route Sales](https://salesjobs.now/jobs/trainee-driver-route-sales-ead2ba25f449?utm_source=github&utm_medium=new-grad-sales-list) | Johnson City, TN | $168.07/hr | Nov 18 |
-| Coca-Cola Consolidated | [Driver Trainee Route Sales](https://salesjobs.now/jobs/driver-trainee-route-sales-2146f2e7a3d7?utm_source=github&utm_medium=new-grad-sales-list) | Cookeville, TN | $112–$140/hr | Nov 17 |
-| Coca-Cola Consolidated | [Driver Trainee Route Sales](https://salesjobs.now/jobs/driver-trainee-route-sales-24a5cf0a5ecd?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, TN | $112–$140/hr | Nov 17 |
+| Coca-Cola Consolidated | [Trainee Delivery Route Sales](https://salesjobs.now/jobs/trainee-delivery-route-sales-0b617fcfb788?utm_source=github&utm_medium=new-grad-sales-list) | Louisville, KY | $112–$140/day | Dec 18 |
+| Coca-Cola Consolidated | [Trainee Route Sales](https://salesjobs.now/jobs/trainee-route-sales-56ea38e69877?utm_source=github&utm_medium=new-grad-sales-list) | Staunton, VA |  | Dec 17 |
+| Coca-Cola Consolidated | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-7d7b2e8c3c15?utm_source=github&utm_medium=new-grad-sales-list) | Greensboro, NC | $203/day | Dec 11 |
+| Coca-Cola Consolidated | [Trainee Route Sales](https://salesjobs.now/jobs/trainee-route-sales-454fecf9595b?utm_source=github&utm_medium=new-grad-sales-list) | Hagerstown, MD |  | Dec 9 |
+| Coca-Cola Consolidated | [Trainee Driver Route Sales](https://salesjobs.now/jobs/trainee-driver-route-sales-ead2ba25f449?utm_source=github&utm_medium=new-grad-sales-list) | Johnson City, TN | $168.07/day | Nov 18 |
+| Coca-Cola Consolidated | [Driver Trainee Route Sales](https://salesjobs.now/jobs/driver-trainee-route-sales-2146f2e7a3d7?utm_source=github&utm_medium=new-grad-sales-list) | Cookeville, TN | $112–$140/day | Nov 17 |
+| Coca-Cola Consolidated | [Driver Trainee Route Sales](https://salesjobs.now/jobs/driver-trainee-route-sales-24a5cf0a5ecd?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, TN | $112–$140/day | Nov 17 |

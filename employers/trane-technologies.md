@@ -13,8 +13,8 @@ Read from its own careers page. [Trane Technologies on SalesJobs.Now](https://sa
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Trane Technologies | [Technical Sales Associate Development Program - Services](https://salesjobs.now/jobs/technical-sales-associate-development-program-services-457b48902194?utm_source=github&utm_medium=new-grad-sales-list) | Miramar, FL |  | Dec 14 |
-| Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-40b52afa45ed?utm_source=github&utm_medium=new-grad-sales-list) | Long Island City, NY |  | Nov 7 |
+| Trane Technologies | [Technical Sales Associate Development Program - Services](https://salesjobs.now/jobs/technical-sales-associate-development-program-services-457b48902194?utm_source=github&utm_medium=new-grad-sales-list) | Miramar, FL | $73,000/yr OTE | Dec 14 |
+| Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-40b52afa45ed?utm_source=github&utm_medium=new-grad-sales-list) | Long Island City, NY | $61,300–$140,900/yr OTE | Nov 7 |
 | Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-001441eb3335?utm_source=github&utm_medium=new-grad-sales-list) | King Of Prussia, PA | $78,840/yr | Sep 25 |
 | Trane Technologies | [Technical Sales Associate Development Program - Services](https://salesjobs.now/jobs/technical-sales-associate-development-program-services-2c5c3787cf87?utm_source=github&utm_medium=new-grad-sales-list) | Cincinnati, OH | $73,000/yr | Sep 9 |
 | Trane Technologies | [Technical Sales Associate Development Program - Services](https://salesjobs.now/jobs/technical-sales-associate-development-program-services-4899a1313951?utm_source=github&utm_medium=new-grad-sales-list) | Greenville, SC | $73,000/yr | Aug 31 |

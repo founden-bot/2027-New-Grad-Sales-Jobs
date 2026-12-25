@@ -14,7 +14,7 @@ Read from the companies' own careers pages. [Kentucky on SalesJobs.Now](https://
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-d5660b575be2?utm_source=github&utm_medium=new-grad-sales-list) | Erlanger, KY | $25/hr | Dec 18 |
-| Coca-Cola Consolidated | [Trainee Delivery Route Sales](https://salesjobs.now/jobs/trainee-delivery-route-sales-0b617fcfb788?utm_source=github&utm_medium=new-grad-sales-list) | Louisville, KY | $112–$140/hr | Dec 18 |
+| Coca-Cola Consolidated | [Trainee Delivery Route Sales](https://salesjobs.now/jobs/trainee-delivery-route-sales-0b617fcfb788?utm_source=github&utm_medium=new-grad-sales-list) | Louisville, KY | $112–$140/day | Dec 18 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-15c847c037e4?utm_source=github&utm_medium=new-grad-sales-list) | Louisville, KY | $25/hr | Dec 17 |
 | Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-a9658c9703ce?utm_source=github&utm_medium=new-grad-sales-list) | Charleston, WV and 8 more places |  | Nov 24 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ff261061637f?utm_source=github&utm_medium=new-grad-sales-list) | Bowling Green, KY | $100,000/yr | Nov 17 |

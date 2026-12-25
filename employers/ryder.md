@@ -14,14 +14,14 @@ Read from its own careers page. [Ryder on SalesJobs.Now](https://salesjobs.now/p
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Ryder | [Vehicle Sales Management Trainee - Used Truck Center](https://salesjobs.now/jobs/vehicle-sales-management-trainee-used-truck-center-4d56b89dcc2b?utm_source=github&utm_medium=new-grad-sales-list) | Minneapolis, MN | $26/hr | Dec 18 |
-| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-8db140e0d1ea?utm_source=github&utm_medium=new-grad-sales-list) | Wilmington, DE |  | Dec 17 |
-| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-92f752b29a5b?utm_source=github&utm_medium=new-grad-sales-list) | Denver, CO |  | Dec 17 |
-| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-23963a174713?utm_source=github&utm_medium=new-grad-sales-list) | Harrisonburg, VA |  | Dec 15 |
-| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-99875c5c554d?utm_source=github&utm_medium=new-grad-sales-list) | Ypsilanti, MI |  | Dec 10 |
+| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-8db140e0d1ea?utm_source=github&utm_medium=new-grad-sales-list) | Wilmington, DE | $55,000/yr | Dec 17 |
+| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-92f752b29a5b?utm_source=github&utm_medium=new-grad-sales-list) | Denver, CO | $55,000/yr | Dec 17 |
+| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-23963a174713?utm_source=github&utm_medium=new-grad-sales-list) | Harrisonburg, VA | $55,000/yr | Dec 15 |
+| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-99875c5c554d?utm_source=github&utm_medium=new-grad-sales-list) | Ypsilanti, MI | $55,000/yr | Dec 10 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-cfaccefed9c3?utm_source=github&utm_medium=new-grad-sales-list) | Grapevine, TX | $55,000/yr | Dec 10 |
-| Ryder | [Management Trainee - Rental Sales](https://salesjobs.now/jobs/management-trainee-rental-sales-281e23330af7?utm_source=github&utm_medium=new-grad-sales-list) | Austin, TX |  | Dec 10 |
-| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-6381e93d1d07?utm_source=github&utm_medium=new-grad-sales-list) | Valdosta, GA |  | Dec 8 |
-| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-e9843f38ce50?utm_source=github&utm_medium=new-grad-sales-list) | Little Rock, AR |  | Dec 4 |
+| Ryder | [Management Trainee - Rental Sales](https://salesjobs.now/jobs/management-trainee-rental-sales-281e23330af7?utm_source=github&utm_medium=new-grad-sales-list) | Austin, TX | $55,000/yr | Dec 10 |
+| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-6381e93d1d07?utm_source=github&utm_medium=new-grad-sales-list) | Valdosta, GA | $50,000/yr | Dec 8 |
+| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-e9843f38ce50?utm_source=github&utm_medium=new-grad-sales-list) | Little Rock, AR | $55,000/yr | Dec 4 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-d7f6e40e70d2?utm_source=github&utm_medium=new-grad-sales-list) | Manassas, VA | $52,000/yr | Nov 25 |
 | Ryder | [Vehicles Sales Management Trainee - Used Truck Center](https://salesjobs.now/jobs/vehicles-sales-management-trainee-used-truck-center-8b3f8309bfa8?utm_source=github&utm_medium=new-grad-sales-list) | Salisbury, MA | $25/hr | Nov 16 |
 | Ryder | [Rental Sales Trainee](https://salesjobs.now/jobs/rental-sales-trainee-499bb372cc99?utm_source=github&utm_medium=new-grad-sales-list) | Richmond, VA | $55,000/yr | Nov 11 |

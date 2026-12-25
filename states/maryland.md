@@ -13,7 +13,7 @@ Read from the companies' own careers pages. [Maryland on SalesJobs.Now](https://
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Coca-Cola Consolidated | [Trainee Route Sales](https://salesjobs.now/jobs/trainee-route-sales-454fecf9595b?utm_source=github&utm_medium=new-grad-sales-list) | Hagerstown, MD | $192–$193.36/hr | Dec 9 |
+| Coca-Cola Consolidated | [Trainee Route Sales](https://salesjobs.now/jobs/trainee-route-sales-454fecf9595b?utm_source=github&utm_medium=new-grad-sales-list) | Hagerstown, MD |  | Dec 9 |
 | Sherwin-Williams | [2027 Management & Sales Training Program-DelMar](https://salesjobs.now/jobs/2027-management-sales-training-program-delmar-11e889ebb476?utm_source=github&utm_medium=new-grad-sales-list) | Wilmington, DE and 5 more places |  | Nov 24 |
 | Sherwin-Williams | [2027 Management & Sales Training Program-Baltimore](https://salesjobs.now/jobs/2027-management-sales-training-program-baltimore-319989f1ee96?utm_source=github&utm_medium=new-grad-sales-list) | Baltimore, MD and 6 more places |  | Nov 24 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - DC](https://salesjobs.now/jobs/2027-management-sales-training-program-dc-e86602368958?utm_source=github&utm_medium=new-grad-sales-list) | Washington, DC and 8 more places |  | Nov 23 |
