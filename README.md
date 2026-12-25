@@ -39,7 +39,7 @@ The state pages above hold the rest.
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-653109166c83?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 23 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-58a9d6bef51c?utm_source=github&utm_medium=new-grad-sales-list) | Bensalem, PA |  | Dec 23 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-e3b12023231e?utm_source=github&utm_medium=new-grad-sales-list) | Summerville, GA |  | Dec 23 |
-| Flexport | [Rotational Development Program](https://salesjobs.now/jobs/rotational-development-program-6ba79c9de52f?utm_source=github&utm_medium=new-grad-sales-list) | San Francisco, CA | $78,000/yr | Dec 23 |
+| Flexport | [Rotational Development Program](https://salesjobs.now/?job=6ba79c9d-e52f-49c8-b245-e4df825db8f2&utm_source=github&utm_medium=new-grad-sales-list) | San Francisco, CA | $78,000/yr | Dec 23 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-4f2209b8b027?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Dec 22 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-e51ff1629efd?utm_source=github&utm_medium=new-grad-sales-list) | Waite Park, MN | $25/hr | Dec 22 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-227d4b3f4884?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Dec 22 |
