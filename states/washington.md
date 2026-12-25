@@ -1,0 +1,25 @@
+---
+title: "New grad sales jobs and training programs in Washington (2027)"
+description: "10 open new grad sales jobs and training programs in Washington, at Sherwin-Williams, Allegion, Enterprise Mobility and others. Updated every day."
+---
+
+# New grad sales jobs and training programs in Washington (2027)
+
+**10 open at 7 companies, newest first. Updated Dec 25, 2026.**
+
+Read from the companies' own careers pages. [Washington on SalesJobs.Now](https://salesjobs.now/programs?state=washington&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
+
+[All new grad sales jobs and training programs](../README.md) · [Other states](../README.md#by-state)
+
+| Company | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| Johnson Controls | [BEST Technical Sales Trainee - Security - Seattle, WA](https://salesjobs.now/jobs/best-technical-sales-trainee-security-seattle-wa-de4a77b6516a?utm_source=github&utm_medium=new-grad-sales-list) | Seattle, WA | $91,000/yr | Nov 30 |
+| United Rentals | [Sales Development Program Sales Associate - PHVAC](https://salesjobs.now/jobs/sales-development-program-sales-associate-phvac-1ff51d20634e?utm_source=github&utm_medium=new-grad-sales-list) | Kennewick, WA | $29.05–$41.85/hr | Nov 18 |
+| Enterprise Mobility | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-808a52b6ba66?utm_source=github&utm_medium=new-grad-sales-list) | Washington | $55,000/yr | Nov 10 |
+| Rexel | [2027 Sales & Operations Development Program (Starting June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-starting-june-2027-b09dc311a3a6?utm_source=github&utm_medium=new-grad-sales-list) | Tacoma, WA | $28–$30/hr | Oct 31 |
+| Allegion | [Sales Development Program Consultant](https://salesjobs.now/jobs/sales-development-program-consultant-30b775dd5709?utm_source=github&utm_medium=new-grad-sales-list) | Washington | $60,000–$75,000/yr | Oct 31 |
+| Sherwin-Williams | [Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/management-sales-training-program-floorcovering-0ffbddeea95b?utm_source=github&utm_medium=new-grad-sales-list) | Auburn, WA and 1 more place |  | Oct 29 |
+| RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-29d71b139628?utm_source=github&utm_medium=new-grad-sales-list) | Seattle, WA | $50,000–$60,000/yr | Oct 16 |
+| Sherwin-Williams | [2027 Management & Sales Training Program (Tri-Cities)](https://salesjobs.now/jobs/2027-management-sales-training-program-tri-cities-5c3e7ff24c39?utm_source=github&utm_medium=new-grad-sales-list) | Kennewick, WA and 7 more places |  | Aug 27 |
+| Sherwin-Williams | [2027 Management & Sales Training Program (Spokane)](https://salesjobs.now/jobs/2027-management-sales-training-program-spokane-035329df1db9?utm_source=github&utm_medium=new-grad-sales-list) | Spokane, WA and 4 more places |  | Aug 27 |
+| Sherwin-Williams | [2027 Management & Sales Training Program (Seattle)](https://salesjobs.now/jobs/2027-management-sales-training-program-seattle-da9e6444f411?utm_source=github&utm_medium=new-grad-sales-list) | Seattle, WA and 12 more places |  | Aug 27 |

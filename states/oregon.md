@@ -1,0 +1,25 @@
+---
+title: "New grad sales jobs and training programs in Oregon (2027)"
+description: "10 open new grad sales jobs and training programs in Oregon, at Sherwin-Williams, CarMax, Daikin Applied and others. Updated every day."
+---
+
+# New grad sales jobs and training programs in Oregon (2027)
+
+**10 open at 8 companies, newest first. Updated Dec 25, 2026.**
+
+Read from the companies' own careers pages. [Oregon on SalesJobs.Now](https://salesjobs.now/programs?state=oregon&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
+
+[All new grad sales jobs and training programs](../README.md) · [Other states](../README.md#by-state)
+
+| Company | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-1f1485a60105?utm_source=github&utm_medium=new-grad-sales-list) | Portland, OR | $25.00/hr | Dec 16 |
+| Rexel | [2027 Sales & Operations Development Program (Starting June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-starting-june-2027-735bea3e4c90?utm_source=github&utm_medium=new-grad-sales-list) | Portland, OR |  | Dec 8 |
+| Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-cdc4089e0d5a?utm_source=github&utm_medium=new-grad-sales-list) | Eugene, OR | $21.00/hr | Nov 12 |
+| Enterprise Mobility | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-6b9f48d1fa13?utm_source=github&utm_medium=new-grad-sales-list) | Oregon | $55,007/yr | Nov 10 |
+| Daikin Applied | [Ignite Sales Development Program - Portland, OR - July 2027](https://salesjobs.now/jobs/ignite-sales-development-program-portland-or-july-2027-6b275e06ebf6?utm_source=github&utm_medium=new-grad-sales-list) | Portland, OR | $34/hr | Nov 3 |
+| CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-8e607169b629?utm_source=github&utm_medium=new-grad-sales-list) | Beaverton, OR | $65,000/yr | Sep 4 |
+| Trane Technologies | [Technical Sales Associate Development Program - Controls](https://salesjobs.now/jobs/technical-sales-associate-development-program-controls-3cb5f6592624?utm_source=github&utm_medium=new-grad-sales-list) | Portland, OR | $78,840/yr | Aug 31 |
+| Sherwin-Williams | [2027 Management & Sales Training Program (Tri-Cities)](https://salesjobs.now/jobs/2027-management-sales-training-program-tri-cities-5c3e7ff24c39?utm_source=github&utm_medium=new-grad-sales-list) | Kennewick, WA and 7 more places |  | Aug 27 |
+| Sherwin-Williams | [2027 Management & Sales Training Program (Cascade)](https://salesjobs.now/jobs/2027-management-sales-training-program-cascade-b2afeab97166?utm_source=github&utm_medium=new-grad-sales-list) | Eugene, OR and 5 more places |  | Aug 27 |
+| Sherwin-Williams | [2027 Management & Sales Training Program (Boise)](https://salesjobs.now/jobs/2027-management-sales-training-program-boise-5a3593f0c537?utm_source=github&utm_medium=new-grad-sales-list) | Boise, ID and 11 more places |  | Aug 27 |

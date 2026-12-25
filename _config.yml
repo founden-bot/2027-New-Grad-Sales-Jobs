@@ -1,0 +1,11 @@
+title: New Grad Sales Jobs and Sales Training Programs, 2027
+description: Open US sales training programs, sales development programs, trainee jobs and new graduate sales jobs, by state and company. Updated every day.
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /2027-New-Grad-Sales-Jobs
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude:
+  - update.py

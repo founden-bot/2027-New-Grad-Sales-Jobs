@@ -1,0 +1,30 @@
+---
+title: "New grad sales jobs and training programs in Kentucky (2027)"
+description: "15 open new grad sales jobs and training programs in Kentucky, at Sherwin-Williams, Mutual of Omaha Mortgage, Penske Truck Leasing and others. Updated every day."
+---
+
+# New grad sales jobs and training programs in Kentucky (2027)
+
+**15 open at 10 companies, newest first. Updated Dec 25, 2026.**
+
+Read from the companies' own careers pages. [Kentucky on SalesJobs.Now](https://salesjobs.now/programs?state=kentucky&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
+
+[All new grad sales jobs and training programs](../README.md) · [Other states](../README.md#by-state)
+
+| Company | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-d5660b575be2?utm_source=github&utm_medium=new-grad-sales-list) | Erlanger, KY | $25/hr | Dec 18 |
+| Coca-Cola Consolidated | [Trainee Delivery Route Sales](https://salesjobs.now/jobs/trainee-delivery-route-sales-0b617fcfb788?utm_source=github&utm_medium=new-grad-sales-list) | Louisville, KY | $112–$140/hr | Dec 18 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-15c847c037e4?utm_source=github&utm_medium=new-grad-sales-list) | Louisville, KY | $25/hr | Dec 17 |
+| Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-a9658c9703ce?utm_source=github&utm_medium=new-grad-sales-list) | Charleston, WV and 8 more places |  | Nov 24 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ff261061637f?utm_source=github&utm_medium=new-grad-sales-list) | Bowling Green, KY | $100,000/yr | Nov 17 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ae94bcea2425?utm_source=github&utm_medium=new-grad-sales-list) | Lexington, KY | $100,000/yr | Nov 17 |
+| Drees Homes | [New Home Sales Trainee](https://salesjobs.now/jobs/new-home-sales-trainee-a97f303c1405?utm_source=github&utm_medium=new-grad-sales-list) | Fort Mitchell, KY |  | Nov 17 |
+| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-b7762f92b581?utm_source=github&utm_medium=new-grad-sales-list) | Lexington, KY |  | Nov 10 |
+| Kemper | [Bilingual Insurance Agent Trainee](https://salesjobs.now/jobs/bilingual-insurance-agent-trainee-56c58941f10e?utm_source=github&utm_medium=new-grad-sales-list) | Lexington, KY |  | Sep 15 |
+| Sherwin-Williams | [2027 Management & Sales Training Program - Tri State](https://salesjobs.now/jobs/2027-management-sales-training-program-tri-state-83b216c85623?utm_source=github&utm_medium=new-grad-sales-list) | Evansville, IN and 6 more places |  | Sep 8 |
+| Sherwin-Williams | [2027 Management & Sales Training Program (Milwaukee)](https://salesjobs.now/jobs/2027-management-sales-training-program-milwaukee-e2e6b1d8a7fe?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI and 24 more places |  | Sep 8 |
+| Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-a05bea0173a0?utm_source=github&utm_medium=new-grad-sales-list) | Louisville, KY | $73,000/yr | Aug 31 |
+| Wesco | [2027 Sales & Operations Development Program (Begins June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-begins-june-2027-b57389e688e9?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA and 24 more places | $24.04–$26.45/hr | Jul 20 |
+| 84 Lumber | [Entry-Level Sales Trainee](https://salesjobs.now/jobs/entry-level-sales-trainee-fae5926a6591?utm_source=github&utm_medium=new-grad-sales-list) | Russellville, KY | $46,000–$48,000/yr | Jun 1 |
+| Sherwin-Williams | [2026 Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/2026-management-sales-training-program-floorcovering-cbc22f7f9195?utm_source=github&utm_medium=new-grad-sales-list) | Cincinnati, OH and 6 more places |  | Mar 23 |

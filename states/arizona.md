@@ -1,0 +1,38 @@
+---
+title: "New grad sales jobs and training programs in Arizona (2027)"
+description: "23 open new grad sales jobs and training programs in Arizona, at Sherwin-Williams, Johnson Controls, Penske Truck Leasing and others. Updated every day."
+---
+
+# New grad sales jobs and training programs in Arizona (2027)
+
+**23 open at 18 companies, newest first. Updated Dec 25, 2026.**
+
+Read from the companies' own careers pages. [Arizona on SalesJobs.Now](https://salesjobs.now/programs?state=arizona&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
+
+[All new grad sales jobs and training programs](../README.md) · [Other states](../README.md#by-state)
+
+| Company | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ec56b69a0dd0?utm_source=github&utm_medium=new-grad-sales-list) | Sierra Vista, AZ |  | Dec 23 |
+| Johnson Controls | [BEST Technical Sales Trainee - HVAC Controls](https://salesjobs.now/jobs/best-technical-sales-trainee-hvac-controls-7a81b9f4a29c?utm_source=github&utm_medium=new-grad-sales-list) | Tempe, AZ | $98,600/yr | Dec 18 |
+| Sherwin-Williams | [2027 Management & Sales Training Program - Southern Arizona](https://salesjobs.now/jobs/2027-management-sales-training-program-southern-arizona-2a9b2c2ae37c?utm_source=github&utm_medium=new-grad-sales-list) | Tucson, AZ and 6 more places |  | Dec 10 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-2db3c6d36c66?utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ | $25.00/hr | Dec 10 |
+| Sonepar | [Sales Trainee Program Associate - Mesa, AZ](https://salesjobs.now/jobs/sales-trainee-program-associate-mesa-az-ff36da35c3a0?utm_source=github&utm_medium=new-grad-sales-list) | Mesa, AZ | $65,000/yr | Dec 5 |
+| Sherwin-Williams | [2027 Management & Sales Training Program - Phoenix](https://salesjobs.now/jobs/2027-management-sales-training-program-phoenix-e8ab823dcd91?utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ and 8 more places |  | Dec 4 |
+| Osaic | [New Grad - Business Development Representative](https://salesjobs.now/jobs/new-grad-business-development-representative-c2d5bf231672?utm_source=github&utm_medium=new-grad-sales-list) | Scottsdale, AZ | $60,000–$70,000/yr | Dec 4 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-c2f27c960f37?utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ | $100,000/yr | Nov 17 |
+| Builders FirstSource | [Sales Trainee Sales - Inside Sales](https://salesjobs.now/jobs/sales-trainee-sales-inside-sales-2ef11a9562a3?utm_source=github&utm_medium=new-grad-sales-list) | Surprise, AZ |  | Nov 12 |
+| Oshkosh Corporation | [Sales Trainee - Access Equipment - West Coast](https://salesjobs.now/jobs/sales-trainee-access-equipment-west-coast-3349aebce37d?utm_source=github&utm_medium=new-grad-sales-list) | Arizona | $51,400–$79,200/yr | Nov 8 |
+| Shamrock Trading Corporation | [Carrier Sales Representative - December 2026 Graduates](https://salesjobs.now/jobs/carrier-sales-representative-december-2026-graduates-0fb28afc63d1?utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ |  | Nov 3 |
+| Convergint | [2027 College Development Program - Sales in Phoenix, AZ](https://salesjobs.now/jobs/2027-college-development-program-sales-in-phoenix-az-c399613e021b?utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ |  | Nov 2 |
+| United Rentals | [Sales Development Program Sales Associate - Trench Safety](https://salesjobs.now/jobs/sales-development-program-sales-associate-trench-safety-a284e66845a3?utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ |  | Oct 20 |
+| UnitedHealth Group | [Sales Support Rotation Program - Phoenix, AZ](https://salesjobs.now/jobs/sales-support-rotation-program-phoenix-az-0f1d46b3aee2?utm_source=github&utm_medium=new-grad-sales-list) | Tempe, AZ | $20–$36/hr | Oct 6 |
+| Johnson Controls | [BEST Technical Sales Trainee - Fire - Tucson, AZ](https://salesjobs.now/jobs/best-technical-sales-trainee-fire-tucson-az-284448e92996?utm_source=github&utm_medium=new-grad-sales-list) | Tucson, AZ | $89,000/yr | Oct 5 |
+| UnitedHealth Group | [Sales Development Program - Phoenix, AZ](https://salesjobs.now/jobs/sales-development-program-phoenix-az-fe2ca64298c8?utm_source=github&utm_medium=new-grad-sales-list) | Tempe, AZ | $16.00–$24.00/hr | Oct 1 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-e2d987549eab?utm_source=github&utm_medium=new-grad-sales-list) | Goodyear, AZ | $25.00/hr | Sep 22 |
+| Samsara | [(New Grad) Account Development Representative II - Phoenix](https://salesjobs.now/jobs/new-grad-account-development-representative-ii-phoenix-1d5a5ce9b279?utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ | $54,621–$73,400/yr | Aug 21 |
+| Freedom Mortgage | [Sales Training Program - Financial Services](https://salesjobs.now/jobs/sales-training-program-financial-services-d39babc0e09e?utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ |  | Jul 28 |
+| Wesco | [2027 Sales & Operations Development Program (Begins June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-begins-june-2027-b57389e688e9?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA and 24 more places | $24.04–$26.45/hr | Jul 20 |
+| SunSource | [Technical Sales Development Program](https://salesjobs.now/jobs/technical-sales-development-program-3ae167086451?utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ |  | Feb 10, 2026 |
+| Sherwin-Williams | [2026 Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/2026-management-sales-training-program-floorcovering-e18f0da5eac7?utm_source=github&utm_medium=new-grad-sales-list) | Bluffdale, UT and 5 more places |  | Dec 5, 2025 |
+| Gallagher | [Military Sales Training Program Underwriter/Broker](https://salesjobs.now/jobs/military-sales-training-program-underwriter-broker-a4362bf55e63?utm_source=github&utm_medium=new-grad-sales-list) | Scottsdale, AZ |  | Oct 31, 2025 |

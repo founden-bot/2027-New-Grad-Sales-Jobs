@@ -1,0 +1,36 @@
+---
+title: "New grad sales jobs and training programs in Alabama (2027)"
+description: "21 open new grad sales jobs and training programs in Alabama, at Kemper, Penske Truck Leasing, Sherwin-Williams and others. Updated every day."
+---
+
+# New grad sales jobs and training programs in Alabama (2027)
+
+**21 open at 6 companies, newest first. Updated Dec 25, 2026.**
+
+Read from the companies' own careers pages. [Alabama on SalesJobs.Now](https://salesjobs.now/programs?state=alabama&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
+
+[All new grad sales jobs and training programs](../README.md) · [Other states](../README.md#by-state)
+
+| Company | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-638af26051a3?utm_source=github&utm_medium=new-grad-sales-list) | Huntsville, AL |  | Dec 16 |
+| 84 Lumber | [Entry-Level Sales Trainee](https://salesjobs.now/jobs/entry-level-sales-trainee-40d02f9c7d0d?utm_source=github&utm_medium=new-grad-sales-list) | Northport, AL | $46,000–$48,000/yr | Dec 15 |
+| Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-260b4d42db14?utm_source=github&utm_medium=new-grad-sales-list) | Auburn, AL and 2 more places |  | Dec 10 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-d3be261841dc?utm_source=github&utm_medium=new-grad-sales-list) | Mobile, AL | $25.00/hr | Nov 30 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-d46baccd2090?utm_source=github&utm_medium=new-grad-sales-list) | Cullman, AL |  | Nov 25 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-8c2d4dd6cf06?utm_source=github&utm_medium=new-grad-sales-list) | Montgomery, AL | $100,000/yr | Nov 17 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-52305517df9a?utm_source=github&utm_medium=new-grad-sales-list) | Dothan, AL | $25.00/hr | Nov 7 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-c03ef99e99dd?utm_source=github&utm_medium=new-grad-sales-list) | Troy, AL |  | Nov 7 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-4c6a32323e34?utm_source=github&utm_medium=new-grad-sales-list) | Selma, AL |  | Nov 7 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-282c5c2201b5?utm_source=github&utm_medium=new-grad-sales-list) | Rogersville, AL |  | Oct 30 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-44412c53ca39?utm_source=github&utm_medium=new-grad-sales-list) | Moulton, AL |  | Oct 19 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-41b076d27366?utm_source=github&utm_medium=new-grad-sales-list) | Jasper, AL |  | Oct 9 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-272cfcf12ab0?utm_source=github&utm_medium=new-grad-sales-list) | Talladega, AL |  | Oct 2 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-40cd71582f01?utm_source=github&utm_medium=new-grad-sales-list) | Birmingham, AL |  | Sep 28 |
+| Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-6c0e60612e2c?utm_source=github&utm_medium=new-grad-sales-list) | Birmingham, AL and 2 more places |  | Sep 18 |
+| Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-90daeb7aea53?utm_source=github&utm_medium=new-grad-sales-list) | Huntsville, AL and 5 more places |  | Sep 18 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-cb52957429b0?utm_source=github&utm_medium=new-grad-sales-list) | Pinson, AL |  | Sep 18 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-d05a6a13a528?utm_source=github&utm_medium=new-grad-sales-list) | Russellville, AL |  | Sep 16 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-7560b523ea70?utm_source=github&utm_medium=new-grad-sales-list) | Sylacauga, AL |  | Sep 16 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-df9f5ac5f07b?utm_source=github&utm_medium=new-grad-sales-list) | Montgomery, AL |  | Sep 14 |
+| Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-4e9ffb72a28f?utm_source=github&utm_medium=new-grad-sales-list) | Birmingham, AL | $73,000/yr | Aug 31 |

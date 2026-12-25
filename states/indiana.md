@@ -1,0 +1,45 @@
+---
+title: "New grad sales jobs and training programs in Indiana (2027)"
+description: "30 open new grad sales jobs and training programs in Indiana, at Sherwin-Williams, Mutual of Omaha Mortgage, Kemper and others. Updated every day."
+---
+
+# New grad sales jobs and training programs in Indiana (2027)
+
+**30 open at 14 companies, newest first. Updated Dec 25, 2026.**
+
+Read from the companies' own careers pages. [Indiana on SalesJobs.Now](https://salesjobs.now/programs?state=indiana&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
+
+[All new grad sales jobs and training programs](../README.md) · [Other states](../README.md#by-state)
+
+| Company | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-bfcfc90982a6?utm_source=github&utm_medium=new-grad-sales-list) | Elkhart, IN | $25/hr | Dec 18 |
+| Sherwin-Williams | [2027 Management & Sales Training Program - Greenwood](https://salesjobs.now/jobs/2027-management-sales-training-program-greenwood-0f29c58f58b3?utm_source=github&utm_medium=new-grad-sales-list) | Greenwood, IN and 7 more places |  | Dec 17 |
+| Bone Dry Roofing | [Roofing Sales Trainee / Paid Career Development Program](https://salesjobs.now/jobs/roofing-sales-trainee-paid-career-development-program-020ed60279cb?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Dec 15 |
+| Sherwin-Williams | [Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/management-sales-training-program-floorcovering-12cb478f75c0?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Dec 4 |
+| Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-748a16457b45?utm_source=github&utm_medium=new-grad-sales-list) | Fort Wayne, IN | $20.00/hr | Nov 30 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-a2793ce45ae6?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $25/hr | Nov 25 |
+| Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c835a996a498?utm_source=github&utm_medium=new-grad-sales-list) | South Bend, IN | $19.00–$22.00/hr | Nov 23 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-ba720230f450?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Nov 19 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-1236ed1d1848?utm_source=github&utm_medium=new-grad-sales-list) | French Lick, IN | $100,000/yr | Nov 17 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ccacfa5f19d5?utm_source=github&utm_medium=new-grad-sales-list) | Evansville, IN | $100,000/yr | Nov 17 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-3b7ebaf680e6?utm_source=github&utm_medium=new-grad-sales-list) | Fort Wayne, IN | $100,000/yr | Nov 17 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-97cd48bd4f26?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $100,000/yr | Nov 17 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-edf2f157aa1b?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $25/hr | Nov 11 |
+| JASPER Engines & Transmissions | [Outside Sales Development Program](https://salesjobs.now/jobs/outside-sales-development-program-db86179c937b?utm_source=github&utm_medium=new-grad-sales-list) | Jasper, IN |  | Nov 11 |
+| Drees Homes | [New Home Sales Trainee](https://salesjobs.now/jobs/new-home-sales-trainee-5ba60d90ff4e?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Nov 10 |
+| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-eb2b8a637680?utm_source=github&utm_medium=new-grad-sales-list) | Greenwood, IN |  | Nov 10 |
+| Sherwin-Williams | [2027 Management & Sales Training Program - Indianapolis](https://salesjobs.now/jobs/2027-management-sales-training-program-indianapolis-f936427c6c79?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN and 11 more places |  | Nov 7 |
+| Clean Harbors | [Class B Sales Route Driver Trainee](https://salesjobs.now/jobs/class-b-sales-route-driver-trainee-42a26f6c727d?utm_source=github&utm_medium=new-grad-sales-list) | Greenwood, IN |  | Nov 2 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-41ae5c329d18?utm_source=github&utm_medium=new-grad-sales-list) | Fort Wayne, IN | $25/hr | Oct 9 |
+| United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-4a7f94242dcc?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Sep 25 |
+| Kemper | [Insurance Agent Trainee - Chicago South](https://salesjobs.now/jobs/insurance-agent-trainee-chicago-south-1cf5fdfff708?utm_source=github&utm_medium=new-grad-sales-list) | East Chicago, IN |  | Sep 14 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-6e80ff7acb16?utm_source=github&utm_medium=new-grad-sales-list) | Fort Wayne, IN |  | Sep 14 |
+| Sherwin-Williams | [2027 Management & Sales Training Program - Tri State](https://salesjobs.now/jobs/2027-management-sales-training-program-tri-state-83b216c85623?utm_source=github&utm_medium=new-grad-sales-list) | Evansville, IN and 6 more places |  | Sep 8 |
+| Sherwin-Williams | [2027 Management & Sales Training Program (South Bend)](https://salesjobs.now/jobs/2027-management-sales-training-program-south-bend-ff81faf05e0e?utm_source=github&utm_medium=new-grad-sales-list) | Mishawaka, IN and 8 more places |  | Sep 1 |
+| Sherwin-Williams | [2027 Management & Sales Training Program (Chicago Metro - South Suburbs & NWI)](https://salesjobs.now/jobs/2027-management-sales-training-program-chicago-metro-south-suburbs-nwi-e200cbf31038?utm_source=github&utm_medium=new-grad-sales-list) | Schaumburg, IL and 23 more places |  | Sep 1 |
+| Sherwin-Williams | [2027 Management & Sales Training Program (Central Illinois District)](https://salesjobs.now/jobs/2027-management-sales-training-program-central-illinois-district-f7d20f5d02f9?utm_source=github&utm_medium=new-grad-sales-list) | Champaign, IL and 12 more places |  | Sep 1 |
+| Wesco | [2027 Sales & Operations Development Program (Begins June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-begins-june-2027-b57389e688e9?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA and 24 more places | $24.04–$26.45/hr | Jul 20 |
+| Sherwin-Williams | [2026 Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/2026-management-sales-training-program-floorcovering-cbc22f7f9195?utm_source=github&utm_medium=new-grad-sales-list) | Cincinnati, OH and 6 more places |  | Mar 23 |
+| Bone Dry Roofing | [DOW-Skillbridge Roofing Sales Trainee Program](https://salesjobs.now/jobs/dow-skillbridge-roofing-sales-trainee-program-68ff97fe98e6?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Feb 2, 2026 |
+| Buckeye Corrugated (BCI) | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-140a6e5b0f14?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Sep 22, 2025 |
