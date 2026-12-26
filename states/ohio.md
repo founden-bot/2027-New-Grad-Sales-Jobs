@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Ohio (2027)"
-description: "52 open new grad sales jobs and training programs in Ohio, at Kemper, Penske Truck Leasing, Mutual of Omaha Mortgage and others. Updated every day."
+description: "56 open new grad sales jobs and training programs in Ohio, at Kemper, Penske Truck Leasing, Mutual of Omaha Mortgage and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Ohio (2027)
 
-**52 open at 18 companies, newest first. Updated Dec 25, 2026.**
+**56 open at 20 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Ohio on SalesJobs.Now](https://salesjobs.now/programs?state=ohio&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -20,6 +20,7 @@ Read from the companies' own careers pages. [Ohio on SalesJobs.Now](https://sale
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-72a396af3d1d?utm_source=github&utm_medium=new-grad-sales-list) | Cincinnati, OH | $25/hr | Dec 18 |
 | Sonepar | [STEP Associate (Sales Rotational Program)- Eastlake, OH](https://salesjobs.now/jobs/step-associate-sales-rotational-program-eastlake-oh-ecc18b6fae54?utm_source=github&utm_medium=new-grad-sales-list) | Eastlake, OH |  | Dec 14 |
 | Redox | [Graduate Level Sales Representative (Chemicals) - Columbus, Ohio](https://salesjobs.now/jobs/graduate-level-sales-representative-chemicals-columbus-ohio-7707b1167b5e?utm_source=github&utm_medium=new-grad-sales-list) | Columbus, OH |  | Dec 9 |
+| Raymond James | [AMP Financial Advisor Trainee](https://salesjobs.now/jobs/amp-financial-advisor-trainee-9467f20056b9?utm_source=github&utm_medium=new-grad-sales-list) | Dublin, OH | $22,880–$90,000/yr | Dec 9 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-8dd3e67f2337?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, OH | $25/hr | Dec 8 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-8a4eec753681?utm_source=github&utm_medium=new-grad-sales-list) | Youngstown, OH | $25/hr | Dec 4 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-75a61daba49a?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, OH |  | Dec 1 |
@@ -39,6 +40,9 @@ Read from the companies' own careers pages. [Ohio on SalesJobs.Now](https://sale
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-556ce4cedfc9?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, OH | $50,000–$60,000/yr | Nov 9 |
 | Airgas | [Outside Sales Trainee](https://salesjobs.now/jobs/outside-sales-trainee-ca0d55616def?utm_source=github&utm_medium=new-grad-sales-list) | Toledo, OH |  | Nov 9 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-d42554a1f77d?utm_source=github&utm_medium=new-grad-sales-list) | Canton, OH | $25/hr | Nov 7 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Ohio Valley Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-ohio-valley-market-77dc295125c2?utm_source=github&utm_medium=new-grad-sales-list) | Cincinnati, OH |  | Nov 6 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Northeast Ohio Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-northeast-ohio-market-5f5e343d73d0?utm_source=github&utm_medium=new-grad-sales-list) | Pepper Pike, OH |  | Nov 6 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Buckeye & Associates Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-buckeye-associates-market-ef194e64d3a7?utm_source=github&utm_medium=new-grad-sales-list) | Upper Arlington, OH | $80,000–$90,000/yr | Nov 6 |
 | United Rentals | [Sales Development Program Sales Associate](https://salesjobs.now/jobs/sales-development-program-sales-associate-44ffaf7c07bc?utm_source=github&utm_medium=new-grad-sales-list) | Ohio |  | Nov 5 |
 | Ryder | [Vehicles Sales Management Trainee](https://salesjobs.now/jobs/vehicles-sales-management-trainee-17b03596f11c?utm_source=github&utm_medium=new-grad-sales-list) | Hilliard, OH | $25/hr | Nov 2 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-e20e1a91598e?utm_source=github&utm_medium=new-grad-sales-list) | Cincinnati, OH | $50,000–$60,000/yr | Nov 2 |

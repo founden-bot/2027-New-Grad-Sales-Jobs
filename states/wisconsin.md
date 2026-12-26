@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Wisconsin (2027)"
-description: "23 open new grad sales jobs and training programs in Wisconsin, at Sherwin-Williams, Red Bull, Mutual of Omaha Mortgage and others. Updated every day."
+description: "24 open new grad sales jobs and training programs in Wisconsin, at Sherwin-Williams, Red Bull, Mutual of Omaha Mortgage and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Wisconsin (2027)
 
-**23 open at 11 companies, newest first. Updated Dec 25, 2026.**
+**24 open at 12 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Wisconsin on SalesJobs.Now](https://salesjobs.now/programs?state=wisconsin&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -25,6 +25,7 @@ Read from the companies' own careers pages. [Wisconsin on SalesJobs.Now](https:/
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-3b2c521afadd?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-68fecc849839?utm_source=github&utm_medium=new-grad-sales-list) | Green Bay and 1 more place | $100,000/yr | Nov 17 |
 | UFP Industries | [Sales Trainee - Milwaukee](https://salesjobs.now/jobs/sales-trainee-milwaukee-6ebc8f09bb74?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Nov 11 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Wisconsin Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-wisconsin-market-b5297d2b501f?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Nov 9 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Twin Cities)](https://salesjobs.now/jobs/2027-management-sales-training-program-twin-cities-d0db19184863?utm_source=github&utm_medium=new-grad-sales-list) | Burnsville, MN and 12 more places |  | Nov 7 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Minnesota)](https://salesjobs.now/jobs/2027-management-sales-training-program-minnesota-77b14cdc1557?utm_source=github&utm_medium=new-grad-sales-list) | Duluth, MN and 18 more places |  | Nov 7 |
 | Uline | [Business Development Program](https://salesjobs.now/jobs/business-development-program-ea4aa4ed071e?utm_source=github&utm_medium=new-grad-sales-list) | Kenosha, WI |  | Nov 5 |

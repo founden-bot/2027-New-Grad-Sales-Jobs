@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Tennessee (2027)"
-description: "29 open new grad sales jobs and training programs in Tennessee, at Kemper, Mutual of Omaha Mortgage, Coca-Cola Consolidated and others. Updated every day."
+description: "31 open new grad sales jobs and training programs in Tennessee, at Kemper, Mutual of Omaha Mortgage, Coca-Cola Consolidated and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Tennessee (2027)
 
-**29 open at 15 companies, newest first. Updated Dec 25, 2026.**
+**31 open at 17 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Tennessee on SalesJobs.Now](https://salesjobs.now/programs?state=tennessee&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -29,9 +29,10 @@ Read from the companies' own careers pages. [Tennessee on SalesJobs.Now](https:/
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-57c1121d48f9?utm_source=github&utm_medium=new-grad-sales-list) | Nashville, TN | $100,000/yr | Nov 17 |
 | Coca-Cola Consolidated | [Driver Trainee Route Sales](https://salesjobs.now/jobs/driver-trainee-route-sales-2146f2e7a3d7?utm_source=github&utm_medium=new-grad-sales-list) | Cookeville, TN | $112–$140/day | Nov 17 |
 | Coca-Cola Consolidated | [Driver Trainee Route Sales](https://salesjobs.now/jobs/driver-trainee-route-sales-24a5cf0a5ecd?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, TN | $112–$140/day | Nov 17 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Volunteer State Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-volunteer-state-market-453ef8a39d17?utm_source=github&utm_medium=new-grad-sales-list) | Nashville, TN |  | Nov 11 |
 | Cintas | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-81feca116f57?utm_source=github&utm_medium=new-grad-sales-list) | Nashville, TN |  | Nov 7 |
 | Cintas | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-cf1d3d310b76?utm_source=github&utm_medium=new-grad-sales-list) | Knoxville, TN |  | Nov 7 |
-| Sherwin-Williams | [2027 Management & Sales Training Program- Nashville](https://salesjobs.now/jobs/2027-management-sales-training-program-nashville-120bf4964b22?utm_source=github&utm_medium=new-grad-sales-list) | Nashville, TN and 4 more places |  | Nov 3 |
+| Sherwin-Williams | [2027 Management & Sales Training Program- Nashville](https://salesjobs.now/jobs/2027-management-sales-training-program-nashville-120bf4964b22?utm_source=github&utm_medium=new-grad-sales-list) | Nashville, TN and 4 more places | $53,000/yr | Nov 3 |
 | Shamrock Trading Corporation | [Carrier Sales Representative - December 2026 Graduates](https://salesjobs.now/jobs/carrier-sales-representative-december-2026-graduates-14772a6d41e0?utm_source=github&utm_medium=new-grad-sales-list) | Franklin, TN |  | Nov 3 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-ddfe65241f49?utm_source=github&utm_medium=new-grad-sales-list) | Smyrna, TN | $50,000–$60,000/yr | Nov 1 |
 | 84 Lumber | [Entry-Level Contractor Sales Trainee](https://salesjobs.now/jobs/entry-level-contractor-sales-trainee-e99b13658139?utm_source=github&utm_medium=new-grad-sales-list) | Piperton, TN | $46,000–$48,000/yr | Oct 28 |
@@ -40,5 +41,6 @@ Read from the companies' own careers pages. [Tennessee on SalesJobs.Now](https:/
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-a93220a7b73d?utm_source=github&utm_medium=new-grad-sales-list) | Johnson City, TN | $100,000/yr | Oct 15 |
 | Wesco | [Inside Sales Representative (Sales Trainee)](https://salesjobs.now/jobs/inside-sales-representative-sales-trainee-0aaaa6399963?utm_source=github&utm_medium=new-grad-sales-list) | Knoxville, TN | $23.42–$29.28/hr | Oct 12 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-de677090d62e?utm_source=github&utm_medium=new-grad-sales-list) | Memphis, TN |  | Oct 12 |
+| Raymond James | [Financial Advisor Trainee-Nashville, TN](https://salesjobs.now/jobs/financial-advisor-trainee-nashville-tn-9064dca7953b?utm_source=github&utm_medium=new-grad-sales-list) | Nashville, TN |  | Oct 8 |
 | Mueller Industries | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-007a11fa8e56?utm_source=github&utm_medium=new-grad-sales-list) | Collierville, TN |  | Jul 21 |
 | Wesco | [2027 Sales & Operations Development Program (Begins June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-begins-june-2027-b57389e688e9?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA and 24 more places | $24.04–$26.45/hr | Jul 20 |

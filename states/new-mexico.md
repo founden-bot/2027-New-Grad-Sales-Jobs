@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in New Mexico (2027)"
-description: "9 open new grad sales jobs and training programs in New Mexico, at Sherwin-Williams, Builders FirstSource, Graybar and others. Updated every day."
+description: "10 open new grad sales jobs and training programs in New Mexico, at Sherwin-Williams, Builders FirstSource, Bank of America and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in New Mexico (2027)
 
-**9 open at 5 companies, newest first. Updated Dec 25, 2026.**
+**10 open at 6 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [New Mexico on SalesJobs.Now](https://salesjobs.now/programs?state=new-mexico&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -18,6 +18,7 @@ Read from the companies' own careers pages. [New Mexico on SalesJobs.Now](https:
 | Sherwin-Williams | [2027 Management & Sales Training Program - Alamogordo, NM](https://salesjobs.now/jobs/2027-management-sales-training-program-alamogordo-nm-e41d0f5c26bb?utm_source=github&utm_medium=new-grad-sales-list) | Albuquerque, NM and 3 more places |  | Nov 16 |
 | Builders FirstSource | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-1d024a300743?utm_source=github&utm_medium=new-grad-sales-list) | Farmington, NM |  | Nov 12 |
 | Builders FirstSource | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-5f767288c0c6?utm_source=github&utm_medium=new-grad-sales-list) | Albuquerque, NM |  | Nov 12 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Desert Mountain Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-desert-mountain-market-83361e5d42ed?utm_source=github&utm_medium=new-grad-sales-list) | Albuquerque, NM |  | Nov 9 |
 | HP Inc | [Inside Sales Representative - Graduate Evergreen](https://salesjobs.now/jobs/inside-sales-representative-graduate-evergreen-ef81d1a9cfb5?utm_source=github&utm_medium=new-grad-sales-list) | Rio Rancho, NM | $15–$20/hr OTE | Oct 31 |
 | Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-43d2c141e81c?utm_source=github&utm_medium=new-grad-sales-list) | Albuquerque, NM | $73,000/yr | Aug 31 |
 | Sherwin-Williams | [2026 Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/2026-management-sales-training-program-floorcovering-e18f0da5eac7?utm_source=github&utm_medium=new-grad-sales-list) | Bluffdale, UT and 5 more places |  | Dec 5, 2025 |

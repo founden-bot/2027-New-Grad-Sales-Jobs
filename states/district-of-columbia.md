@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in District of Columbia (2027)"
-description: "4 open new grad sales jobs and training programs in District of Columbia, at Sherwin-Williams, 3 Day Blinds, Mutual of Omaha Mortgage. Updated every day."
+description: "6 open new grad sales jobs and training programs in District of Columbia, at Sherwin-Williams, 3 Day Blinds, Bank of America and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in District of Columbia (2027)
 
-**4 open at 3 companies, newest first. Updated Dec 25, 2026.**
+**6 open at 5 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [District of Columbia on SalesJobs.Now](https://salesjobs.now/programs?state=district-of-columbia&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,7 +13,9 @@ Read from the companies' own careers pages. [District of Columbia on SalesJobs.N
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Sherwin-Williams | [2027 Management & Sales Training Program - Northern VA](https://salesjobs.now/jobs/2027-management-sales-training-program-northern-va-8fe102c42442?utm_source=github&utm_medium=new-grad-sales-list) | Washington, DC and 5 more places |  | Nov 23 |
-| Sherwin-Williams | [2027 Management & Sales Training Program - DC](https://salesjobs.now/jobs/2027-management-sales-training-program-dc-e86602368958?utm_source=github&utm_medium=new-grad-sales-list) | Washington, DC and 8 more places |  | Nov 23 |
+| Raymond James | [AMP Financial Advisor Trainee - Washington, D.C./Vienna, VA](https://salesjobs.now/jobs/amp-financial-advisor-trainee-washington-d-c-vienna-va-7d3d0862f581?utm_source=github&utm_medium=new-grad-sales-list) | Washington, DC | $38,272–$84,000/yr | Nov 24 |
+| Sherwin-Williams | [2027 Management & Sales Training Program - Northern VA](https://salesjobs.now/jobs/2027-management-sales-training-program-northern-va-8fe102c42442?utm_source=github&utm_medium=new-grad-sales-list) | Washington, DC and 5 more places | $61,000/yr | Nov 23 |
+| Sherwin-Williams | [2027 Management & Sales Training Program - DC](https://salesjobs.now/jobs/2027-management-sales-training-program-dc-e86602368958?utm_source=github&utm_medium=new-grad-sales-list) | Washington, DC and 8 more places | $61,000/yr | Nov 23 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-2ccfd80a665f?utm_source=github&utm_medium=new-grad-sales-list) | Washington, DC | $100,000/yr | Nov 17 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Washington DC Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-washington-dc-market-1f2b48bf0a4e?utm_source=github&utm_medium=new-grad-sales-list) | Washington, DC | $80,000–$90,000/yr | Nov 6 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d3280bd7de8a?utm_source=github&utm_medium=new-grad-sales-list) | Washington, DC | $68,200–$87,100/yr | Oct 22 |

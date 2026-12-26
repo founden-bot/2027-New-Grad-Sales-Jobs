@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Washington (2027)"
-description: "10 open new grad sales jobs and training programs in Washington, at Sherwin-Williams, Allegion, Enterprise Mobility and others. Updated every day."
+description: "13 open new grad sales jobs and training programs in Washington, at Sherwin-Williams, Bank of America, Allegion and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Washington (2027)
 
-**10 open at 7 companies, newest first. Updated Dec 25, 2026.**
+**13 open at 8 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Washington on SalesJobs.Now](https://salesjobs.now/programs?state=washington&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,9 +13,12 @@ Read from the companies' own careers pages. [Washington on SalesJobs.Now](https:
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor- Partially Registered: Greater Seattle Market](https://salesjobs.now/?job=59c60379-fd70-42a9-9e35-f845416f93b3&utm_source=github&utm_medium=new-grad-sales-list) | Bellevue, WA |  | Dec 26 |
 | Johnson Controls | [BEST Technical Sales Trainee - Security - Seattle, WA](https://salesjobs.now/jobs/best-technical-sales-trainee-security-seattle-wa-de4a77b6516a?utm_source=github&utm_medium=new-grad-sales-list) | Seattle, WA | $91,000/yr | Nov 30 |
 | United Rentals | [Sales Development Program Sales Associate - PHVAC](https://salesjobs.now/jobs/sales-development-program-sales-associate-phvac-1ff51d20634e?utm_source=github&utm_medium=new-grad-sales-list) | Kennewick, WA | $29.05–$41.85/hr | Nov 18 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor - Mountain West Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-mountain-west-market-0f428a4e75df?utm_source=github&utm_medium=new-grad-sales-list) | Spokane, WA | $80,000–$90,000/yr | Nov 11 |
 | Enterprise Mobility | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-808a52b6ba66?utm_source=github&utm_medium=new-grad-sales-list) | Washington | $55,000/yr | Nov 10 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor - Greater Seattle Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-greater-seattle-market-1736ea998ef7?utm_source=github&utm_medium=new-grad-sales-list) | Bellevue, WA | $80,000–$90,000/yr | Nov 9 |
 | Rexel | [2027 Sales & Operations Development Program (Starting June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-starting-june-2027-b09dc311a3a6?utm_source=github&utm_medium=new-grad-sales-list) | Tacoma, WA | $28–$30/hr | Oct 31 |
 | Allegion | [Sales Development Program Consultant](https://salesjobs.now/jobs/sales-development-program-consultant-30b775dd5709?utm_source=github&utm_medium=new-grad-sales-list) | Washington | $60,000–$75,000/yr | Oct 31 |
 | Sherwin-Williams | [Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/management-sales-training-program-floorcovering-0ffbddeea95b?utm_source=github&utm_medium=new-grad-sales-list) | Auburn, WA and 1 more place |  | Oct 29 |

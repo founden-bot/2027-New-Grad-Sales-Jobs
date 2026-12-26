@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Missouri (2027)"
-description: "26 open new grad sales jobs and training programs in Missouri, at Graybar, Kemper, Mutual of Omaha Mortgage and others. Updated every day."
+description: "28 open new grad sales jobs and training programs in Missouri, at Graybar, Kemper, Mutual of Omaha Mortgage and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Missouri (2027)
 
-**26 open at 13 companies, newest first. Updated Dec 25, 2026.**
+**28 open at 14 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Missouri on SalesJobs.Now](https://salesjobs.now/programs?state=missouri&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -28,6 +28,8 @@ Read from the companies' own careers pages. [Missouri on SalesJobs.Now](https://
 | Graybar | [Sales Trainee - Broadband Utility](https://salesjobs.now/jobs/sales-trainee-broadband-utility-0e19e47d3db5?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO | $21.64/hr | Nov 16 |
 | Enterprise Mobility | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-31d307df2618?utm_source=github&utm_medium=new-grad-sales-list) | Missouri | $50,000/yr | Nov 10 |
 | Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-10b1e6b9eed7?utm_source=github&utm_medium=new-grad-sales-list) | Grandview, MO |  | Nov 10 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: St. Louis Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-st-louis-market-e0e9b6745665?utm_source=github&utm_medium=new-grad-sales-list) | Saint Louis, MO | $80,000–$90,000/yr | Nov 9 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Greater Kansas City Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-greater-kansas-city-market-5eee8ba88334?utm_source=github&utm_medium=new-grad-sales-list) | Leawood, MO |  | Nov 9 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-ab3f43a9625c?utm_source=github&utm_medium=new-grad-sales-list) | Kansas City, MO |  | Nov 7 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-61340884c56f?utm_source=github&utm_medium=new-grad-sales-list) | Sikeston, MO |  | Oct 9 |
 | Sysco | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-18f918e7f9ca?utm_source=github&utm_medium=new-grad-sales-list) | Greco, MO |  | Sep 29 |

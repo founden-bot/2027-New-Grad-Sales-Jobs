@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in North Carolina (2027)"
-description: "38 open new grad sales jobs and training programs in North Carolina, at Kemper, Mutual of Omaha Mortgage, Sherwin-Williams and others. Updated every day."
+description: "43 open new grad sales jobs and training programs in North Carolina, at Kemper, Mutual of Omaha Mortgage, Sherwin-Williams and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in North Carolina (2027)
 
-**38 open at 21 companies, newest first. Updated Dec 25, 2026.**
+**43 open at 23 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [North Carolina on SalesJobs.Now](https://salesjobs.now/programs?state=north-carolina&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,9 @@ Read from the companies' own careers pages. [North Carolina on SalesJobs.Now](ht
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Charlotte & Associates Market](https://salesjobs.now/?job=00432298-a064-4c47-a13f-2a68d2a7415d&utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC |  | Dec 26 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Carolina East Market](https://salesjobs.now/?job=36da16f0-8c9c-485e-97f3-09798a485211&utm_source=github&utm_medium=new-grad-sales-list) | Wilson, NC |  | Dec 26 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Blue Ridge Market](https://salesjobs.now/?job=dd4fbff6-2bee-475c-b662-085e0f1e904e&utm_source=github&utm_medium=new-grad-sales-list) | Greensboro, NC |  | Dec 26 |
 | Rexel | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-35afe22af191?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC |  | Dec 23 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-312e098da8b3?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Dec 21 |
 | Genuine Parts Company | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-1f32115b91d8?utm_source=github&utm_medium=new-grad-sales-list) | Lumberton, NC |  | Dec 18 |
@@ -21,8 +24,10 @@ Read from the companies' own careers pages. [North Carolina on SalesJobs.Now](ht
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-b185d35aa5ee?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC |  | Dec 11 |
 | Coca-Cola Consolidated | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-7d7b2e8c3c15?utm_source=github&utm_medium=new-grad-sales-list) | Greensboro, NC | $203/day | Dec 11 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-04d0fdce4987?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Dec 9 |
+| Raymond James | [Financial Advisor Trainee-Wilmington, NC](https://salesjobs.now/jobs/financial-advisor-trainee-wilmington-nc-92dc1fa08760?utm_source=github&utm_medium=new-grad-sales-list) | Wilmington, NC |  | Dec 9 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-0ad1539dd5e5?utm_source=github&utm_medium=new-grad-sales-list) | Kinston, NC |  | Dec 9 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-fdce03925dca?utm_source=github&utm_medium=new-grad-sales-list) | Goldsboro, NC |  | Dec 9 |
+| Raymond James | [Financial Advisor Trainee-Cary, NC](https://salesjobs.now/jobs/financial-advisor-trainee-cary-nc-bb306058e2a9?utm_source=github&utm_medium=new-grad-sales-list) | Cary, NC |  | Dec 8 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-0663d4f12cf8?utm_source=github&utm_medium=new-grad-sales-list) | Wilmington, NC | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-50ed33bbbda9?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-78b731adbd1e?utm_source=github&utm_medium=new-grad-sales-list) | Durham, NC | $100,000/yr | Nov 17 |
@@ -40,12 +45,12 @@ Read from the companies' own careers pages. [North Carolina on SalesJobs.Now](ht
 | Hewlett Packard Enterprise | [Associate Sales Engineer Graduate](https://salesjobs.now/jobs/associate-sales-engineer-graduate-116d49206aa2?utm_source=github&utm_medium=new-grad-sales-list) | Durham, NC | $77,500–$179,000/yr | Oct 31 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-9e43ba699d1c?utm_source=github&utm_medium=new-grad-sales-list) | Union, NC |  | Oct 23 |
 | US Foods | [Sales Pathway Program 2027 - Raleigh/Durham/Chapel Hill, North Carolina](https://salesjobs.now/jobs/sales-pathway-program-2027-raleigh-durham-chapel-hill-north-carolina-42ffcb31f67d?utm_source=github&utm_medium=new-grad-sales-list) | Zebulon, NC | $55,000–$95,000/yr | Oct 19 |
+| RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-a3a09402f474?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $50,000–$60,000/yr | Oct 14 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-bfd642c07301?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $50,000–$60,000/yr | Oct 14 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-f612a9d09160?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $50,000–$60,000/yr | Oct 14 |
-| RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-a3a09402f474?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $50,000–$60,000/yr | Oct 14 |
-| Sherwin-Williams | [2027 Management & Sales Training Program- Raleigh NC](https://salesjobs.now/jobs/2027-management-sales-training-program-raleigh-nc-a6e5fdbdb5f5?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC and 16 more places |  | Sep 14 |
-| Sherwin-Williams | [2027 Management & Sales Training Program- Greenville NC](https://salesjobs.now/jobs/2027-management-sales-training-program-greenville-nc-e5c54e339fb5?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC and 14 more places |  | Sep 14 |
-| Sherwin-Williams | [2027 Management & Sales Training Program- Charlotte NC](https://salesjobs.now/jobs/2027-management-sales-training-program-charlotte-nc-757a285b3f6f?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC and 7 more places |  | Sep 14 |
+| Sherwin-Williams | [2027 Management & Sales Training Program- Raleigh NC](https://salesjobs.now/jobs/2027-management-sales-training-program-raleigh-nc-a6e5fdbdb5f5?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC and 16 more places | $55,100/yr | Sep 14 |
+| Sherwin-Williams | [2027 Management & Sales Training Program- Greenville NC](https://salesjobs.now/jobs/2027-management-sales-training-program-greenville-nc-e5c54e339fb5?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC and 14 more places | $55,100/yr | Sep 14 |
+| Sherwin-Williams | [2027 Management & Sales Training Program- Charlotte NC](https://salesjobs.now/jobs/2027-management-sales-training-program-charlotte-nc-757a285b3f6f?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC and 7 more places | $53,000/yr | Sep 14 |
 | Trane Technologies | [Technical Sales Associate Development Program - Services](https://salesjobs.now/jobs/technical-sales-associate-development-program-services-8bed320a1a7a?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $73,000/yr | Aug 31 |
 | Sherwin-Williams | [2026 Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/2026-management-sales-training-program-floorcovering-2b2187aa1bae?utm_source=github&utm_medium=new-grad-sales-list) | Durham, NC and 8 more places |  | Aug 26 |
 | Wesco | [2027 Sales & Operations Development Program (Begins June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-begins-june-2027-b57389e688e9?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA and 24 more places | $24.04–$26.45/hr | Jul 20 |

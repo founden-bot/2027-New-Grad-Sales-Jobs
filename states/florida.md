@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Florida (2027)"
-description: "61 open new grad sales jobs and training programs in Florida, at Sherwin-Williams, Kemper, Mutual of Omaha Mortgage and others. Updated every day."
+description: "68 open new grad sales jobs and training programs in Florida, at Sherwin-Williams, Kemper, Mutual of Omaha Mortgage and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Florida (2027)
 
-**61 open at 19 companies, newest first. Updated Dec 25, 2026.**
+**68 open at 21 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Florida on SalesJobs.Now](https://salesjobs.now/programs?state=florida&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,13 +13,15 @@ Read from the companies' own careers pages. [Florida on SalesJobs.Now](https://s
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-8e43bee67f45?utm_source=github&utm_medium=new-grad-sales-list) | Melbourne, FL |  | Dec 21 |
-| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-0429f3ac6219?utm_source=github&utm_medium=new-grad-sales-list) | Jupiter, FL and 2 more places |  | Dec 21 |
-| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-28a9f52545d4?utm_source=github&utm_medium=new-grad-sales-list) | Lake Worth, FL and 2 more places |  | Dec 21 |
-| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-76f5f362150f?utm_source=github&utm_medium=new-grad-sales-list) | Port Saint Lucie, FL |  | Dec 21 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: South Florida & Islands Market](https://salesjobs.now/?job=3672585c-6f7e-44b7-842d-a9f9e99de9e1&utm_source=github&utm_medium=new-grad-sales-list) | Miami, FL |  | Dec 26 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Florida Tropics Market](https://salesjobs.now/?job=6d2c6dee-d969-443c-b184-8a0ca4210a1b&utm_source=github&utm_medium=new-grad-sales-list) | Fort Lauderdale, FL |  | Dec 26 |
+| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-0429f3ac6219?utm_source=github&utm_medium=new-grad-sales-list) | Jupiter, FL and 2 more places | $55,100/yr | Dec 21 |
+| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-8e43bee67f45?utm_source=github&utm_medium=new-grad-sales-list) | Melbourne, FL | $53,000/yr | Dec 21 |
+| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-28a9f52545d4?utm_source=github&utm_medium=new-grad-sales-list) | Lake Worth, FL and 2 more places | $55,100/yr | Dec 21 |
+| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-76f5f362150f?utm_source=github&utm_medium=new-grad-sales-list) | Port Saint Lucie, FL | $53,000/yr | Dec 21 |
 | Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-3c8df47673e0?utm_source=github&utm_medium=new-grad-sales-list) | Tallahassee, FL |  | Dec 18 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-e35788c692e7?utm_source=github&utm_medium=new-grad-sales-list) | Cape Coral, FL |  | Dec 17 |
-| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-e7e4a277e507?utm_source=github&utm_medium=new-grad-sales-list) | Jacksonville, FL |  | Dec 17 |
+| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-e7e4a277e507?utm_source=github&utm_medium=new-grad-sales-list) | Jacksonville, FL | $53,000/yr | Dec 17 |
 | Trane Technologies | [Technical Sales Associate Development Program - Services](https://salesjobs.now/jobs/technical-sales-associate-development-program-services-457b48902194?utm_source=github&utm_medium=new-grad-sales-list) | Miramar, FL | $73,000/yr OTE | Dec 14 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-58e685863b99?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL |  | Dec 11 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-0c0b21103778?utm_source=github&utm_medium=new-grad-sales-list) | Fort Myers, FL | $25.00/hr | Dec 11 |
@@ -32,6 +34,8 @@ Read from the companies' own careers pages. [Florida on SalesJobs.Now](https://s
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-8965a0e9d01c?utm_source=github&utm_medium=new-grad-sales-list) | Naples, FL | $15.01–$20/hr | Dec 1 |
 | 3MG Roofing & Solar | [Roofing Sales Trainee](https://salesjobs.now/jobs/roofing-sales-trainee-721f6601e4f3?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL | $34,000/yr | Nov 25 |
 | CarMax | [Floor Sales Consultant Trainee](https://salesjobs.now/jobs/floor-sales-consultant-trainee-895e9e2d49b7?utm_source=github&utm_medium=new-grad-sales-list) | Hialeah, FL | $20/hr | Nov 24 |
+| Raymond James | [Financial Advisor Trainee (Winter Park, FL)](https://salesjobs.now/jobs/financial-advisor-trainee-winter-park-fl-3057987af567?utm_source=github&utm_medium=new-grad-sales-list) | Winter Park, FL |  | Nov 19 |
+| Raymond James | [AMP Financial Advisor Trainee (Orlando, FL)](https://salesjobs.now/jobs/amp-financial-advisor-trainee-orlando-fl-5d5ed8650f67?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL |  | Nov 19 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-919de0a5d641?utm_source=github&utm_medium=new-grad-sales-list) | Tampa, FL and 2 more places |  | Nov 18 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-0103ba039f86?utm_source=github&utm_medium=new-grad-sales-list) | Sarasota, FL | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-9bc14ff08fce?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL | $100,000/yr | Nov 17 |
@@ -41,10 +45,13 @@ Read from the companies' own careers pages. [Florida on SalesJobs.Now](https://s
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-6d72e58bb29b?utm_source=github&utm_medium=new-grad-sales-list) | The Villages, FL | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-a195a7dbedfb?utm_source=github&utm_medium=new-grad-sales-list) | Miami, FL | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-c170778917cc?utm_source=github&utm_medium=new-grad-sales-list) | West Palm Beach, FL | $100,000/yr | Nov 17 |
-| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-06286d0befff?utm_source=github&utm_medium=new-grad-sales-list) | Lake Worth, FL |  | Nov 13 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: West Florida Market (South)](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-west-florida-market-south-0db9232a6d81?utm_source=github&utm_medium=new-grad-sales-list) | Sarasota, FL |  | Nov 16 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: North Florida Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-north-florida-market-71545bf646d8?utm_source=github&utm_medium=new-grad-sales-list) | Jacksonville, FL |  | Nov 16 |
+| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-06286d0befff?utm_source=github&utm_medium=new-grad-sales-list) | Lake Worth, FL | $55,100/yr | Nov 13 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Central Florida](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-central-florida-0412b66d52f6?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL |  | Nov 13 |
 | Daikin Applied | [Ignite Sales Development Program - Orlando, FL - July 2027](https://salesjobs.now/jobs/ignite-sales-development-program-orlando-fl-july-2027-e9a06b434ae0?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL | $34/hr | Nov 11 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-d498d0270d58?utm_source=github&utm_medium=new-grad-sales-list) | Lakeland, FL |  | Nov 10 |
-| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-3ab3f809060e?utm_source=github&utm_medium=new-grad-sales-list) | Gainesville, FL and 2 more places |  | Nov 10 |
+| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-3ab3f809060e?utm_source=github&utm_medium=new-grad-sales-list) | Gainesville, FL and 2 more places | $53,000/yr | Nov 10 |
 | Enterprise Mobility | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-9248e59b88fe?utm_source=github&utm_medium=new-grad-sales-list) | Florida | $52,500/yr | Nov 10 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-fe057a8fe37c?utm_source=github&utm_medium=new-grad-sales-list) | Davenport, FL | $68,200–$87,100/yr | Nov 9 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-e1a0190041cb?utm_source=github&utm_medium=new-grad-sales-list) | Daytona Beach, FL | $25.00/hr | Nov 7 |
@@ -52,7 +59,7 @@ Read from the companies' own careers pages. [Florida on SalesJobs.Now](https://s
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-18e42049c751?utm_source=github&utm_medium=new-grad-sales-list) | Pompano Beach, FL | $15.01–$20/hr | Nov 7 |
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-f7390e615e0f?utm_source=github&utm_medium=new-grad-sales-list) | Hialeah, FL | $15.01–$20/hr | Nov 7 |
 | Terminix | [Sales Trainee Resi](https://salesjobs.now/jobs/sales-trainee-resi-06e53b576f3b?utm_source=github&utm_medium=new-grad-sales-list) | Melbourne, FL |  | Nov 6 |
-| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-4a7b1a029a9f?utm_source=github&utm_medium=new-grad-sales-list) | Fort Lauderdale, FL and 1 more place |  | Nov 6 |
+| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-4a7b1a029a9f?utm_source=github&utm_medium=new-grad-sales-list) | Fort Lauderdale, FL and 1 more place | $55,100/yr | Nov 6 |
 | Convergint | [2027 College Development Program - Sales in Orlando, FL](https://salesjobs.now/jobs/2027-college-development-program-sales-in-orlando-fl-a0ca9107bb25?utm_source=github&utm_medium=new-grad-sales-list) | Lake Mary, FL |  | Nov 2 |
 | Convergint | [2027 College Development Program - Sales in Miami, FL](https://salesjobs.now/jobs/2027-college-development-program-sales-in-miami-fl-d08407142ec7?utm_source=github&utm_medium=new-grad-sales-list) | Miami, FL |  | Nov 2 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c18f1eef325a?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL | $20.50/hr | Oct 28 |

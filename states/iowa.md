@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Iowa (2027)"
-description: "19 open new grad sales jobs and training programs in Iowa, at Enterprise Mobility, Sherwin-Williams, Buckeye Corrugated (BCI) and others. Updated every day."
+description: "20 open new grad sales jobs and training programs in Iowa, at Enterprise Mobility, Sherwin-Williams, Bank of America and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Iowa (2027)
 
-**19 open at 9 companies, newest first. Updated Dec 25, 2026.**
+**20 open at 10 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Iowa on SalesJobs.Now](https://salesjobs.now/programs?state=iowa&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -27,6 +27,7 @@ Read from the companies' own careers pages. [Iowa on SalesJobs.Now](https://sale
 | Enterprise Mobility | [Sales Management Trainee - Pella, IA](https://salesjobs.now/jobs/sales-management-trainee-pella-ia-bc373a10ee24?utm_source=github&utm_medium=new-grad-sales-list) | Iowa | $49,202.40/yr | Nov 10 |
 | Enterprise Mobility | [Sales Management Trainee - Des Moines, IA](https://salesjobs.now/jobs/sales-management-trainee-des-moines-ia-198f2688d0a7?utm_source=github&utm_medium=new-grad-sales-list) | Iowa | $49,202.40/yr | Nov 10 |
 | Enterprise Mobility | [Sales Management Trainee - Cedar Rapids, IA](https://salesjobs.now/jobs/sales-management-trainee-cedar-rapids-ia-91685f5636d2?utm_source=github&utm_medium=new-grad-sales-list) | Iowa | $49,202.40/yr | Nov 10 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Mid Land Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-mid-land-market-170ba8bd1244?utm_source=github&utm_medium=new-grad-sales-list) | West Des Moines, IA | $80,000–$90,000/yr | Nov 9 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Omaha)](https://salesjobs.now/jobs/2027-management-sales-training-program-omaha-9ac07a40d224?utm_source=github&utm_medium=new-grad-sales-list) | Omaha, NE and 14 more places |  | Nov 7 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-379d211ac78f?utm_source=github&utm_medium=new-grad-sales-list) | Cedar Rapids, IA |  | Nov 5 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-031549886ef4?utm_source=github&utm_medium=new-grad-sales-list) | Davenport, IA |  | Oct 30 |

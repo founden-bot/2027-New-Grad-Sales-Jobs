@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in New Jersey (2027)"
-description: "17 open new grad sales jobs and training programs in New Jersey, at 3 Day Blinds, Enterprise Mobility, Sherwin-Williams and others. Updated every day."
+description: "22 open new grad sales jobs and training programs in New Jersey, at 3 Day Blinds, Bank of America, Enterprise Mobility and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in New Jersey (2027)
 
-**17 open at 8 companies, newest first. Updated Dec 25, 2026.**
+**22 open at 9 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [New Jersey on SalesJobs.Now](https://salesjobs.now/programs?state=new-jersey&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,8 @@ Read from the companies' own careers pages. [New Jersey on SalesJobs.Now](https:
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Northern New Jersey Market](https://salesjobs.now/?job=95d147b1-a88c-4ff0-b685-6378c66c98e3&utm_source=github&utm_medium=new-grad-sales-list) | Wayne, NJ |  | Dec 26 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Delaware South Jersey Market](https://salesjobs.now/?job=d772be33-0706-47ed-8016-a72576ff8f51&utm_source=github&utm_medium=new-grad-sales-list) | Mount Laurel, NJ |  | Dec 26 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-0770171b90a4?utm_source=github&utm_medium=new-grad-sales-list) | Cranbury, NJ | $27/hr | Dec 16 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-97963ebdafa0?utm_source=github&utm_medium=new-grad-sales-list) | Swedesboro, NJ | $25/hr | Dec 16 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (New Jersey Coastal)](https://salesjobs.now/jobs/2027-management-sales-training-program-new-jersey-coastal-c0eae9d81199?utm_source=github&utm_medium=new-grad-sales-list) | Mays Landing, NJ and 7 more places |  | Nov 24 |
@@ -25,6 +27,9 @@ Read from the companies' own careers pages. [New Jersey on SalesJobs.Now](https:
 | Enterprise Mobility | [Sales Management Trainee - South Jersey (Philly Metro)](https://salesjobs.now/jobs/sales-management-trainee-south-jersey-philly-metro-38da6729f38f?utm_source=github&utm_medium=new-grad-sales-list) | New Jersey | $57,530/yr OTE | Nov 10 |
 | Enterprise Mobility | [Sales Management Trainee - Central NJ (Princeton)](https://salesjobs.now/jobs/sales-management-trainee-central-nj-princeton-723a787bad92?utm_source=github&utm_medium=new-grad-sales-list) | New Jersey | $57,530/yr OTE | Nov 10 |
 | Enterprise Mobility | [Sales Management Trainee - Atlantic & Cape May Counties, NJ (Egg Harbor Township)](https://salesjobs.now/jobs/sales-management-trainee-atlantic-cape-may-counties-nj-egg-harbor-township-c33d7b94b3fb?utm_source=github&utm_medium=new-grad-sales-list) | New Jersey | $57,530/yr OTE | Nov 10 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Northern New Jersey Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-northern-new-jersey-market-5ed1c9890a7a?utm_source=github&utm_medium=new-grad-sales-list) | Paramus, NJ | $80,000–$90,000/yr | Nov 6 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Morristown Short Hills Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-morristown-short-hills-89dfffd9d378?utm_source=github&utm_medium=new-grad-sales-list) | Florham Park, NJ | $80,000–$90,000/yr | Nov 6 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Bridgewater & Associates Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-bridgewater-associates-feefe483a4bd?utm_source=github&utm_medium=new-grad-sales-list) | Bridgewater, NJ | $80,000–$90,000/yr | Nov 6 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-f4c01e8f10f3?utm_source=github&utm_medium=new-grad-sales-list) | Fort Lee, NJ | $68,200–$87,100/yr | Nov 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ce4acfe428d3?utm_source=github&utm_medium=new-grad-sales-list) | Cherry Hill, NJ | $68,200–$87,100/yr | Nov 1 |
 | Dun & Bradstreet | [2027 Enterprise Sales Development Program](https://salesjobs.now/jobs/2027-enterprise-sales-development-program-1ddd31cdd23d?utm_source=github&utm_medium=new-grad-sales-list) | Florham Park, NJ | $55,300–$92,900/yr | Oct 15 |

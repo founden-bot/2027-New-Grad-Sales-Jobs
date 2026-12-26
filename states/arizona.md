@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Arizona (2027)"
-description: "23 open new grad sales jobs and training programs in Arizona, at Sherwin-Williams, Johnson Controls, Penske Truck Leasing and others. Updated every day."
+description: "28 open new grad sales jobs and training programs in Arizona, at Bank of America, Sherwin-Williams, Johnson Controls and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Arizona (2027)
 
-**23 open at 18 companies, newest first. Updated Dec 25, 2026.**
+**28 open at 21 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Arizona on SalesJobs.Now](https://salesjobs.now/programs?state=arizona&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,8 +13,11 @@ Read from the companies' own careers pages. [Arizona on SalesJobs.Now](https://s
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Tucson Market](https://salesjobs.now/?job=0dc5009b-f6df-4699-ae9c-8cee490ce8bb&utm_source=github&utm_medium=new-grad-sales-list) | Tucson, AZ |  | Dec 26 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Phoenix Market](https://salesjobs.now/?job=88501965-0767-4e91-8c1f-f6c382d71475&utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ |  | Dec 26 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ec56b69a0dd0?utm_source=github&utm_medium=new-grad-sales-list) | Sierra Vista, AZ |  | Dec 23 |
 | Johnson Controls | [BEST Technical Sales Trainee - HVAC Controls](https://salesjobs.now/jobs/best-technical-sales-trainee-hvac-controls-7a81b9f4a29c?utm_source=github&utm_medium=new-grad-sales-list) | Tempe, AZ | $98,600/yr | Dec 18 |
+| Ameriprise Financial | [Client Service Associate (CSA) / Financial Advisor Trainee](https://salesjobs.now/jobs/client-service-associate-csa-financial-advisor-trainee-f5611ed1791e?utm_source=github&utm_medium=new-grad-sales-list) | Scottsdale, AZ |  | Dec 18 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - Southern Arizona](https://salesjobs.now/jobs/2027-management-sales-training-program-southern-arizona-2a9b2c2ae37c?utm_source=github&utm_medium=new-grad-sales-list) | Tucson, AZ and 6 more places |  | Dec 10 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-2db3c6d36c66?utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ | $25.00/hr | Dec 10 |
 | Sonepar | [Sales Trainee Program Associate - Mesa, AZ](https://salesjobs.now/jobs/sales-trainee-program-associate-mesa-az-ff36da35c3a0?utm_source=github&utm_medium=new-grad-sales-list) | Mesa, AZ | $65,000/yr | Dec 5 |
@@ -23,8 +26,10 @@ Read from the companies' own careers pages. [Arizona on SalesJobs.Now](https://s
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-c2f27c960f37?utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ | $100,000/yr | Nov 17 |
 | Builders FirstSource | [Sales Trainee Sales - Inside Sales](https://salesjobs.now/jobs/sales-trainee-sales-inside-sales-2ef11a9562a3?utm_source=github&utm_medium=new-grad-sales-list) | Surprise, AZ |  | Nov 12 |
 | Oshkosh Corporation | [Sales Trainee - Access Equipment - West Coast](https://salesjobs.now/jobs/sales-trainee-access-equipment-west-coast-3349aebce37d?utm_source=github&utm_medium=new-grad-sales-list) | Arizona | $51,400–$79,200/yr | Nov 8 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Greater Arizona Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-greater-arizona-market-faf948838fbb?utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ |  | Nov 6 |
 | Shamrock Trading Corporation | [Carrier Sales Representative - December 2026 Graduates](https://salesjobs.now/jobs/carrier-sales-representative-december-2026-graduates-0fb28afc63d1?utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ |  | Nov 3 |
 | Convergint | [2027 College Development Program - Sales in Phoenix, AZ](https://salesjobs.now/jobs/2027-college-development-program-sales-in-phoenix-az-c399613e021b?utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ |  | Nov 2 |
+| Raymond James | [Financial Advisor Trainee (Scottsdale, AZ)](https://salesjobs.now/jobs/financial-advisor-trainee-scottsdale-az-210ee452a460?utm_source=github&utm_medium=new-grad-sales-list) | Scottsdale, AZ |  | Oct 27 |
 | United Rentals | [Sales Development Program Sales Associate - Trench Safety](https://salesjobs.now/jobs/sales-development-program-sales-associate-trench-safety-a284e66845a3?utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ |  | Oct 20 |
 | UnitedHealth Group | [Sales Support Rotation Program - Phoenix, AZ](https://salesjobs.now/jobs/sales-support-rotation-program-phoenix-az-0f1d46b3aee2?utm_source=github&utm_medium=new-grad-sales-list) | Tempe, AZ | $20–$36/hr | Oct 6 |
 | Johnson Controls | [BEST Technical Sales Trainee - Fire - Tucson, AZ](https://salesjobs.now/jobs/best-technical-sales-trainee-fire-tucson-az-284448e92996?utm_source=github&utm_medium=new-grad-sales-list) | Tucson, AZ | $89,000/yr | Oct 5 |

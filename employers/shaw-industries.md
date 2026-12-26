@@ -5,7 +5,7 @@ description: "5 open new grad sales jobs and training programs at Shaw Industrie
 
 # Shaw Industries: new grad sales jobs and training programs (2027)
 
-**5 open, newest first. Updated Dec 25, 2026.**
+**5 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own careers page. [Shaw Industries on SalesJobs.Now](https://salesjobs.now/platforms/shaw-industries?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 

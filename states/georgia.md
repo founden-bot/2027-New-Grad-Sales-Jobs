@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Georgia (2027)"
-description: "46 open new grad sales jobs and training programs in Georgia, at Sherwin-Williams, Kemper, 3 Day Blinds and others. Updated every day."
+description: "48 open new grad sales jobs and training programs in Georgia, at Sherwin-Williams, Kemper, 3 Day Blinds and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Georgia (2027)
 
-**46 open at 25 companies, newest first. Updated Dec 25, 2026.**
+**48 open at 26 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Georgia on SalesJobs.Now](https://salesjobs.now/programs?state=georgia&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -26,6 +26,8 @@ Read from the companies' own careers pages. [Georgia on SalesJobs.Now](https://s
 | Hewlett Packard Enterprise | [Customer Technical Solution Consultant Graduate](https://salesjobs.now/jobs/customer-technical-solution-consultant-graduate-759c116fc895?utm_source=github&utm_medium=new-grad-sales-list) | Alpharetta, GA | $53,600–$107,400/yr | Nov 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-268641d8058f?utm_source=github&utm_medium=new-grad-sales-list) | Rome, GA |  | Nov 13 |
 | Enterprise Mobility | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-dea8737c1e67?utm_source=github&utm_medium=new-grad-sales-list) | Georgia | $53,105/yr | Nov 10 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Greater Atlanta Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-greater-atlanta-market-395ceff7470e?utm_source=github&utm_medium=new-grad-sales-list) | Alpharetta, GA |  | Nov 10 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Atlanta Buckhead & Assoc. Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-atlanta-buckhead-assoc-7833bde6dbc9?utm_source=github&utm_medium=new-grad-sales-list) | Atlanta, GA |  | Nov 10 |
 | Actalent | [Sales Development Representative Trainee](https://salesjobs.now/jobs/sales-development-representative-trainee-2f173b2274d4?utm_source=github&utm_medium=new-grad-sales-list) | Atlanta, GA | $45,000/yr | Nov 9 |
 | Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-a412f41b5654?utm_source=github&utm_medium=new-grad-sales-list) | Atlanta, GA and 10 more places |  | Nov 7 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-76cce955037a?utm_source=github&utm_medium=new-grad-sales-list) | Albany, GA | $25.00/hr | Nov 7 |
@@ -47,8 +49,8 @@ Read from the companies' own careers pages. [Georgia on SalesJobs.Now](https://s
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-925250b5d016?utm_source=github&utm_medium=new-grad-sales-list) | Albany, GA |  | Sep 21 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-8d3dea4d03c5?utm_source=github&utm_medium=new-grad-sales-list) | Valdosta, GA |  | Sep 21 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-f08e58cd2fb7?utm_source=github&utm_medium=new-grad-sales-list) | Tifton, GA |  | Sep 15 |
-| Sherwin-Williams | [2027 Management & Sales Training Program- Savannah GA](https://salesjobs.now/jobs/2027-management-sales-training-program-savannah-ga-ac87b046a02d?utm_source=github&utm_medium=new-grad-sales-list) | Savannah, GA and 1 more place |  | Sep 14 |
-| Sherwin-Williams | [2027 Management & Sales Training Program- Columbia SC](https://salesjobs.now/jobs/2027-management-sales-training-program-columbia-sc-c0856f8c97bf?utm_source=github&utm_medium=new-grad-sales-list) | Columbia, SC and 6 more places |  | Sep 14 |
+| Sherwin-Williams | [2027 Management & Sales Training Program- Savannah GA](https://salesjobs.now/jobs/2027-management-sales-training-program-savannah-ga-ac87b046a02d?utm_source=github&utm_medium=new-grad-sales-list) | Savannah, GA and 1 more place | $53,000/yr | Sep 14 |
+| Sherwin-Williams | [2027 Management & Sales Training Program- Columbia SC](https://salesjobs.now/jobs/2027-management-sales-training-program-columbia-sc-c0856f8c97bf?utm_source=github&utm_medium=new-grad-sales-list) | Columbia, SC and 6 more places | $53,000/yr | Sep 14 |
 | Shaw Industries | [Commercial Sales Trainee 2027](https://salesjobs.now/jobs/commercial-sales-trainee-2027-8ece528b233e?utm_source=github&utm_medium=new-grad-sales-list) | Cartersville, GA |  | Sep 10 |
 | The Home Depot | [Outside Sales Representative Trainee - Atlanta, GA](https://salesjobs.now/jobs/outside-sales-representative-trainee-atlanta-ga-ec76c3ae1d36?utm_source=github&utm_medium=new-grad-sales-list) | Georgia |  | Sep 1 |
 | Ciena | [Technical Sales Development Program](https://salesjobs.now/jobs/technical-sales-development-program-34fe808debce?utm_source=github&utm_medium=new-grad-sales-list) | Atlanta, GA | $74,000/yr | Sep 1 |

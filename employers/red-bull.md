@@ -5,7 +5,7 @@ description: "70 open new grad sales jobs and training programs at Red Bull. Upd
 
 # Red Bull: new grad sales jobs and training programs (2027)
 
-**70 open, newest first. Updated Dec 25, 2026.**
+**70 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own careers page. [Red Bull on SalesJobs.Now](https://salesjobs.now/platforms/red-bull?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 

@@ -5,7 +5,7 @@ description: "25 open new grad sales jobs and training programs in Minnesota, at
 
 # New grad sales jobs and training programs in Minnesota (2027)
 
-**25 open at 13 companies, newest first. Updated Dec 25, 2026.**
+**25 open at 13 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Minnesota on SalesJobs.Now](https://salesjobs.now/programs?state=minnesota&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in California (2027)"
-description: "72 open new grad sales jobs and training programs in California, at Mutual of Omaha Mortgage, 3 Day Blinds, Penske Truck Leasing and others. Updated every day."
+description: "90 open new grad sales jobs and training programs in California, at Bank of America, Mutual of Omaha Mortgage, 3 Day Blinds and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in California (2027)
 
-**72 open at 28 companies, newest first. Updated Dec 25, 2026.**
+**90 open at 30 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [California on SalesJobs.Now](https://salesjobs.now/programs?state=california&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,10 @@ Read from the companies' own careers pages. [California on SalesJobs.Now](https:
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Raymond James | [Financial Advisor Trainee (Woodland Hills, CA)](https://salesjobs.now/?job=c794f0e4-b210-4b47-ba7b-15f87f7284c2&utm_source=github&utm_medium=new-grad-sales-list) | Woodland Hills, CA |  | Dec 26 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Valley Coast Market](https://salesjobs.now/?job=2c0b9392-bd05-4df9-834c-d7d2087752b5&utm_source=github&utm_medium=new-grad-sales-list) | Woodland Hills, CA |  | Dec 26 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Pasadena Central Valley Market](https://salesjobs.now/?job=25895b97-ce7c-4bd2-8a6b-95b42a6a0393&utm_source=github&utm_medium=new-grad-sales-list) | Pasadena, CA |  | Dec 26 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: East Bay Market](https://salesjobs.now/?job=01b9b2a0-9df6-48eb-b985-7fc6fca9702b&utm_source=github&utm_medium=new-grad-sales-list) | Walnut Creek, CA |  | Dec 26 |
 | Tencent | [Tencent Cloud Sales Trainee](https://salesjobs.now/jobs/tencent-cloud-sales-trainee-2c9b943bedd0?utm_source=github&utm_medium=new-grad-sales-list) | California-Palo Alto, CA | $79,800.00–$97,700.00/yr | Dec 24 |
 | Patsnap | [Sales Development Representative (Life Science Graduates)](https://salesjobs.now/jobs/sales-development-representative-life-science-graduates-6c4fd5105d00?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $72,384/yr | Dec 22 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-3786b4eb6da3?utm_source=github&utm_medium=new-grad-sales-list) | Los Angeles, CA | $21.62–$23.96/hr | Dec 18 |
@@ -29,6 +33,7 @@ Read from the companies' own careers pages. [California on SalesJobs.Now](https:
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-89db4e8da086?utm_source=github&utm_medium=new-grad-sales-list) | Irwindale, CA | $21.62–$23.96/hr | Dec 9 |
 | Tencent | [Tencent Cloud Sales Trainee](https://salesjobs.now/jobs/tencent-cloud-sales-trainee-c9e0d1aecfb2?utm_source=github&utm_medium=new-grad-sales-list) | California-Los Angeles, CA | $80,168.00–$95,000.00/yr | Dec 7 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - Los Angeles District](https://salesjobs.now/jobs/2027-management-sales-training-program-los-angeles-district-715d947837bc?utm_source=github&utm_medium=new-grad-sales-list) | Los Angeles, CA and 15 more places |  | Dec 7 |
+| Raymond James | [Financial Advisor Trainee (San Diego, CA)](https://salesjobs.now/jobs/financial-advisor-trainee-san-diego-ca-953f2d6f6030?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $35,152–$75,000/yr | Dec 7 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-1dc4428a7410?utm_source=github&utm_medium=new-grad-sales-list) | Santa Ana, CA | $57,824/yr | Dec 7 |
 | Analog Devices | [Graduate Rotational Development Program – Field Sales Engineer](https://salesjobs.now/jobs/graduate-rotational-development-program-field-sales-engineer-166cf5a7347c?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $87,188–$119,906/yr | Dec 3 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Sacramento)](https://salesjobs.now/jobs/2027-management-sales-training-program-sacramento-a27366a9f0d8?utm_source=github&utm_medium=new-grad-sales-list) | Sacramento, CA and 4 more places |  | Dec 2 |
@@ -45,6 +50,10 @@ Read from the companies' own careers pages. [California on SalesJobs.Now](https:
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-0db071b2b23d?utm_source=github&utm_medium=new-grad-sales-list) | San Bernardino, CA | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-6473929392b6?utm_source=github&utm_medium=new-grad-sales-list) | California | $100,000/yr | Nov 17 |
 | Rexel | [2027 Sales & Operations Development Program (Starting June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-starting-june-2027-df703278daf4?utm_source=github&utm_medium=new-grad-sales-list) | Fresno, CA | $28–$30/hr | Nov 16 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: West LA Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-west-la-market-71aa0c96adf6?utm_source=github&utm_medium=new-grad-sales-list) | Los Angeles, CA | $80,000–$90,000/yr | Nov 16 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: San Diego & Associates Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-san-diego-associates-e9f1ddd0ab4e?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $80,000–$90,000/yr | Nov 16 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Sacramento Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-sacramento-market-def451e80eff?utm_source=github&utm_medium=new-grad-sales-list) | Sacramento, CA | $80,000–$90,000/yr | Nov 16 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Los Angeles Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-los-angeles-market-2e5743cc8f03?utm_source=github&utm_medium=new-grad-sales-list) | Los Angeles, CA | $80,000–$90,000/yr | Nov 16 |
 | Builders FirstSource | [Sales Trainee Sales - Outside Sales](https://salesjobs.now/jobs/sales-trainee-sales-outside-sales-1524c28caf33?utm_source=github&utm_medium=new-grad-sales-list) | Perris, CA |  | Nov 12 |
 | Builders FirstSource | [Sales Trainee Sales - Outside Sales](https://salesjobs.now/jobs/sales-trainee-sales-outside-sales-2d744fffbdbf?utm_source=github&utm_medium=new-grad-sales-list) | Escondido, CA |  | Nov 12 |
 | Builders FirstSource | [Sales Trainee Sales - Outside Sales](https://salesjobs.now/jobs/sales-trainee-sales-outside-sales-a667c44c2cdb?utm_source=github&utm_medium=new-grad-sales-list) | Riverside, CA |  | Nov 12 |
@@ -52,15 +61,22 @@ Read from the companies' own careers pages. [California on SalesJobs.Now](https:
 | Builders FirstSource | [Millwork Sales - Trainee](https://salesjobs.now/jobs/millwork-sales-trainee-1c12c0bf5c7a?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA |  | Nov 12 |
 | Enterprise Mobility | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-1d2466123c00?utm_source=github&utm_medium=new-grad-sales-list) | California | $23.28/hr | Nov 10 |
 | Convergint | [College Development Program - Sales in San Diego, CA](https://salesjobs.now/jobs/college-development-program-sales-in-san-diego-ca-fd632450572e?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $66,400–$78,500/yr | Nov 10 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Pasadena Central Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-pasadena-central-market-1691f20eb919?utm_source=github&utm_medium=new-grad-sales-list) | Pasadena, CA | $80,000–$90,000/yr | Nov 9 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Greater Orange County Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-greater-orange-county-565e32ddf599?utm_source=github&utm_medium=new-grad-sales-list) | Newport Beach, CA | $80,000–$90,000/yr | Nov 9 |
 | Grainger | [Sales Accelerator Program - Government & Healthcare](https://salesjobs.now/jobs/sales-accelerator-program-government-healthcare-17f7fcb6c986?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $26.44/hr | Nov 7 |
 | Grainger | [Sales Accelerator Program - Commercial & Manufacturing](https://salesjobs.now/jobs/sales-accelerator-program-commercial-manufacturing-d0d98b17d8ad?utm_source=github&utm_medium=new-grad-sales-list) | Los Angeles, CA | $26.44/hr | Nov 7 |
 | CarMax | [Sales Consultant Trainee - Full Time](https://salesjobs.now/jobs/sales-consultant-trainee-full-time-923fc09a79f5?utm_source=github&utm_medium=new-grad-sales-list) | Sacramento, CA | $16.91–$20/hr | Nov 7 |
 | CarMax | [CA Sales Consultant Trainee](https://salesjobs.now/jobs/ca-sales-consultant-trainee-1e270265e75a?utm_source=github&utm_medium=new-grad-sales-list) | Sacramento, CA | $16.91–$20/hr | Nov 7 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Silicon Valley Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-silicon-valley-market-fdbf17896231?utm_source=github&utm_medium=new-grad-sales-list) | San Jose, CA | $80,000–$90,000/yr | Nov 6 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: San Francisco Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-san-francisco-market-2ed77ee8618b?utm_source=github&utm_medium=new-grad-sales-list) | San Francisco, CA | $80,000–$90,000/yr | Nov 6 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Palo Alto Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-palo-alto-market-4c1d0820cf57?utm_source=github&utm_medium=new-grad-sales-list) | Palo Alto, CA | $80,000–$90,000/yr | Nov 6 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: East Bay Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-east-bay-market-756f2745440c?utm_source=github&utm_medium=new-grad-sales-list) | Walnut Creek, CA | $80,000–$90,000/yr | Nov 6 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-bb7e0e561a0c?utm_source=github&utm_medium=new-grad-sales-list) | Laguna Hills, CA | $50,000–$60,000/yr | Nov 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-cc5c94a0ff6b?utm_source=github&utm_medium=new-grad-sales-list) | San Bernardino, CA | $68,200–$87,100/yr | Nov 1 |
 | Johnson Controls | [BEST Technical Sales Trainee - Fire - San Francisco, CA](https://salesjobs.now/jobs/best-technical-sales-trainee-fire-san-francisco-ca-a253d1db6e2c?utm_source=github&utm_medium=new-grad-sales-list) | San Francisco, CA | $89,800/yr | Oct 31 |
 | Salesforce | [Business Development Associate (Early Career)](https://salesjobs.now/jobs/business-development-associate-early-career-a431eeb2000a?utm_source=github&utm_medium=new-grad-sales-list) | San Francisco, CA | $69,500/yr | Oct 30 |
 | Keysight | [Inside Sales Representative, Recent Graduate](https://salesjobs.now/jobs/inside-sales-representative-recent-graduate-4b7f377a389e?utm_source=github&utm_medium=new-grad-sales-list) | Santa Clara, CA | $169,010/yr | Oct 22 |
+| Raymond James | [Financial Advisor Trainee (Coast and Valley)](https://salesjobs.now/jobs/financial-advisor-trainee-coast-and-valley-755740b0bf35?utm_source=github&utm_medium=new-grad-sales-list) | Santa Barbara, CA | $70,304–$75,000/yr | Oct 20 |
 | Keysight | [RF/uW Solutions Engineer, Recent Graduate](https://salesjobs.now/jobs/rf-uw-solutions-engineer-recent-graduate-a40d02fa3f9c?utm_source=github&utm_medium=new-grad-sales-list) | El Segundo, CA | $97,490/yr | Oct 19 |
 | Rexel | [2027 Sales & Operations Development Program (Starting June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-starting-june-2027-563c9440fc59?utm_source=github&utm_medium=new-grad-sales-list) | Anaheim, CA | $28–$30/hr | Oct 15 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-0a082bfe45d3?utm_source=github&utm_medium=new-grad-sales-list) | Laguna Hills, CA | $50,000–$60,000/yr | Oct 14 |
@@ -72,6 +88,7 @@ Read from the companies' own careers pages. [California on SalesJobs.Now](https:
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-b1057ea97323?utm_source=github&utm_medium=new-grad-sales-list) | Stockton, CA |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-6f4e167da638?utm_source=github&utm_medium=new-grad-sales-list) | Sacramento, CA |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-348bd5501c26?utm_source=github&utm_medium=new-grad-sales-list) | San Francisco, CA |  | Sep 15 |
+| Raymond James | [Financial Advisor Trainee (Modesto, CA)](https://salesjobs.now/jobs/financial-advisor-trainee-modesto-ca-bab83815e467?utm_source=github&utm_medium=new-grad-sales-list) | Modesto, CA | $70,304–$77,000/yr | Sep 14 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-af118f76e429?utm_source=github&utm_medium=new-grad-sales-list) | Ventura, CA | $68,200–$87,100/yr | Sep 4 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-5947ce6ed0cd?utm_source=github&utm_medium=new-grad-sales-list) | Riverside, CA | $68,200–$87,100/yr | Sep 4 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-1ee2dca1109b?utm_source=github&utm_medium=new-grad-sales-list) | San Francisco, CA | $68,200–$87,100/yr | Sep 4 |
@@ -79,9 +96,10 @@ Read from the companies' own careers pages. [California on SalesJobs.Now](https:
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-7c5e2f11de1d?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $68,200–$87,100/yr | Sep 4 |
 | Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-eb166e097c6f?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $78,840/yr | Aug 31 |
 | Rexel | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-b5693f0e11bc?utm_source=github&utm_medium=new-grad-sales-list) | Anaheim, CA | $55,000–$60,000/yr | Aug 31 |
+| Raymond James | [AMP Financial Advisor Trainee](https://salesjobs.now/jobs/amp-financial-advisor-trainee-56a838d1f508?utm_source=github&utm_medium=new-grad-sales-list) | Beverly Hills, CA | $70,304–$75,000/yr | Aug 28 |
 | McWane | [Tyler Union - Sales Trainee (Southwest Region)](https://salesjobs.now/jobs/tyler-union-sales-trainee-southwest-region-6682d354d162?utm_source=github&utm_medium=new-grad-sales-list) | Riverside, CA |  | Aug 13 |
 | Wesco | [2027 Sales & Operations Development Program (Begins June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-begins-june-2027-b57389e688e9?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA and 24 more places | $24.04–$26.45/hr | Jul 20 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-b7f740d25b8a?utm_source=github&utm_medium=new-grad-sales-list) | Branch LAX South Gate, CA | $31.05–$46.60/hr | Jul 17 |
 | IXL Learning | [Associate Educational Sales Consultant, Inside Sales, New Grad](https://salesjobs.now/jobs/associate-educational-sales-consultant-inside-sales-new-grad-58fd818febea?utm_source=github&utm_medium=new-grad-sales-list) | San Mateo, CA | $25–$26/hr | Jun 15 |
 | Sherwin-Williams | [2026 Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/2026-management-sales-training-program-floorcovering-0a44a85345ec?utm_source=github&utm_medium=new-grad-sales-list) | Downey, CA and 7 more places |  | Dec 11, 2025 |
-| Service Corporation International | [Sales Trainee (Rose Hills)](https://salesjobs.now/jobs/sales-trainee-rose-hills-a63c1d2ffffa?utm_source=github&utm_medium=new-grad-sales-list) | Whittier, CA |  | Feb 4, 2022 |
+| Service Corporation International | [Sales Trainee (Rose Hills)](https://salesjobs.now/jobs/sales-trainee-rose-hills-a63c1d2ffffa?utm_source=github&utm_medium=new-grad-sales-list) | Whittier, CA | $25,000/yr | Feb 4, 2022 |

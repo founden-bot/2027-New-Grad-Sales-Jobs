@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Pennsylvania (2027)"
-description: "54 open new grad sales jobs and training programs in Pennsylvania, at Enterprise Mobility, Penske Truck Leasing, Red Bull and others. Updated every day."
+description: "57 open new grad sales jobs and training programs in Pennsylvania, at Enterprise Mobility, Penske Truck Leasing, Red Bull and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Pennsylvania (2027)
 
-**54 open at 16 companies, newest first. Updated Dec 25, 2026.**
+**57 open at 17 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Pennsylvania on SalesJobs.Now](https://salesjobs.now/programs?state=pennsylvania&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Read from the companies' own careers pages. [Pennsylvania on SalesJobs.Now](http
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Philadelphia Market](https://salesjobs.now/?job=491744e9-8d50-4b78-9c7f-caf29e99a7d2&utm_source=github&utm_medium=new-grad-sales-list) | Wayne, PA |  | Dec 26 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-58a9d6bef51c?utm_source=github&utm_medium=new-grad-sales-list) | Bensalem, PA |  | Dec 23 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-2f060b995e9b?utm_source=github&utm_medium=new-grad-sales-list) | Lancaster, PA |  | Dec 18 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-acb218d35c5e?utm_source=github&utm_medium=new-grad-sales-list) | Erie, PA | $25/hr | Dec 18 |
@@ -56,6 +57,8 @@ Read from the companies' own careers pages. [Pennsylvania on SalesJobs.Now](http
 | Enterprise Mobility | [Sales Management Trainee - Main Line / Bala Cynwyd](https://salesjobs.now/jobs/sales-management-trainee-main-line-bala-cynwyd-4366c8875491?utm_source=github&utm_medium=new-grad-sales-list) | Pennsylvania | $57,530/yr OTE | Nov 10 |
 | Enterprise Mobility | [Sales Management Trainee - Delaware County / Philadelphia, PA](https://salesjobs.now/jobs/sales-management-trainee-delaware-county-philadelphia-pa-a69198fc718e?utm_source=github&utm_medium=new-grad-sales-list) | Pennsylvania | $57,530/yr OTE | Nov 10 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-445d3bc67673?utm_source=github&utm_medium=new-grad-sales-list) | Philadelphia, PA |  | Nov 7 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Western Pennsylvania Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-western-pennsylvania-744c4c5e9388?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA |  | Nov 6 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Eastern Pennsylvania Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-eastern-pennsylvania-25829c7d2438?utm_source=github&utm_medium=new-grad-sales-list) | Allentown, PA |  | Nov 6 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-dacbac966117?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA | $21.63/hr | Nov 2 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-314fac6cb5ec?utm_source=github&utm_medium=new-grad-sales-list) | Allentown, PA | $100,000/yr | Oct 15 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-0779bd06352d?utm_source=github&utm_medium=new-grad-sales-list) | Altoona, PA |  | Oct 13 |

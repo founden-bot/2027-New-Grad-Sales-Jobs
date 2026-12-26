@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in South Carolina (2027)"
-description: "37 open new grad sales jobs and training programs in South Carolina, at Kemper, Sherwin-Williams, Mills Auto Group and others. Updated every day."
+description: "39 open new grad sales jobs and training programs in South Carolina, at Kemper, Sherwin-Williams, Bank of America and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in South Carolina (2027)
 
-**37 open at 13 companies, newest first. Updated Dec 25, 2026.**
+**39 open at 14 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [South Carolina on SalesJobs.Now](https://salesjobs.now/programs?state=south-carolina&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Read from the companies' own careers pages. [South Carolina on SalesJobs.Now](ht
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Columbia, South Carolina Market](https://salesjobs.now/?job=edfab601-c2a2-4877-8771-cf2dc50de497&utm_source=github&utm_medium=new-grad-sales-list) | Greenville, SC |  | Dec 26 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-70528cd4caa0?utm_source=github&utm_medium=new-grad-sales-list) | Charleston, SC | $22.00/hr | Dec 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-101f7cec2f31?utm_source=github&utm_medium=new-grad-sales-list) | Bennetsville, SC |  | Dec 9 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-4b68bb2fe7ea?utm_source=github&utm_medium=new-grad-sales-list) | Dillon, SC |  | Dec 9 |
@@ -28,6 +29,7 @@ Read from the companies' own careers pages. [South Carolina on SalesJobs.Now](ht
 | Builders FirstSource | [Sales Trainee - Pawleys Island, SC](https://salesjobs.now/jobs/sales-trainee-pawleys-island-sc-819f1f345352?utm_source=github&utm_medium=new-grad-sales-list) | Pawleys Island, SC |  | Nov 12 |
 | LPL Financial | [New Grad January 2027 - Business Development Associate](https://salesjobs.now/jobs/new-grad-january-2027-business-development-associate-66f03a2491fa?utm_source=github&utm_medium=new-grad-sales-list) | Fort Mill, SC |  | Nov 10 |
 | Enterprise Mobility | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-386330be7ae5?utm_source=github&utm_medium=new-grad-sales-list) | South Carolina | $52,000/yr | Nov 10 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Southeast Coastal Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-southeast-coastal-market-cad802bf70f4?utm_source=github&utm_medium=new-grad-sales-list) | Mount Pleasant, SC |  | Nov 9 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-a24f2d8d661f?utm_source=github&utm_medium=new-grad-sales-list) | St. Matthews, SC |  | Nov 7 |
 | Johnson Controls | [BEST Technical Sales Trainee - Equipment - Greenville, SC](https://salesjobs.now/jobs/best-technical-sales-trainee-equipment-greenville-sc-f08c1c58f019?utm_source=github&utm_medium=new-grad-sales-list) | Greenville, SC | $85,000/yr | Oct 31 |
 | US Foods | [Sales Pathway Program 2027 - Charlotte, North Carolina](https://salesjobs.now/jobs/sales-pathway-program-2027-charlotte-north-carolina-57485489e8a8?utm_source=github&utm_medium=new-grad-sales-list) | Fort Mill/Rock Hill, SC | $55,000–$95,000/yr | Oct 19 |
@@ -39,11 +41,11 @@ Read from the companies' own careers pages. [South Carolina on SalesJobs.Now](ht
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-d9a9d6c2d817?utm_source=github&utm_medium=new-grad-sales-list) | Greenville, SC |  | Oct 12 |
 | Nordson | [Sales Development Program](https://salesjobs.now/jobs/sales-development-program-07c7249a6a6b?utm_source=github&utm_medium=new-grad-sales-list) | Clinton, SC |  | Sep 29 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-a9906edb2ac8?utm_source=github&utm_medium=new-grad-sales-list) | Charleston, SC |  | Sep 25 |
-| Sherwin-Williams | [2027 Management & Sales Training Program- Savannah GA](https://salesjobs.now/jobs/2027-management-sales-training-program-savannah-ga-ac87b046a02d?utm_source=github&utm_medium=new-grad-sales-list) | Savannah, GA and 1 more place |  | Sep 14 |
-| Sherwin-Williams | [2027 Management & Sales Training Program- Myrtle Beach SC](https://salesjobs.now/jobs/2027-management-sales-training-program-myrtle-beach-sc-9901fdc81600?utm_source=github&utm_medium=new-grad-sales-list) | Charleston, SC and 6 more places |  | Sep 14 |
-| Sherwin-Williams | [2027 Management & Sales Training Program- Columbia SC](https://salesjobs.now/jobs/2027-management-sales-training-program-columbia-sc-c0856f8c97bf?utm_source=github&utm_medium=new-grad-sales-list) | Columbia, SC and 6 more places |  | Sep 14 |
-| Sherwin-Williams | [2027 Management & Sales Training Program- Charlotte NC](https://salesjobs.now/jobs/2027-management-sales-training-program-charlotte-nc-757a285b3f6f?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC and 7 more places |  | Sep 14 |
-| Sherwin-Williams | [2027 Management & Sales Training Program- Charleston SC](https://salesjobs.now/jobs/2027-management-sales-training-program-charleston-sc-6664d29e6ae4?utm_source=github&utm_medium=new-grad-sales-list) | Charleston, SC and 9 more places |  | Sep 14 |
+| Sherwin-Williams | [2027 Management & Sales Training Program- Savannah GA](https://salesjobs.now/jobs/2027-management-sales-training-program-savannah-ga-ac87b046a02d?utm_source=github&utm_medium=new-grad-sales-list) | Savannah, GA and 1 more place | $53,000/yr | Sep 14 |
+| Sherwin-Williams | [2027 Management & Sales Training Program- Myrtle Beach SC](https://salesjobs.now/jobs/2027-management-sales-training-program-myrtle-beach-sc-9901fdc81600?utm_source=github&utm_medium=new-grad-sales-list) | Charleston, SC and 6 more places | $53,000/yr | Sep 14 |
+| Sherwin-Williams | [2027 Management & Sales Training Program- Columbia SC](https://salesjobs.now/jobs/2027-management-sales-training-program-columbia-sc-c0856f8c97bf?utm_source=github&utm_medium=new-grad-sales-list) | Columbia, SC and 6 more places | $53,000/yr | Sep 14 |
+| Sherwin-Williams | [2027 Management & Sales Training Program- Charlotte NC](https://salesjobs.now/jobs/2027-management-sales-training-program-charlotte-nc-757a285b3f6f?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC and 7 more places | $53,000/yr | Sep 14 |
+| Sherwin-Williams | [2027 Management & Sales Training Program- Charleston SC](https://salesjobs.now/jobs/2027-management-sales-training-program-charleston-sc-6664d29e6ae4?utm_source=github&utm_medium=new-grad-sales-list) | Charleston, SC and 9 more places | $53,000/yr | Sep 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-404b2cdb8d8a?utm_source=github&utm_medium=new-grad-sales-list) | Camden, SC |  | Sep 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-67d2476eb927?utm_source=github&utm_medium=new-grad-sales-list) | Lancaster, SC |  | Sep 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-a7c058b24195?utm_source=github&utm_medium=new-grad-sales-list) | Columbia, SC |  | Sep 14 |

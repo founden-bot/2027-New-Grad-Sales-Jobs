@@ -5,7 +5,7 @@ description: "7 open new grad sales jobs and training programs in Delaware, at E
 
 # New grad sales jobs and training programs in Delaware (2027)
 
-**7 open at 6 companies, newest first. Updated Dec 25, 2026.**
+**7 open at 6 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Delaware on SalesJobs.Now](https://salesjobs.now/programs?state=delaware&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -14,7 +14,7 @@ Read from the companies' own careers pages. [Delaware on SalesJobs.Now](https://
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-8db140e0d1ea?utm_source=github&utm_medium=new-grad-sales-list) | Wilmington, DE | $55,000/yr | Dec 17 |
-| Sherwin-Williams | [2027 Management & Sales Training Program-DelMar](https://salesjobs.now/jobs/2027-management-sales-training-program-delmar-11e889ebb476?utm_source=github&utm_medium=new-grad-sales-list) | Wilmington, DE and 5 more places |  | Nov 24 |
+| Sherwin-Williams | [2027 Management & Sales Training Program-DelMar](https://salesjobs.now/jobs/2027-management-sales-training-program-delmar-11e889ebb476?utm_source=github&utm_medium=new-grad-sales-list) | Wilmington, DE and 5 more places | $55,100/yr | Nov 24 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-340cd0d18712?utm_source=github&utm_medium=new-grad-sales-list) | Seaford, DE |  | Nov 19 |
 | Enterprise Mobility | [Sales Management Trainee - Southern Delaware (Georgetown)](https://salesjobs.now/jobs/sales-management-trainee-southern-delaware-georgetown-317258d6e5fb?utm_source=github&utm_medium=new-grad-sales-list) | Delaware | $57,530/yr OTE | Nov 10 |
 | Enterprise Mobility | [Sales Management Trainee - Northern Delaware (Wilmington, Newark, Middletown, DE)](https://salesjobs.now/jobs/sales-management-trainee-northern-delaware-wilmington-newark-middletown-de-68a4d9510d82?utm_source=github&utm_medium=new-grad-sales-list) | Delaware | $57,530/yr OTE | Nov 10 |

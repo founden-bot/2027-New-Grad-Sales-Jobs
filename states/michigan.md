@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Michigan (2027)"
-description: "35 open new grad sales jobs and training programs in Michigan, at Sherwin-Williams, Red Bull, Mutual of Omaha Mortgage and others. Updated every day."
+description: "39 open new grad sales jobs and training programs in Michigan, at Sherwin-Williams, Red Bull, Mutual of Omaha Mortgage and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Michigan (2027)
 
-**35 open at 17 companies, newest first. Updated Dec 25, 2026.**
+**39 open at 19 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Michigan on SalesJobs.Now](https://salesjobs.now/programs?state=michigan&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -22,14 +22,18 @@ Read from the companies' own careers pages. [Michigan on SalesJobs.Now](https://
 | Farmers Insurance District 40 | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-49fc37fefaec?utm_source=github&utm_medium=new-grad-sales-list) | Portage, MI | $55,000–$85,000/yr | Dec 10 |
 | Farmers Insurance District 40 | [Insurance Sales Trainee](https://salesjobs.now/jobs/insurance-sales-trainee-116636416100?utm_source=github&utm_medium=new-grad-sales-list) | Laingsburg, MI | $55,000–$85,000/yr | Dec 3 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-aa992115e905?utm_source=github&utm_medium=new-grad-sales-list) | Grand Rapids, MI | $25/hr | Nov 30 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-d1d233c74008?utm_source=github&utm_medium=new-grad-sales-list) | Clare, MI | $25/hr | Nov 25 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list) | Wyoming, MI | $25/hr | Nov 25 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-d1d233c74008?utm_source=github&utm_medium=new-grad-sales-list) | Clare, MI | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list) | Wyoming, MI | $25/hr | Nov 26 |
+| CG Financial Services | [Financial Advisor Pathway Program](https://salesjobs.now/?job=45205234-8a09-4a82-88b4-cfe3b5dcaf3f&utm_source=github&utm_medium=new-grad-sales-list) | Williamston, MI |  | Nov 18 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-66562d88bf53?utm_source=github&utm_medium=new-grad-sales-list) | Ann Arbor, MI | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-77c0fe3b2434?utm_source=github&utm_medium=new-grad-sales-list) | Grand Rapids, MI | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-c2e42636a5a6?utm_source=github&utm_medium=new-grad-sales-list) | Lansing, MI | $100,000/yr | Nov 17 |
 | Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-a17c44839ab1?utm_source=github&utm_medium=new-grad-sales-list) | Waterford, MI |  | Nov 10 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Northern Michigan)](https://salesjobs.now/jobs/2027-management-sales-training-program-northern-michigan-f39319a9a182?utm_source=github&utm_medium=new-grad-sales-list) | Traverse City, MI and 16 more places |  | Nov 7 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-a82894c59fdb?utm_source=github&utm_medium=new-grad-sales-list) | Plymouth, MI | $25/hr | Nov 5 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: West Central Michigan Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-west-central-michigan-6c0de70192c5?utm_source=github&utm_medium=new-grad-sales-list) | Auburn Hills, MI |  | Nov 5 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Farmington Hills Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-farmington-hills-market-6f5a6bbeed1f?utm_source=github&utm_medium=new-grad-sales-list) | Auburn Hills, MI |  | Nov 5 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Bloomfield Hills Greater Detroit Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-bloomfield-hills-greater-e2acd21f2e8f?utm_source=github&utm_medium=new-grad-sales-list) | Bloomfield Hills, MI |  | Nov 5 |
 | RR Donnelley | [Sales Associate Development Program (Madison Heights, MI)](https://salesjobs.now/jobs/sales-associate-development-program-madison-heights-mi-7fc0d5208868?utm_source=github&utm_medium=new-grad-sales-list) | Madison Heights, MI | $50,000–$60,000/yr | Nov 4 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-f044063e4c61?utm_source=github&utm_medium=new-grad-sales-list) | Detroit, MI | $50,000–$60,000/yr | Nov 3 |
 | SunSource | [Technical Sales Development Program](https://salesjobs.now/jobs/technical-sales-development-program-6df5010db176?utm_source=github&utm_medium=new-grad-sales-list) | Grand Rapids, MI and 1 more place | $58,000–$65,000/yr | Oct 28 |

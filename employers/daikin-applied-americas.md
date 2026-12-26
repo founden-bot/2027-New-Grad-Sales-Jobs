@@ -5,7 +5,7 @@ description: "10 open new grad sales jobs and training programs at Daikin Applie
 
 # Daikin Applied: new grad sales jobs and training programs (2027)
 
-**10 open, newest first. Updated Dec 25, 2026.**
+**10 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own careers page. [Daikin Applied on SalesJobs.Now](https://salesjobs.now/platforms/daikin-applied-americas?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 

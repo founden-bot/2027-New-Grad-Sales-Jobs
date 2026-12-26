@@ -5,7 +5,7 @@ description: "24 open new grad sales jobs and training programs at Ryder. Update
 
 # Ryder: new grad sales jobs and training programs (2027)
 
-**24 open, newest first. Updated Dec 25, 2026.**
+**24 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own careers page. [Ryder on SalesJobs.Now](https://salesjobs.now/platforms/ryder?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 

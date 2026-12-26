@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Kentucky (2027)"
-description: "15 open new grad sales jobs and training programs in Kentucky, at Sherwin-Williams, Mutual of Omaha Mortgage, Penske Truck Leasing and others. Updated every day."
+description: "17 open new grad sales jobs and training programs in Kentucky, at Sherwin-Williams, Mutual of Omaha Mortgage, Penske Truck Leasing and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Kentucky (2027)
 
-**15 open at 10 companies, newest first. Updated Dec 25, 2026.**
+**17 open at 12 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Kentucky on SalesJobs.Now](https://salesjobs.now/programs?state=kentucky&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -21,8 +21,10 @@ Read from the companies' own careers pages. [Kentucky on SalesJobs.Now](https://
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ae94bcea2425?utm_source=github&utm_medium=new-grad-sales-list) | Lexington, KY | $100,000/yr | Nov 17 |
 | Drees Homes | [New Home Sales Trainee](https://salesjobs.now/jobs/new-home-sales-trainee-a97f303c1405?utm_source=github&utm_medium=new-grad-sales-list) | Fort Mitchell, KY |  | Nov 17 |
 | Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-b7762f92b581?utm_source=github&utm_medium=new-grad-sales-list) | Lexington, KY |  | Nov 10 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Louisville & Assoc. Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-louisville-assoc-market-6f00884a46c0?utm_source=github&utm_medium=new-grad-sales-list) | Louisville, KY |  | Nov 9 |
 | Kemper | [Bilingual Insurance Agent Trainee](https://salesjobs.now/jobs/bilingual-insurance-agent-trainee-56c58941f10e?utm_source=github&utm_medium=new-grad-sales-list) | Lexington, KY |  | Sep 15 |
-| Sherwin-Williams | [2027 Management & Sales Training Program - Tri State](https://salesjobs.now/jobs/2027-management-sales-training-program-tri-state-83b216c85623?utm_source=github&utm_medium=new-grad-sales-list) | Evansville, IN and 6 more places |  | Sep 8 |
+| Raymond James | [AMP Financial Advisor Trainee](https://salesjobs.now/jobs/amp-financial-advisor-trainee-ef23198feb02?utm_source=github&utm_medium=new-grad-sales-list) | Louisville, KY |  | Sep 10 |
+| Sherwin-Williams | [2027 Management & Sales Training Program - Tri State](https://salesjobs.now/jobs/2027-management-sales-training-program-tri-state-83b216c85623?utm_source=github&utm_medium=new-grad-sales-list) | Evansville, IN and 6 more places | $53,000.00/yr | Sep 8 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Milwaukee)](https://salesjobs.now/jobs/2027-management-sales-training-program-milwaukee-e2e6b1d8a7fe?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI and 24 more places |  | Sep 8 |
 | Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-a05bea0173a0?utm_source=github&utm_medium=new-grad-sales-list) | Louisville, KY | $73,000/yr | Aug 31 |
 | Wesco | [2027 Sales & Operations Development Program (Begins June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-begins-june-2027-b57389e688e9?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA and 24 more places | $24.04–$26.45/hr | Jul 20 |

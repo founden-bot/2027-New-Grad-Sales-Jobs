@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Oklahoma (2027)"
-description: "9 open new grad sales jobs and training programs in Oklahoma, at Convergint, Enterprise Mobility, Graybar and others. Updated every day."
+description: "10 open new grad sales jobs and training programs in Oklahoma, at Bank of America, Convergint, Enterprise Mobility and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Oklahoma (2027)
 
-**9 open at 9 companies, newest first. Updated Dec 25, 2026.**
+**10 open at 10 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Oklahoma on SalesJobs.Now](https://salesjobs.now/programs?state=oklahoma&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -18,6 +18,7 @@ Read from the companies' own careers pages. [Oklahoma on SalesJobs.Now](https://
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-ddc19fcf4af8?utm_source=github&utm_medium=new-grad-sales-list) | Oklahoma City, OK |  | Nov 20 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ae7be340b636?utm_source=github&utm_medium=new-grad-sales-list) | OKC, OK | $100,000/yr | Nov 17 |
 | Enterprise Mobility | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-1981b954efd6?utm_source=github&utm_medium=new-grad-sales-list) | Oklahoma | $47,500–$55,547/yr | Nov 10 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Oklahoma Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-oklahoma-market-bbd5d063047b?utm_source=github&utm_medium=new-grad-sales-list) | Oklahoma City, OK |  | Nov 5 |
 | HCSC | [Early Careers New Grad - Sales/Account Associate (Tulsa, Albuquerque)](https://salesjobs.now/jobs/early-careers-new-grad-sales-account-associate-tulsa-albuquerque-6dc0cb1e2580?utm_source=github&utm_medium=new-grad-sales-list) | Tulsa, OK | $40,500–$72,500/yr | Nov 3 |
 | Convergint | [2027 College Development Program - Sales in Tulsa, OK](https://salesjobs.now/jobs/2027-college-development-program-sales-in-tulsa-ok-0323d188a751?utm_source=github&utm_medium=new-grad-sales-list) | Tulsa, OK |  | Nov 2 |
 | Trane Technologies | [Technical Sales Associate Development Program - Services](https://salesjobs.now/jobs/technical-sales-associate-development-program-services-2b6874e30281?utm_source=github&utm_medium=new-grad-sales-list) | Broken Arrow, OK | $73,000/yr | Aug 31 |

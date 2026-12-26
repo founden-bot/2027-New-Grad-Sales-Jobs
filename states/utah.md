@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Utah (2027)"
-description: "15 open new grad sales jobs and training programs in Utah, at Red Bull, Sherwin-Williams, Expeditors and others. Updated every day."
+description: "16 open new grad sales jobs and training programs in Utah, at Red Bull, Sherwin-Williams, Bank of America and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Utah (2027)
 
-**15 open at 12 companies, newest first. Updated Dec 25, 2026.**
+**16 open at 13 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Utah on SalesJobs.Now](https://salesjobs.now/programs?state=utah&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -22,6 +22,7 @@ Read from the companies' own careers pages. [Utah on SalesJobs.Now](https://sale
 | Sonepar | [Sales Trainee Program Associate - Salt Lake City, UT](https://salesjobs.now/jobs/sales-trainee-program-associate-salt-lake-city-ut-b54d1711a4ec?utm_source=github&utm_medium=new-grad-sales-list) | Salt Lake City, UT | $65,000/yr | Dec 5 |
 | Expeditors | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-3f2559f7c8f8?utm_source=github&utm_medium=new-grad-sales-list) | Salt Lake City, UT | $26–$28/hr | Nov 20 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-fae18162f227?utm_source=github&utm_medium=new-grad-sales-list) | Salt Lake City, UT | $100,000/yr | Nov 17 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor - Utah Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-utah-market-cddb5e0e8972?utm_source=github&utm_medium=new-grad-sales-list) | Salt Lake City, UT |  | Nov 11 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Utah)](https://salesjobs.now/jobs/2027-management-sales-training-program-utah-37b1e85bb0fe?utm_source=github&utm_medium=new-grad-sales-list) | Salt Lake City, UT and 10 more places |  | Sep 17 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-4368b7fa760c?utm_source=github&utm_medium=new-grad-sales-list) | Salt Lake City, UT |  | Sep 16 |
 | Verkada | [Dec 2026 Grads: Sales Development Representative (AAE), Salt Lake City](https://salesjobs.now/jobs/dec-2026-grads-sales-development-representative-aae-salt-lake-city-1181048fb6f1?utm_source=github&utm_medium=new-grad-sales-list) | Salt Lake City, UT | $60,000–$65,000/yr | Sep 9 |

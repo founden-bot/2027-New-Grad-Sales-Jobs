@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Louisiana (2027)"
-description: "36 open new grad sales jobs and training programs in Louisiana, at Kemper, Penske Truck Leasing, Convergint and others. Updated every day."
+description: "37 open new grad sales jobs and training programs in Louisiana, at Kemper, Penske Truck Leasing, Bank of America and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Louisiana (2027)
 
-**36 open at 8 companies, newest first. Updated Dec 25, 2026.**
+**37 open at 9 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Louisiana on SalesJobs.Now](https://salesjobs.now/programs?state=louisiana&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -26,6 +26,7 @@ Read from the companies' own careers pages. [Louisiana on SalesJobs.Now](https:/
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-7e300db4958d?utm_source=github&utm_medium=new-grad-sales-list) | Lafayette, LA |  | Nov 18 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-b1106871dd8f?utm_source=github&utm_medium=new-grad-sales-list) | Ville Platte, LA |  | Nov 18 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-e631e7f7bcab?utm_source=github&utm_medium=new-grad-sales-list) | Opelousa, LA |  | Nov 18 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Louisiana/Mississippi Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-louisiana-mississippi-62f9ec80d20e?utm_source=github&utm_medium=new-grad-sales-list) | New Orleans, LA |  | Nov 13 |
 | United Rentals | [Sales Development Program Sales Associate](https://salesjobs.now/jobs/sales-development-program-sales-associate-1aac3b507098?utm_source=github&utm_medium=new-grad-sales-list) | Louisiana |  | Nov 11 |
 | Enterprise Mobility | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-917090eb449d?utm_source=github&utm_medium=new-grad-sales-list) | Louisiana | $52,000/yr | Nov 10 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-bfa967802e7d?utm_source=github&utm_medium=new-grad-sales-list) | Harahan, LA |  | Nov 7 |

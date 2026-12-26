@@ -5,7 +5,7 @@ description: "13 open new grad sales jobs and training programs at US Foods. Upd
 
 # US Foods: new grad sales jobs and training programs (2027)
 
-**13 open, newest first. Updated Dec 25, 2026.**
+**13 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own careers page. [US Foods on SalesJobs.Now](https://salesjobs.now/platforms/us-foods?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
