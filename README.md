@@ -4,7 +4,7 @@ Open US jobs whose company trains you to sell: sales development programs, rotat
 
 **1,201 open jobs at 122 companies in all 50 states and the District of Columbia. Updated Dec 26, 2026.**
 
-[SalesJobs.Now](https://salesjobs.now/programs?utm_source=github&utm_medium=new-grad-sales-list) reads the companies' own careers pages every day and this list follows once a day. A job is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it (631 of them do).
+[SalesJobs.Now](https://salesjobs.now/programs?utm_source=github&utm_medium=new-grad-sales-list) reads the companies' own careers pages every day and this list follows once a day. A job is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it (632 of them do).
 
 Ask three things before you sign: where you will work after training, what you earn once the training pay ends, and whether you owe the training cost back if you leave early. A real employer never asks you to pay to start.
 
@@ -33,8 +33,6 @@ The state pages above hold the rest.
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Raymond James | [Financial Advisor Trainee-Birmingham, AL](https://salesjobs.now/?job=9bbb5dec-af3c-494b-af79-f51c878ece26&utm_source=github&utm_medium=new-grad-sales-list) | Birmingham, AL |  | Dec 26 |
-| Raymond James | [Financial Advisor Trainee (Woodland Hills, CA)](https://salesjobs.now/?job=c794f0e4-b210-4b47-ba7b-15f87f7284c2&utm_source=github&utm_medium=new-grad-sales-list) | Woodland Hills, CA |  | Dec 26 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Western Long Island Market](https://salesjobs.now/?job=7ae57fb4-a2bb-4881-9032-b1fef7774f5c&utm_source=github&utm_medium=new-grad-sales-list) | Garden City, NY |  | Dec 26 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Valley Coast Market](https://salesjobs.now/?job=2c0b9392-bd05-4df9-834c-d7d2087752b5&utm_source=github&utm_medium=new-grad-sales-list) | Woodland Hills, CA |  | Dec 26 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Tucson Market](https://salesjobs.now/?job=0dc5009b-f6df-4699-ae9c-8cee490ce8bb&utm_source=github&utm_medium=new-grad-sales-list) | Tucson, AZ |  | Dec 26 |
@@ -332,18 +330,18 @@ The state pages above hold the rest.
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-748a16457b45?utm_source=github&utm_medium=new-grad-sales-list) | Fort Wayne, IN | $20.00/hr | Nov 30 |
 | Applied Industrial Technologies | [Sales and Management Trainee - COMET](https://salesjobs.now/jobs/sales-and-management-trainee-comet-cdf8c48ae1ff?utm_source=github&utm_medium=new-grad-sales-list) | Tonawanda, NY |  | Nov 30 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-d1d233c74008?utm_source=github&utm_medium=new-grad-sales-list) | Clare, MI | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-10211cd6a0e9?utm_source=github&utm_medium=new-grad-sales-list) | Bloomington, IL | $25/hr | Nov 26 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-87949c11a6d0?utm_source=github&utm_medium=new-grad-sales-list) | Elmhurst, IL | $27/hr | Nov 26 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-5537a41ef38b?utm_source=github&utm_medium=new-grad-sales-list) | Rockford, IL | $25/hr | Nov 26 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-97810ca974b1?utm_source=github&utm_medium=new-grad-sales-list) | Wadsworth, IL | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-ddb05bcda29e?utm_source=github&utm_medium=new-grad-sales-list) | De Pere, WI | $25/hr | Nov 26 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list) | Wyoming, MI | $25/hr | Nov 26 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-a2793ce45ae6?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $25/hr | Nov 26 |
 | BBI Logistics | [Account Executive - May 2027 Grads](https://salesjobs.now/?job=dfce5d15-606d-471a-affb-300ff7558f6e&utm_source=github&utm_medium=new-grad-sales-list) |  |  | Nov 26 |
 | BBI Logistics | [Account Executive - December 2026 Grads](https://salesjobs.now/jobs/account-executive-december-2026-grads-850808ac0711?utm_source=github&utm_medium=new-grad-sales-list) | Columbus, OH | up to $137,000/yr | Nov 26 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-d7f6e40e70d2?utm_source=github&utm_medium=new-grad-sales-list) | Manassas, VA | $52,000/yr | Nov 25 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-d46baccd2090?utm_source=github&utm_medium=new-grad-sales-list) | Cullman, AL |  | Nov 25 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-10211cd6a0e9?utm_source=github&utm_medium=new-grad-sales-list) | Bloomington, IL | $25/hr | Nov 25 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-72e75790a5be?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL | $27/hr | Nov 25 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-ddb05bcda29e?utm_source=github&utm_medium=new-grad-sales-list) | De Pere, WI | $25/hr | Nov 25 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-97810ca974b1?utm_source=github&utm_medium=new-grad-sales-list) | Wadsworth, IL | $25/hr | Nov 25 |
 | 3MG Roofing & Solar | [Roofing Sales Trainee](https://salesjobs.now/jobs/roofing-sales-trainee-721f6601e4f3?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL | $34,000/yr | Nov 25 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-50703f049248?utm_source=github&utm_medium=new-grad-sales-list) | Branch SAO San Antonio, TX |  | Nov 24 |
 | Sherwin-Williams | [Management & Sales Training Program 2027 (Columbus)](https://salesjobs.now/jobs/management-sales-training-program-2027-columbus-cd77529b73a5?utm_source=github&utm_medium=new-grad-sales-list) | Columbus, OH and 23 more places |  | Nov 24 |
@@ -433,6 +431,8 @@ The state pages above hold the rest.
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-dae2c0e9b1e5?utm_source=github&utm_medium=new-grad-sales-list) | Arlington Heights, IL |  | Nov 17 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-588dbd6437ba?utm_source=github&utm_medium=new-grad-sales-list) | San Leandro, CA | $33.42/hr | Nov 17 |
 | Penske Truck Leasing | [Remarketing Sales and Management Trainee](https://salesjobs.now/jobs/remarketing-sales-and-management-trainee-8e9dca86ab34?utm_source=github&utm_medium=new-grad-sales-list) | Reading, PA |  | Nov 17 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-0663d4f12cf8?utm_source=github&utm_medium=new-grad-sales-list) | Wilmington, NC | $100,000/yr | Nov 17 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-1236ed1d1848?utm_source=github&utm_medium=new-grad-sales-list) | French Lick, IN | $100,000/yr | Nov 17 |
 
 ## Missing a company, or is a job closed?
 

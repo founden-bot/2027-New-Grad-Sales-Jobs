@@ -13,7 +13,6 @@ Read from the companies' own careers pages. [Alabama on SalesJobs.Now](https://s
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Raymond James | [Financial Advisor Trainee-Birmingham, AL](https://salesjobs.now/?job=9bbb5dec-af3c-494b-af79-f51c878ece26&utm_source=github&utm_medium=new-grad-sales-list) | Birmingham, AL |  | Dec 26 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-638af26051a3?utm_source=github&utm_medium=new-grad-sales-list) | Huntsville, AL |  | Dec 16 |
 | 84 Lumber | [Entry-Level Sales Trainee](https://salesjobs.now/jobs/entry-level-sales-trainee-40d02f9c7d0d?utm_source=github&utm_medium=new-grad-sales-list) | Northport, AL | $46,000–$48,000/yr | Dec 15 |
 | Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-260b4d42db14?utm_source=github&utm_medium=new-grad-sales-list) | Auburn, AL and 2 more places |  | Dec 10 |
@@ -25,6 +24,7 @@ Read from the companies' own careers pages. [Alabama on SalesJobs.Now](https://s
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-c03ef99e99dd?utm_source=github&utm_medium=new-grad-sales-list) | Troy, AL |  | Nov 7 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-4c6a32323e34?utm_source=github&utm_medium=new-grad-sales-list) | Selma, AL |  | Nov 7 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-282c5c2201b5?utm_source=github&utm_medium=new-grad-sales-list) | Rogersville, AL |  | Oct 30 |
+| Raymond James | [Financial Advisor Trainee-Birmingham, AL](https://salesjobs.now/jobs/financial-advisor-trainee-birmingham-al-9bbb5decaf3c?utm_source=github&utm_medium=new-grad-sales-list) | Birmingham, AL |  | Oct 26 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-44412c53ca39?utm_source=github&utm_medium=new-grad-sales-list) | Moulton, AL |  | Oct 19 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-41b076d27366?utm_source=github&utm_medium=new-grad-sales-list) | Jasper, AL |  | Oct 9 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-272cfcf12ab0?utm_source=github&utm_medium=new-grad-sales-list) | Talladega, AL |  | Oct 2 |
