@@ -5,7 +5,7 @@ description: "31 open new grad sales jobs and training programs at 3 Day Blinds.
 
 # 3 Day Blinds: new grad sales jobs and training programs (2027)
 
-**31 open, newest first. Updated Dec 26, 2026.**
+**31 open, newest first. Updated Dec 27, 2026.**
 
 Read from its own careers page. [3 Day Blinds on SalesJobs.Now](https://salesjobs.now/platforms/3-day-blinds?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -25,10 +25,10 @@ Read from its own careers page. [3 Day Blinds on SalesJobs.Now](https://salesjob
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-cc5c94a0ff6b?utm_source=github&utm_medium=new-grad-sales-list) | San Bernardino, CA | $68,200–$87,100/yr | Nov 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ca1569b1b94f?utm_source=github&utm_medium=new-grad-sales-list) | Buford, GA | $68,200–$87,100/yr | Nov 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a5876c3da5ab?utm_source=github&utm_medium=new-grad-sales-list) | Huntington, NY | $68,200–$87,100/yr | Nov 1 |
+| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ce4acfe428d3?utm_source=github&utm_medium=new-grad-sales-list) | Cherry Hill, NJ | $68,200–$87,100/yr | Nov 1 |
+| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d706dc7e1b9f?utm_source=github&utm_medium=new-grad-sales-list) | Marietta, GA | $68,200–$87,100/yr | Nov 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-f4c01e8f10f3?utm_source=github&utm_medium=new-grad-sales-list) | Fort Lee, NJ | $68,200–$87,100/yr | Nov 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-515bc2c4cff5?utm_source=github&utm_medium=new-grad-sales-list) | Conyers, GA | $68,200–$87,100/yr | Nov 1 |
-| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d706dc7e1b9f?utm_source=github&utm_medium=new-grad-sales-list) | Marietta, GA | $68,200–$87,100/yr | Nov 1 |
-| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ce4acfe428d3?utm_source=github&utm_medium=new-grad-sales-list) | Cherry Hill, NJ | $68,200–$87,100/yr | Nov 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-bcd73beefd94?utm_source=github&utm_medium=new-grad-sales-list) | Clinton, MD | $68,200–$87,100/yr | Oct 22 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-fb902e0d8670?utm_source=github&utm_medium=new-grad-sales-list) | Pleasant View, TN | $68,200–$87,100/yr | Oct 22 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d3280bd7de8a?utm_source=github&utm_medium=new-grad-sales-list) | Washington, DC | $68,200–$87,100/yr | Oct 22 |

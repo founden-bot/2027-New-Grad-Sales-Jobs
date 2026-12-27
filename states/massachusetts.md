@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Massachusetts (2027)"
-description: "26 open new grad sales jobs and training programs in Massachusetts, at Red Bull, Ryder, Sherwin-Williams and others. Updated every day."
+description: "27 open new grad sales jobs and training programs in Massachusetts, at Red Bull, Ryder, Sherwin-Williams and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Massachusetts (2027)
 
-**26 open at 14 companies, newest first. Updated Dec 26, 2026.**
+**27 open at 14 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [Massachusetts on SalesJobs.Now](https://salesjobs.now/programs?state=massachusetts&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,10 +13,11 @@ Read from the companies' own careers pages. [Massachusetts on SalesJobs.Now](htt
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Boston Financial Center Market](https://salesjobs.now/?job=aa7f788e-a10b-45ee-9bf9-a186dc6aecf7&utm_source=github&utm_medium=new-grad-sales-list) | Boston, MA |  | Dec 26 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Boston Financial Center Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-boston-financial-center-aa7f788ea10b?utm_source=github&utm_medium=new-grad-sales-list) | Boston, MA | $80,000–$92,500/yr | Dec 21 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6a2efcec849b?utm_source=github&utm_medium=new-grad-sales-list) | Chicopee, MA | $17.84–$26.76/hr | Dec 17 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-e9979b1e2aad?utm_source=github&utm_medium=new-grad-sales-list) | Bridgewater, MA |  | Dec 16 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-328971c514ef?utm_source=github&utm_medium=new-grad-sales-list) | Wilmington, MA | $25–$27/hr | Dec 15 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Suburban Boston & Rhode Island Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-suburban-boston-rhode-4da8bc19d1f9?utm_source=github&utm_medium=new-grad-sales-list) | Boston, MA | $80,000–$90,000/yr | Dec 14 |
 | Phoenix Contact | [Technical Sales Trainee (Sales Engineer Training Program)](https://salesjobs.now/jobs/technical-sales-trainee-sales-engineer-training-program-d59c64c88c07?utm_source=github&utm_medium=new-grad-sales-list) | Boston, MA |  | Dec 9 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-fd346e3514c7?utm_source=github&utm_medium=new-grad-sales-list) | Worcester, MA |  | Dec 7 |
 | Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-d7507aae808e?utm_source=github&utm_medium=new-grad-sales-list) | Boston, MA and 12 more places | $61,000/yr | Nov 24 |

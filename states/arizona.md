@@ -5,7 +5,7 @@ description: "28 open new grad sales jobs and training programs in Arizona, at B
 
 # New grad sales jobs and training programs in Arizona (2027)
 
-**28 open at 21 companies, newest first. Updated Dec 26, 2026.**
+**28 open at 21 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [Arizona on SalesJobs.Now](https://salesjobs.now/programs?state=arizona&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,16 +13,16 @@ Read from the companies' own careers pages. [Arizona on SalesJobs.Now](https://s
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Tucson Market](https://salesjobs.now/?job=0dc5009b-f6df-4699-ae9c-8cee490ce8bb&utm_source=github&utm_medium=new-grad-sales-list) | Tucson, AZ |  | Dec 26 |
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Phoenix Market](https://salesjobs.now/?job=88501965-0767-4e91-8c1f-f6c382d71475&utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ |  | Dec 26 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ec56b69a0dd0?utm_source=github&utm_medium=new-grad-sales-list) | Sierra Vista, AZ |  | Dec 23 |
 | Johnson Controls | [BEST Technical Sales Trainee - HVAC Controls](https://salesjobs.now/jobs/best-technical-sales-trainee-hvac-controls-7a81b9f4a29c?utm_source=github&utm_medium=new-grad-sales-list) | Tempe, AZ | $98,600/yr | Dec 18 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Tucson Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-tucson-market-0dc5009bf6df?utm_source=github&utm_medium=new-grad-sales-list) | Tucson, AZ |  | Dec 18 |
 | Ameriprise Financial | [Client Service Associate (CSA) / Financial Advisor Trainee](https://salesjobs.now/jobs/client-service-associate-csa-financial-advisor-trainee-f5611ed1791e?utm_source=github&utm_medium=new-grad-sales-list) | Scottsdale, AZ |  | Dec 18 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - Southern Arizona](https://salesjobs.now/jobs/2027-management-sales-training-program-southern-arizona-2a9b2c2ae37c?utm_source=github&utm_medium=new-grad-sales-list) | Tucson, AZ and 6 more places |  | Dec 10 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-2db3c6d36c66?utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ | $25.00/hr | Dec 10 |
 | Sonepar | [Sales Trainee Program Associate - Mesa, AZ](https://salesjobs.now/jobs/sales-trainee-program-associate-mesa-az-ff36da35c3a0?utm_source=github&utm_medium=new-grad-sales-list) | Mesa, AZ | $65,000/yr | Dec 5 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - Phoenix](https://salesjobs.now/jobs/2027-management-sales-training-program-phoenix-e8ab823dcd91?utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ and 8 more places |  | Dec 4 |
 | Osaic | [New Grad - Business Development Representative](https://salesjobs.now/jobs/new-grad-business-development-representative-c2d5bf231672?utm_source=github&utm_medium=new-grad-sales-list) | Scottsdale, AZ | $60,000–$70,000/yr | Dec 4 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Phoenix Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-phoenix-market-885019650767?utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ |  | Dec 2 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-c2f27c960f37?utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ | $100,000/yr | Nov 17 |
 | Builders FirstSource | [Sales Trainee Sales - Inside Sales](https://salesjobs.now/jobs/sales-trainee-sales-inside-sales-2ef11a9562a3?utm_source=github&utm_medium=new-grad-sales-list) | Surprise, AZ |  | Nov 12 |
 | Oshkosh Corporation | [Sales Trainee - Access Equipment - West Coast](https://salesjobs.now/jobs/sales-trainee-access-equipment-west-coast-3349aebce37d?utm_source=github&utm_medium=new-grad-sales-list) | Arizona | $51,400–$79,200/yr | Nov 8 |

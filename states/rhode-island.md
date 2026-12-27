@@ -5,7 +5,7 @@ description: "2 open new grad sales jobs and training programs in Rhode Island, 
 
 # New grad sales jobs and training programs in Rhode Island (2027)
 
-**2 open at 2 companies, newest first. Updated Dec 26, 2026.**
+**2 open at 2 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [Rhode Island on SalesJobs.Now](https://salesjobs.now/programs?state=rhode-island&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

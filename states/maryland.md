@@ -5,7 +5,7 @@ description: "23 open new grad sales jobs and training programs in Maryland, at 
 
 # New grad sales jobs and training programs in Maryland (2027)
 
-**23 open at 13 companies, newest first. Updated Dec 26, 2026.**
+**23 open at 13 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [Maryland on SalesJobs.Now](https://salesjobs.now/programs?state=maryland&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,10 +13,10 @@ Read from the companies' own careers pages. [Maryland on SalesJobs.Now](https://
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Baltimore & Associates Market](https://salesjobs.now/?job=63f9b141-b34c-4605-83e0-8034b8d3b56f&utm_source=github&utm_medium=new-grad-sales-list) | Baltimore, MD |  | Dec 26 |
 | Coca-Cola Consolidated | [Trainee Route Sales](https://salesjobs.now/jobs/trainee-route-sales-454fecf9595b?utm_source=github&utm_medium=new-grad-sales-list) | Hagerstown, MD |  | Dec 9 |
 | Sherwin-Williams | [2027 Management & Sales Training Program-DelMar](https://salesjobs.now/jobs/2027-management-sales-training-program-delmar-11e889ebb476?utm_source=github&utm_medium=new-grad-sales-list) | Wilmington, DE and 5 more places | $55,100/yr | Nov 24 |
 | Sherwin-Williams | [2027 Management & Sales Training Program-Baltimore](https://salesjobs.now/jobs/2027-management-sales-training-program-baltimore-319989f1ee96?utm_source=github&utm_medium=new-grad-sales-list) | Baltimore, MD and 6 more places | $55,100/yr | Nov 24 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Baltimore & Associates Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-baltimore-associates-63f9b141b34c?utm_source=github&utm_medium=new-grad-sales-list) | Baltimore, MD | $80,000–$90,000/yr | Nov 24 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - DC](https://salesjobs.now/jobs/2027-management-sales-training-program-dc-e86602368958?utm_source=github&utm_medium=new-grad-sales-list) | Washington, DC and 8 more places | $61,000/yr | Nov 23 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ce3dcef99675?utm_source=github&utm_medium=new-grad-sales-list) | Frederick, MD | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-6005ac9854fb?utm_source=github&utm_medium=new-grad-sales-list) | Baltimore/DC, MD | $100,000/yr | Nov 17 |

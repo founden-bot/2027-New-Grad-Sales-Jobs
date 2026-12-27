@@ -5,7 +5,7 @@ description: "12 open new grad sales jobs and training programs in Oregon, at Sh
 
 # New grad sales jobs and training programs in Oregon (2027)
 
-**12 open at 10 companies, newest first. Updated Dec 26, 2026.**
+**12 open at 10 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [Oregon on SalesJobs.Now](https://salesjobs.now/programs?state=oregon&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

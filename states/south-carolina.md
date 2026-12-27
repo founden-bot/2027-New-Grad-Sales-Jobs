@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in South Carolina (2027)"
-description: "39 open new grad sales jobs and training programs in South Carolina, at Kemper, Sherwin-Williams, Bank of America and others. Updated every day."
+description: "38 open new grad sales jobs and training programs in South Carolina, at Kemper, Sherwin-Williams, Bank of America and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in South Carolina (2027)
 
-**39 open at 14 companies, newest first. Updated Dec 26, 2026.**
+**38 open at 14 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [South Carolina on SalesJobs.Now](https://salesjobs.now/programs?state=south-carolina&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,7 +13,6 @@ Read from the companies' own careers pages. [South Carolina on SalesJobs.Now](ht
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Columbia, South Carolina Market](https://salesjobs.now/?job=edfab601-c2a2-4877-8771-cf2dc50de497&utm_source=github&utm_medium=new-grad-sales-list) | Greenville, SC |  | Dec 26 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-70528cd4caa0?utm_source=github&utm_medium=new-grad-sales-list) | Charleston, SC | $22.00/hr | Dec 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-101f7cec2f31?utm_source=github&utm_medium=new-grad-sales-list) | Bennetsville, SC |  | Dec 9 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-4b68bb2fe7ea?utm_source=github&utm_medium=new-grad-sales-list) | Dillon, SC |  | Dec 9 |
@@ -21,10 +20,10 @@ Read from the companies' own careers pages. [South Carolina on SalesJobs.Now](ht
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-bf71a0917396?utm_source=github&utm_medium=new-grad-sales-list) | Lake City, SC |  | Dec 9 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-4ea7af0f4059?utm_source=github&utm_medium=new-grad-sales-list) | Florence, SC |  | Dec 9 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-b850154fa83e?utm_source=github&utm_medium=new-grad-sales-list) | Lexington, SC |  | Dec 8 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Columbia, South Carolina Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-columbia-south-carolina-edfab601c2a2?utm_source=github&utm_medium=new-grad-sales-list) | Greenville, SC | $80,000–$90,000/yr | Dec 8 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-98530e3458b7?utm_source=github&utm_medium=new-grad-sales-list) | Anderson, SC |  | Nov 30 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-661b03db29d3?utm_source=github&utm_medium=new-grad-sales-list) | Beaufort, SC | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-377c42dce5a7?utm_source=github&utm_medium=new-grad-sales-list) | Myrtle Beach, SC | $100,000/yr | Nov 17 |
-| Mills Auto Group | [Sales/Management Trainee Associate](https://salesjobs.now/jobs/sales-management-trainee-associate-70da0cd5d5f8?utm_source=github&utm_medium=new-grad-sales-list) | Fort Mill, SC |  | Nov 17 |
 | Mills Auto Group | [Automotive Sales/Management Trainee](https://salesjobs.now/jobs/automotive-sales-management-trainee-5bc3b315d3f9?utm_source=github&utm_medium=new-grad-sales-list) | Fort Mill, SC |  | Nov 17 |
 | Builders FirstSource | [Sales Trainee - Pawleys Island, SC](https://salesjobs.now/jobs/sales-trainee-pawleys-island-sc-819f1f345352?utm_source=github&utm_medium=new-grad-sales-list) | Pawleys Island, SC |  | Nov 12 |
 | LPL Financial | [New Grad January 2027 - Business Development Associate](https://salesjobs.now/jobs/new-grad-january-2027-business-development-associate-66f03a2491fa?utm_source=github&utm_medium=new-grad-sales-list) | Fort Mill, SC |  | Nov 10 |

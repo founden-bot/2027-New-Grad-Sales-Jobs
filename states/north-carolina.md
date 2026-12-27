@@ -5,7 +5,7 @@ description: "43 open new grad sales jobs and training programs in North Carolin
 
 # New grad sales jobs and training programs in North Carolina (2027)
 
-**43 open at 23 companies, newest first. Updated Dec 26, 2026.**
+**43 open at 23 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [North Carolina on SalesJobs.Now](https://salesjobs.now/programs?state=north-carolina&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,12 +13,11 @@ Read from the companies' own careers pages. [North Carolina on SalesJobs.Now](ht
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Charlotte & Associates Market](https://salesjobs.now/?job=00432298-a064-4c47-a13f-2a68d2a7415d&utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC |  | Dec 26 |
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Carolina East Market](https://salesjobs.now/?job=36da16f0-8c9c-485e-97f3-09798a485211&utm_source=github&utm_medium=new-grad-sales-list) | Wilson, NC |  | Dec 26 |
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Blue Ridge Market](https://salesjobs.now/?job=dd4fbff6-2bee-475c-b662-085e0f1e904e&utm_source=github&utm_medium=new-grad-sales-list) | Greensboro, NC |  | Dec 26 |
 | Rexel | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-35afe22af191?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC |  | Dec 23 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Charlotte & Associates Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-charlotte-associates-00432298a064?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC |  | Dec 22 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-312e098da8b3?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Dec 21 |
 | Genuine Parts Company | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-1f32115b91d8?utm_source=github&utm_medium=new-grad-sales-list) | Lumberton, NC |  | Dec 18 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Blue Ridge Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-blue-ridge-market-dd4fbff62bee?utm_source=github&utm_medium=new-grad-sales-list) | Greensboro, NC | $80,000–$92,500/yr | Dec 18 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-96866d74a1b0?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Dec 14 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-977847470a38?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC |  | Dec 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-b185d35aa5ee?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC |  | Dec 11 |
@@ -38,6 +37,7 @@ Read from the companies' own careers pages. [North Carolina on SalesJobs.Now](ht
 | Drees Homes | [New Home Sales Trainee](https://salesjobs.now/jobs/new-home-sales-trainee-eaaaf63c803b?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Nov 10 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-8201d865a7e6?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Nov 7 |
 | US Foods | [Sales Pathway Program 2027 - Norfolk/Chesapeake, Virginia](https://salesjobs.now/jobs/sales-pathway-program-2027-norfolk-chesapeake-virginia-864c294e8155?utm_source=github&utm_medium=new-grad-sales-list) | Zebulon, NC | $55,000–$95,000/yr | Nov 5 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Carolina East Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-carolina-east-market-36da16f08c9c?utm_source=github&utm_medium=new-grad-sales-list) | Wilson, NC |  | Nov 5 |
 | Shamrock Trading Corporation | [Carrier Sales Representative - December 2026 Graduates](https://salesjobs.now/jobs/carrier-sales-representative-december-2026-graduates-8ebe44356b84?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC |  | Nov 3 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-31a59f3491c9?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Nov 2 |
 | Convergint | [2027 College Development Program - Sales in Charlotte, NC](https://salesjobs.now/jobs/2027-college-development-program-sales-in-charlotte-nc-6732d6f0def2?utm_source=github&utm_medium=new-grad-sales-list) | Matthews, NC |  | Nov 2 |
@@ -46,8 +46,8 @@ Read from the companies' own careers pages. [North Carolina on SalesJobs.Now](ht
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-9e43ba699d1c?utm_source=github&utm_medium=new-grad-sales-list) | Union, NC |  | Oct 23 |
 | US Foods | [Sales Pathway Program 2027 - Raleigh/Durham/Chapel Hill, North Carolina](https://salesjobs.now/jobs/sales-pathway-program-2027-raleigh-durham-chapel-hill-north-carolina-42ffcb31f67d?utm_source=github&utm_medium=new-grad-sales-list) | Zebulon, NC | $55,000–$95,000/yr | Oct 19 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-a3a09402f474?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $50,000–$60,000/yr | Oct 14 |
-| RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-bfd642c07301?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $50,000–$60,000/yr | Oct 14 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-f612a9d09160?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $50,000–$60,000/yr | Oct 14 |
+| RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-bfd642c07301?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $50,000–$60,000/yr | Oct 14 |
 | Sherwin-Williams | [2027 Management & Sales Training Program- Raleigh NC](https://salesjobs.now/jobs/2027-management-sales-training-program-raleigh-nc-a6e5fdbdb5f5?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC and 16 more places | $55,100/yr | Sep 14 |
 | Sherwin-Williams | [2027 Management & Sales Training Program- Greenville NC](https://salesjobs.now/jobs/2027-management-sales-training-program-greenville-nc-e5c54e339fb5?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC and 14 more places | $55,100/yr | Sep 14 |
 | Sherwin-Williams | [2027 Management & Sales Training Program- Charlotte NC](https://salesjobs.now/jobs/2027-management-sales-training-program-charlotte-nc-757a285b3f6f?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC and 7 more places | $53,000/yr | Sep 14 |

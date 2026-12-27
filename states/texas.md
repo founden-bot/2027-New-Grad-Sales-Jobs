@@ -5,7 +5,7 @@ description: "106 open new grad sales jobs and training programs in Texas, at Ke
 
 # New grad sales jobs and training programs in Texas (2027)
 
-**106 open at 37 companies, newest first. Updated Dec 26, 2026.**
+**106 open at 37 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://salesjobs.now/programs?state=texas&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,7 +13,6 @@ Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://sal
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Capital Market](https://salesjobs.now/?job=e54c8598-04c7-4ed2-98c9-06666f383d10&utm_source=github&utm_medium=new-grad-sales-list) | Austin, TX |  | Dec 26 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-653109166c83?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 23 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-23c7b2379a2d?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Dec 21 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-7c5a34bacad3?utm_source=github&utm_medium=new-grad-sales-list) | Baytown, TX |  | Dec 21 |
@@ -47,6 +46,7 @@ Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://sal
 | GlobalFoundries | [Revenue Operations Analyst (2027 New College Graduate)](https://salesjobs.now/jobs/revenue-operations-analyst-2027-new-college-graduate-fdd221560760?utm_source=github&utm_medium=new-grad-sales-list) | Austin, TX | $50,400–$88,200/yr | Dec 3 |
 | Johnson Controls | [BEST Technical Sales Trainee - HVAC Controls- Beaumont, TX](https://salesjobs.now/jobs/best-technical-sales-trainee-hvac-controls-beaumont-tx-ca069d28c45e?utm_source=github&utm_medium=new-grad-sales-list) | Beaumont, TX | $98,600/yr | Dec 2 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-50703f049248?utm_source=github&utm_medium=new-grad-sales-list) | Branch SAO San Antonio, TX |  | Nov 24 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Capital Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-capital-market-e54c859804c7?utm_source=github&utm_medium=new-grad-sales-list) | Austin, TX |  | Nov 24 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-88a98d2e333a?utm_source=github&utm_medium=new-grad-sales-list) | Fort Worth, TX |  | Nov 23 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-83b83bbe3c75?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Nov 23 |
 | Builders FirstSource | [Sales Trainee Sales - Outside Sales](https://salesjobs.now/jobs/sales-trainee-sales-outside-sales-0c90662a0906?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 20 |
@@ -64,6 +64,7 @@ Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://sal
 | Sherwin-Williams | [2027 Management & Sales Training Program - Houston](https://salesjobs.now/jobs/2027-management-sales-training-program-houston-d58252c32cbe?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX and 19 more places |  | Nov 12 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Houston Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-houston-market-613a70fe094d?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 12 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-7825ddfeecc9?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 11 |
+| Lennar | [New Home Sales Consultant Trainee](https://salesjobs.now/jobs/new-home-sales-consultant-trainee-6ed5c9a6f115?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Nov 11 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Houston Galleria Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-houston-galleria-market-8314cb80e354?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 11 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-9351ee1f9180?utm_source=github&utm_medium=new-grad-sales-list) | Nacogdoches, TX |  | Nov 10 |
 | Enterprise Mobility | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-2702b7498952?utm_source=github&utm_medium=new-grad-sales-list) | Texas | $47,500–$55,547/yr | Nov 10 |
@@ -88,7 +89,6 @@ Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://sal
 | Hewlett Packard Enterprise | [Graduate Development Program - Sales Representative](https://salesjobs.now/jobs/graduate-development-program-sales-representative-abb5d06ec31e?utm_source=github&utm_medium=new-grad-sales-list) | Spring, TX | $25.77–$51.63/hr | Oct 27 |
 | Raymond James | [Financial Advisor Trainee (Boerne, TX)](https://salesjobs.now/jobs/financial-advisor-trainee-boerne-tx-f051b56b59a7?utm_source=github&utm_medium=new-grad-sales-list) | Boerne, TX |  | Oct 22 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-9eb9f5d3efcd?utm_source=github&utm_medium=new-grad-sales-list) | Austin, TX |  | Oct 13 |
-| Lennar | [New Home Sales Consultant Trainee](https://salesjobs.now/jobs/new-home-sales-consultant-trainee-6ed5c9a6f115?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Oct 13 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-b4d0d18e04f4?utm_source=github&utm_medium=new-grad-sales-list) | Austin, TX |  | Oct 12 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-0b05e8138634?utm_source=github&utm_medium=new-grad-sales-list) | Hearne, TX |  | Oct 12 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-0d76722dafc4?utm_source=github&utm_medium=new-grad-sales-list) | Texarkana, TX |  | Oct 9 |
@@ -105,9 +105,9 @@ Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://sal
 | Raymond James | [Financial Advisor Trainee](https://salesjobs.now/jobs/financial-advisor-trainee-51c4bed1dbf0?utm_source=github&utm_medium=new-grad-sales-list) | The Woodlands, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee- Houston North](https://salesjobs.now/jobs/insurance-agent-trainee-houston-north-9cb453d02d6d?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-94bc1cbd44ff?utm_source=github&utm_medium=new-grad-sales-list) | Mesquite, TX |  | Sep 15 |
-| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-cbdd5e2a7696?utm_source=github&utm_medium=new-grad-sales-list) | San Antonio, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-2a31d30b1475?utm_source=github&utm_medium=new-grad-sales-list) | Beaumont, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-303a6450d962?utm_source=github&utm_medium=new-grad-sales-list) | Tyler, TX |  | Sep 15 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-cbdd5e2a7696?utm_source=github&utm_medium=new-grad-sales-list) | San Antonio, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee-Houston West](https://salesjobs.now/jobs/insurance-agent-trainee-houston-west-a1d089519641?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Sep 14 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-247c6d358025?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX | $25.00/hr | Sep 1 |
 | Emerson | [Graduate Sales Engineer](https://salesjobs.now/jobs/graduate-sales-engineer-5b50fa611279?utm_source=github&utm_medium=new-grad-sales-list) | Austin, TX |  | Sep 1 |

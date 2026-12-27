@@ -1,412 +1,8 @@
 {
  "source": "SalesJobs.Now (https://salesjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "jobs": [
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Western Long Island Market",
-   "places": [
-    "Garden City, NY"
-   ],
-   "states": [
-    "NY"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=7ae57fb4-a2bb-4881-9032-b1fef7774f5c&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Valley Coast Market",
-   "places": [
-    "Woodland Hills, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=2c0b9392-bd05-4df9-834c-d7d2087752b5&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Tucson Market",
-   "places": [
-    "Tucson, AZ"
-   ],
-   "states": [
-    "AZ"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=0dc5009b-f6df-4699-ae9c-8cee490ce8bb&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Southern CT Market",
-   "places": [
-    "Stamford, CT"
-   ],
-   "states": [
-    "CT"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=604935b2-2273-4534-84d9-d3bda7479b2f&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: South Florida & Islands Market",
-   "places": [
-    "Miami, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=3672585c-6f7e-44b7-842d-a9f9e99de9e1&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: SD Financial Center Market",
-   "places": [
-    "New York"
-   ],
-   "states": [
-    "NY"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=c563e7e3-1889-4726-9ac9-79d8ec6ec994&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Princeton Bucks County Market",
-   "places": [
-    "Princeton"
-   ],
-   "states": [],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=5620a713-1783-472d-94db-2223117c771f&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Phoenix Market",
-   "places": [
-    "Phoenix, AZ"
-   ],
-   "states": [
-    "AZ"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=88501965-0767-4e91-8c1f-f6c382d71475&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Philadelphia Market",
-   "places": [
-    "Wayne, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=491744e9-8d50-4b78-9c7f-caf29e99a7d2&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Pasadena Central Valley Market",
-   "places": [
-    "Pasadena, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=25895b97-ce7c-4bd2-8a6b-95b42a6a0393&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Northern New Jersey Market",
-   "places": [
-    "Wayne, NJ"
-   ],
-   "states": [
-    "NJ"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=95d147b1-a88c-4ff0-b685-6378c66c98e3&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Northern NE Market",
-   "places": [
-    "Portland, ME"
-   ],
-   "states": [
-    "ME"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=6dd799bd-9462-4d30-a3c4-4bb3d542a361&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: NY Capital/Central NY Market",
-   "places": [
-    "Albany, NY"
-   ],
-   "states": [
-    "NY"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=db9e1224-a03f-4e97-9e73-4989ed93f469&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Midtown Manhattan Market",
-   "places": [
-    "White Plains, NY"
-   ],
-   "states": [
-    "NY"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=510b7463-3f24-4490-bd33-4d7093f5e6e4&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Long Island East Market",
-   "places": [
-    "Melville, NY"
-   ],
-   "states": [
-    "NY"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=c915bfed-d0c2-4868-94be-013e7fa56f63&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Florida Tropics Market",
-   "places": [
-    "Fort Lauderdale, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=6d2c6dee-d969-443c-b184-8a0ca4210a1b&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: East Bay Market",
-   "places": [
-    "Walnut Creek, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=01b9b2a0-9df6-48eb-b985-7fc6fca9702b&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Delaware South Jersey Market",
-   "places": [
-    "Mount Laurel, NJ"
-   ],
-   "states": [
-    "NJ"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=d772be33-0706-47ed-8016-a72576ff8f51&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Columbia, South Carolina Market",
-   "places": [
-    "Greenville, SC"
-   ],
-   "states": [
-    "SC"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=edfab601-c2a2-4877-8771-cf2dc50de497&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Chicago North Market",
-   "places": [
-    "Northbrook, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=8f142e2b-ad8a-45b9-b608-cadef008be34&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Chicago Metro Market",
-   "places": [
-    "Chicago, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=30582264-ee44-4d9a-bc95-b2e617d2c2a2&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Charlotte & Associates Market",
-   "places": [
-    "Charlotte, NC"
-   ],
-   "states": [
-    "NC"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=00432298-a064-4c47-a13f-2a68d2a7415d&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Carolina East Market",
-   "places": [
-    "Wilson, NC"
-   ],
-   "states": [
-    "NC"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=36da16f0-8c9c-485e-97f3-09798a485211&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Capital Market",
-   "places": [
-    "Austin, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=e54c8598-04c7-4ed2-98c9-06666f383d10&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Boston Financial Center Market",
-   "places": [
-    "Boston, MA"
-   ],
-   "states": [
-    "MA"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=aa7f788e-a10b-45ee-9bf9-a186dc6aecf7&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Blue Ridge Market",
-   "places": [
-    "Greensboro, NC"
-   ],
-   "states": [
-    "NC"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=dd4fbff6-2bee-475c-b662-085e0f1e904e&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Baltimore & Associates Market",
-   "places": [
-    "Baltimore, MD"
-   ],
-   "states": [
-    "MD"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=63f9b141-b34c-4605-83e0-8034b8d3b56f&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor- Partially Registered: SD Financial Market",
-   "places": [
-    "New York"
-   ],
-   "states": [
-    "NY"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=499f36a2-49ef-4af8-ad96-325c97b3b000&utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor- Partially Registered: Greater Seattle Market",
-   "places": [
-    "Bellevue, WA"
-   ],
-   "states": [
-    "WA"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-26",
-   "url": "https://salesjobs.now/?job=59c60379-fd70-42a9-9e35-f845416f93b3&utm_source=github&utm_medium=new-grad-sales-list"
-  },
   {
    "company": "Tencent",
    "title": "Tencent Cloud Sales Trainee",
@@ -453,20 +49,6 @@
    "company": "Red Bull",
    "title": "Sales Trainee",
    "places": [
-    "Sierra Vista, AZ"
-   ],
-   "states": [
-    "AZ"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-23",
-   "url": "https://salesjobs.now/jobs/sales-trainee-ec56b69a0dd0?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Red Bull",
-   "title": "Sales Trainee",
-   "places": [
     "Dallas, TX"
    ],
    "states": [
@@ -476,6 +58,20 @@
    "season": null,
    "posted": "2026-12-23",
    "url": "https://salesjobs.now/jobs/sales-trainee-653109166c83?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Red Bull",
+   "title": "Sales Trainee",
+   "places": [
+    "Sierra Vista, AZ"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-23",
+   "url": "https://salesjobs.now/jobs/sales-trainee-ec56b69a0dd0?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Penske Truck Leasing",
@@ -576,6 +172,62 @@
    "url": "https://salesjobs.now/jobs/sales-development-representative-life-science-graduates-6c4fd5105d00?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Northern NE Market",
+   "places": [
+    "Portland, ME"
+   ],
+   "states": [
+    "ME"
+   ],
+   "pay": "$80,000–$90,000/yr",
+   "season": null,
+   "posted": "2026-12-22",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-northern-ne-market-6dd799bd9462?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: North Virginia Market",
+   "places": [
+    "Vienna, VA"
+   ],
+   "states": [
+    "VA"
+   ],
+   "pay": "$80,000–$92,500/yr",
+   "season": null,
+   "posted": "2026-12-22",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-north-virginia-market-30d490cf93c6?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Delaware South Jersey Market",
+   "places": [
+    "Mount Laurel, NJ"
+   ],
+   "states": [
+    "NJ"
+   ],
+   "pay": "$80,000–$92,500/yr",
+   "season": null,
+   "posted": "2026-12-22",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-delaware-south-jersey-d772be330706?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Charlotte & Associates Market",
+   "places": [
+    "Charlotte, NC"
+   ],
+   "states": [
+    "NC"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-22",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-charlotte-associates-00432298a064?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
    "company": "Siemens Healthineers",
    "title": "Sales Academy Development Program",
    "places": [
@@ -586,6 +238,20 @@
    "season": null,
    "posted": "2026-12-21",
    "url": "https://salesjobs.now/jobs/sales-academy-development-program-5675e3f1cbde?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Sherwin-Williams",
+   "title": "Management & Sales Training Program (2027)",
+   "places": [
+    "Melbourne, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "pay": "$53,000/yr",
+   "season": null,
+   "posted": "2026-12-21",
+   "url": "https://salesjobs.now/jobs/management-sales-training-program-2027-8e43bee67f45?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Sherwin-Williams",
@@ -602,20 +268,6 @@
    "season": null,
    "posted": "2026-12-21",
    "url": "https://salesjobs.now/jobs/management-sales-training-program-2027-0429f3ac6219?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Sherwin-Williams",
-   "title": "Management & Sales Training Program (2027)",
-   "places": [
-    "Melbourne, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay": "$53,000/yr",
-   "season": null,
-   "posted": "2026-12-21",
-   "url": "https://salesjobs.now/jobs/management-sales-training-program-2027-8e43bee67f45?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Sherwin-Williams",
@@ -828,6 +480,62 @@
    "season": null,
    "posted": "2026-12-21",
    "url": "https://salesjobs.now/jobs/best-technical-sales-trainee-fire-atlanta-ga-c39549ab0999?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Midtown Manhattan Market",
+   "places": [
+    "White Plains, NY"
+   ],
+   "states": [
+    "NY"
+   ],
+   "pay": "$80,000–$92,500/yr",
+   "season": null,
+   "posted": "2026-12-21",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-midtown-manhattan-market-510b74633f24?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Long Island East Market",
+   "places": [
+    "Melville, NY"
+   ],
+   "states": [
+    "NY"
+   ],
+   "pay": "$80,000–$92,500/yr",
+   "season": null,
+   "posted": "2026-12-21",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-long-island-east-market-c915bfedd0c2?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Boston Financial Center Market",
+   "places": [
+    "Boston, MA"
+   ],
+   "states": [
+    "MA"
+   ],
+   "pay": "$80,000–$92,500/yr",
+   "season": null,
+   "posted": "2026-12-21",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-boston-financial-center-aa7f788ea10b?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Red Bank & Associates Market",
+   "places": [
+    "Red Bank, NJ"
+   ],
+   "states": [
+    "NJ"
+   ],
+   "pay": "$80,000–$92,500/yr",
+   "season": null,
+   "posted": "2026-12-19",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-red-bank-associates-market-56a96c9ea22f?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Zurn Elkay Water Solutions",
@@ -1080,6 +788,46 @@
    "url": "https://salesjobs.now/jobs/trainee-delivery-route-sales-0b617fcfb788?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Tucson Market",
+   "places": [
+    "Tucson, AZ"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-18",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-tucson-market-0dc5009bf6df?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Princeton Bucks County Market",
+   "places": [
+    "Princeton"
+   ],
+   "states": [],
+   "pay": "$80,000–$92,500/yr",
+   "season": null,
+   "posted": "2026-12-18",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-princeton-bucks-county-5620a7131783?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Blue Ridge Market",
+   "places": [
+    "Greensboro, NC"
+   ],
+   "states": [
+    "NC"
+   ],
+   "pay": "$80,000–$92,500/yr",
+   "season": null,
+   "posted": "2026-12-18",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-blue-ridge-market-dd4fbff62bee?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
    "company": "Applied Industrial Technologies",
    "title": "Sales and Management Trainee - COMET",
    "places": [
@@ -1277,6 +1025,20 @@
    "season": null,
    "posted": "2026-12-17",
    "url": "https://salesjobs.now/jobs/trainee-route-sales-56ea38e69877?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: SD Financial Center Market",
+   "places": [
+    "New York"
+   ],
+   "states": [
+    "NY"
+   ],
+   "pay": "$80,000–$90,000/yr",
+   "season": null,
+   "posted": "2026-12-17",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-sd-financial-center-market-c563e7e31889?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Axalta",
@@ -1539,6 +1301,20 @@
    "season": null,
    "posted": "2026-12-16",
    "url": "https://salesjobs.now/jobs/sales-trainee-57a1e5bf4ced?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor- Partially Registered: SD Financial Market",
+   "places": [
+    "New York"
+   ],
+   "states": [
+    "NY"
+   ],
+   "pay": "$38.46–$43.27/hr",
+   "season": null,
+   "posted": "2026-12-16",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-partially-registered-sd-499f36a249ef?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Terminix",
@@ -1942,6 +1718,48 @@
    "url": "https://salesjobs.now/jobs/sales-trainee-70528cd4caa0?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Suburban Boston & Rhode Island Market",
+   "places": [
+    "Boston, MA"
+   ],
+   "states": [
+    "MA"
+   ],
+   "pay": "$80,000–$90,000/yr",
+   "season": null,
+   "posted": "2026-12-14",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-suburban-boston-rhode-4da8bc19d1f9?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: NY Capital/Central NY Market",
+   "places": [
+    "Albany, NY"
+   ],
+   "states": [
+    "NY"
+   ],
+   "pay": "$80,000–$90,000/yr",
+   "season": null,
+   "posted": "2026-12-14",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-ny-capital-central-ny-db9e1224a03f?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor- Partially Registered: Greater Seattle Market",
+   "places": [
+    "Bellevue, WA"
+   ],
+   "states": [
+    "WA"
+   ],
+   "pay": "$38.46–$43.27/hr",
+   "season": null,
+   "posted": "2026-12-14",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-partially-registered-59c60379fd70?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
    "company": "Red Bull",
    "title": "Sales Trainee",
    "places": [
@@ -2150,6 +1968,20 @@
    "season": null,
    "posted": "2026-12-11",
    "url": "https://salesjobs.now/jobs/sales-consultant-trainee-943fb31f3480?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Northern New Jersey Market",
+   "places": [
+    "Wayne, NJ"
+   ],
+   "states": [
+    "NJ"
+   ],
+   "pay": "$80,000–$90,000/yr",
+   "season": null,
+   "posted": "2026-12-11",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-northern-new-jersey-market-95d147b1a88c?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Sysco",
@@ -2981,6 +2813,48 @@
    "url": "https://salesjobs.now/jobs/field-sales-trainee-passenger-light-truck-tire-8fe7f187dbae?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Western Long Island Market",
+   "places": [
+    "Garden City, NY"
+   ],
+   "states": [
+    "NY"
+   ],
+   "pay": "$80,000–$90,000/yr",
+   "season": null,
+   "posted": "2026-12-08",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-western-long-island-market-7ae57fb4a2bb?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Southern CT Market",
+   "places": [
+    "Stamford, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "pay": "$80,000–$90,000/yr",
+   "season": null,
+   "posted": "2026-12-08",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-southern-ct-market-604935b22273?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Columbia, South Carolina Market",
+   "places": [
+    "Greenville, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "pay": "$80,000–$90,000/yr",
+   "season": null,
+   "posted": "2026-12-08",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-columbia-south-carolina-edfab601c2a2?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
    "company": "Tencent",
    "title": "Tencent Cloud Sales Trainee",
    "places": [
@@ -3558,6 +3432,20 @@
    "url": "https://salesjobs.now/jobs/sales-management-trainee-fort-dodge-ia-21e806b33753?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor - Minnesota Market",
+   "places": [
+    "Wayzata, MN"
+   ],
+   "states": [
+    "MN"
+   ],
+   "pay": "$80,000–$90,000/yr",
+   "season": null,
+   "posted": "2026-12-03",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-minnesota-market-c689be8bac33?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
    "company": "Analog Devices",
    "title": "Graduate Rotational Development Program – Field Sales Engineer",
    "places": [
@@ -3859,6 +3747,20 @@
    "url": "https://salesjobs.now/jobs/college-development-program-sales-tampa-fl-2f3aa2e87722?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Phoenix Market",
+   "places": [
+    "Phoenix, AZ"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-02",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-phoenix-market-885019650767?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
    "company": "Shamrock Trading Corporation",
    "title": "Business Development Representative - Sales - December 2026 Graduates",
    "places": [
@@ -4097,6 +3999,34 @@
    "url": "https://salesjobs.now/jobs/sales-consultant-trainee-8965a0e9d01c?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Philadelphia Market",
+   "places": [
+    "Wayne, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-01",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-philadelphia-market-491744e98d50?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Florida Tropics Market",
+   "places": [
+    "Fort Lauderdale, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-01",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-florida-tropics-market-6d2c6deed969?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
    "company": "Admiral Beverage",
    "title": "Sales Driver Trainee (F/T) $19",
    "places": [
@@ -4283,112 +4213,14 @@
    "url": "https://salesjobs.now/jobs/sales-and-management-trainee-comet-cdf8c48ae1ff?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
-   "company": "JX Enterprises",
-   "title": "Business Development Trainee",
-   "places": [
-    "Clare, MI"
-   ],
-   "states": [
-    "MI"
-   ],
-   "pay": "$25/hr",
-   "season": null,
-   "posted": "2026-11-26",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-d1d233c74008?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "JX Enterprises",
-   "title": "Business Development Trainee",
-   "places": [
-    "Bloomington, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "pay": "$25/hr",
-   "season": null,
-   "posted": "2026-11-26",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-10211cd6a0e9?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "JX Enterprises",
-   "title": "Business Development Trainee",
-   "places": [
-    "Elmhurst, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "pay": "$27/hr",
-   "season": null,
-   "posted": "2026-11-26",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-87949c11a6d0?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "JX Enterprises",
-   "title": "Business Development Trainee",
-   "places": [
-    "Rockford, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "pay": "$25/hr",
-   "season": null,
-   "posted": "2026-11-26",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-5537a41ef38b?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "JX Enterprises",
-   "title": "Business Development Trainee",
-   "places": [
-    "De Pere, WI"
-   ],
-   "states": [
-    "WI"
-   ],
-   "pay": "$25/hr",
-   "season": null,
-   "posted": "2026-11-26",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-ddb05bcda29e?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "JX Enterprises",
-   "title": "Business Development Trainee",
-   "places": [
-    "Wyoming, MI"
-   ],
-   "states": [
-    "MI"
-   ],
-   "pay": "$25/hr",
-   "season": null,
-   "posted": "2026-11-26",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "JX Enterprises",
-   "title": "Business Development Trainee",
-   "places": [
-    "Indianapolis, IN"
-   ],
-   "states": [
-    "IN"
-   ],
-   "pay": "$25/hr",
-   "season": null,
-   "posted": "2026-11-26",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-a2793ce45ae6?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
    "company": "BBI Logistics",
    "title": "Account Executive - May 2027 Grads",
    "places": [],
    "states": [],
-   "pay": null,
+   "pay": "up to $137,000/yr",
    "season": null,
    "posted": "2026-11-26",
-   "url": "https://salesjobs.now/?job=dfce5d15-606d-471a-affb-300ff7558f6e&utm_source=github&utm_medium=new-grad-sales-list"
+   "url": "https://salesjobs.now/jobs/account-executive-may-2027-grads-dfce5d15606d?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "BBI Logistics",
@@ -4436,6 +4268,34 @@
    "company": "JX Enterprises",
    "title": "Business Development Trainee",
    "places": [
+    "Clare, MI"
+   ],
+   "states": [
+    "MI"
+   ],
+   "pay": "$25/hr",
+   "season": null,
+   "posted": "2026-11-25",
+   "url": "https://salesjobs.now/jobs/business-development-trainee-d1d233c74008?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "JX Enterprises",
+   "title": "Business Development Trainee",
+   "places": [
+    "Bloomington, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "pay": "$25/hr",
+   "season": null,
+   "posted": "2026-11-25",
+   "url": "https://salesjobs.now/jobs/business-development-trainee-10211cd6a0e9?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "JX Enterprises",
+   "title": "Business Development Trainee",
+   "places": [
     "Bolingbrook, IL"
    ],
    "states": [
@@ -4450,6 +4310,34 @@
    "company": "JX Enterprises",
    "title": "Business Development Trainee",
    "places": [
+    "Elmhurst, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "pay": "$27/hr",
+   "season": null,
+   "posted": "2026-11-25",
+   "url": "https://salesjobs.now/jobs/business-development-trainee-87949c11a6d0?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "JX Enterprises",
+   "title": "Business Development Trainee",
+   "places": [
+    "Rockford, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "pay": "$25/hr",
+   "season": null,
+   "posted": "2026-11-25",
+   "url": "https://salesjobs.now/jobs/business-development-trainee-5537a41ef38b?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "JX Enterprises",
+   "title": "Business Development Trainee",
+   "places": [
     "Wadsworth, IL"
    ],
    "states": [
@@ -4459,6 +4347,48 @@
    "season": null,
    "posted": "2026-11-25",
    "url": "https://salesjobs.now/jobs/business-development-trainee-97810ca974b1?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "JX Enterprises",
+   "title": "Business Development Trainee",
+   "places": [
+    "De Pere, WI"
+   ],
+   "states": [
+    "WI"
+   ],
+   "pay": "$25/hr",
+   "season": null,
+   "posted": "2026-11-25",
+   "url": "https://salesjobs.now/jobs/business-development-trainee-ddb05bcda29e?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "JX Enterprises",
+   "title": "Business Development Trainee",
+   "places": [
+    "Wyoming, MI"
+   ],
+   "states": [
+    "MI"
+   ],
+   "pay": "$25/hr",
+   "season": null,
+   "posted": "2026-11-25",
+   "url": "https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "JX Enterprises",
+   "title": "Business Development Trainee",
+   "places": [
+    "Indianapolis, IN"
+   ],
+   "states": [
+    "IN"
+   ],
+   "pay": "$25/hr",
+   "season": null,
+   "posted": "2026-11-25",
+   "url": "https://salesjobs.now/jobs/business-development-trainee-a2793ce45ae6?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "3MG Roofing & Solar",
@@ -5158,6 +5088,34 @@
    "url": "https://salesjobs.now/jobs/floor-sales-consultant-trainee-895e9e2d49b7?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Capital Market",
+   "places": [
+    "Austin, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-24",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-capital-market-e54c859804c7?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Baltimore & Associates Market",
+   "places": [
+    "Baltimore, MD"
+   ],
+   "states": [
+    "MD"
+   ],
+   "pay": "$80,000–$90,000/yr",
+   "season": null,
+   "posted": "2026-11-24",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-baltimore-associates-63f9b141b34c?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
    "company": "3 Day Blinds",
    "title": "Sales Trainee",
    "places": [
@@ -5511,6 +5469,20 @@
    "url": "https://salesjobs.now/jobs/sales-trainee-sales-outside-sales-0c90662a0906?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: South Florida & Islands Market",
+   "places": [
+    "Miami, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-20",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-south-florida-islands-3672585c6f7e?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
    "company": "Raymond James",
    "title": "Financial Advisor Trainee (Winter Park, FL)",
    "places": [
@@ -5635,6 +5607,20 @@
    "season": null,
    "posted": "2026-11-19",
    "url": "https://salesjobs.now/jobs/sales-management-trainee-burlington-ia-50ff07b6530b?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Valley Coast Market",
+   "places": [
+    "Woodland Hills, CA"
+   ],
+   "states": [
+    "CA"
+   ],
+   "pay": "$80,000–$90,000/yr",
+   "season": null,
+   "posted": "2026-11-19",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-valley-coast-market-2c0b9392bd05?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "United Rentals",
@@ -6256,6 +6242,20 @@
    "company": "Mutual of Omaha Mortgage",
    "title": "Sales Training Program – Reverse Mortgage Loan Officer",
    "places": [
+    "Madison, WI"
+   ],
+   "states": [
+    "WI"
+   ],
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-3387b51ba241?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
     "Pittsburgh, PA"
    ],
    "states": [
@@ -6284,6 +6284,48 @@
    "company": "Mutual of Omaha Mortgage",
    "title": "Sales Training Program – Reverse Mortgage Loan Officer",
    "places": [
+    "Fort Wayne, IN"
+   ],
+   "states": [
+    "IN"
+   ],
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-3b7ebaf680e6?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Rockford, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-5411c5aa52ce?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Brainerd, MN"
+   ],
+   "states": [
+    "MN"
+   ],
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-732068b00318?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
     "Orlando, FL"
    ],
    "states": [
@@ -6298,6 +6340,20 @@
    "company": "Mutual of Omaha Mortgage",
    "title": "Sales Training Program – Reverse Mortgage Loan Officer",
    "places": [
+    "Springfield, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-a6e5ee676184?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
     "Peoria, IL"
    ],
    "states": [
@@ -6307,6 +6363,20 @@
    "season": null,
    "posted": "2026-11-17",
    "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-a79cb9320241?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Erie, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ba7f582069d8?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Mutual of Omaha Mortgage",
@@ -6719,6 +6789,20 @@
    "company": "Mutual of Omaha Mortgage",
    "title": "Sales Training Program – Reverse Mortgage Loan Officer",
    "places": [
+    "Grand Rapids, MI"
+   ],
+   "states": [
+    "MI"
+   ],
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-77c0fe3b2434?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
     "Houston, TX"
    ],
    "states": [
@@ -6728,6 +6812,20 @@
    "season": null,
    "posted": "2026-11-17",
    "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-953bc169ace4?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Indianapolis, IN"
+   ],
+   "states": [
+    "IN"
+   ],
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-97cd48bd4f26?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Mutual of Omaha Mortgage",
@@ -6756,6 +6854,20 @@
    "season": null,
    "posted": "2026-11-17",
    "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-b52efbfbdda8?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Lansing, MI"
+   ],
+   "states": [
+    "MI"
+   ],
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-c2e42636a5a6?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Mutual of Omaha Mortgage",
@@ -6831,6 +6943,20 @@
    "company": "Mutual of Omaha Mortgage",
    "title": "Sales Training Program – Reverse Mortgage Loan Officer",
    "places": [
+    "Dayton, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-a4e472d5f0b6?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
     "West Palm Beach, FL"
    ],
    "states": [
@@ -6901,48 +7027,6 @@
    "company": "Mutual of Omaha Mortgage",
    "title": "Sales Training Program – Reverse Mortgage Loan Officer",
    "places": [
-    "Madison, WI"
-   ],
-   "states": [
-    "WI"
-   ],
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-3387b51ba241?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Fort Wayne, IN"
-   ],
-   "states": [
-    "IN"
-   ],
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-3b7ebaf680e6?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Rockford, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-5411c5aa52ce?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
     "California"
    ],
    "states": [
@@ -6952,48 +7036,6 @@
    "season": null,
    "posted": "2026-11-17",
    "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-6473929392b6?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Brainerd, MN"
-   ],
-   "states": [
-    "MN"
-   ],
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-732068b00318?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Springfield, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-a6e5ee676184?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Erie, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ba7f582069d8?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Mutual of Omaha Mortgage",
@@ -7055,34 +7097,6 @@
    "company": "Mutual of Omaha Mortgage",
    "title": "Sales Training Program – Reverse Mortgage Loan Officer",
    "places": [
-    "Grand Rapids, MI"
-   ],
-   "states": [
-    "MI"
-   ],
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-77c0fe3b2434?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Indianapolis, IN"
-   ],
-   "states": [
-    "IN"
-   ],
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-97cd48bd4f26?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
     "Lexington, KY"
    ],
    "states": [
@@ -7092,34 +7106,6 @@
    "season": null,
    "posted": "2026-11-17",
    "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ae94bcea2425?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Lansing, MI"
-   ],
-   "states": [
-    "MI"
-   ],
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-c2e42636a5a6?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Dayton, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-a4e472d5f0b6?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Mohawk Industries",
@@ -7134,20 +7120,6 @@
    "season": null,
    "posted": "2026-11-17",
    "url": "https://salesjobs.now/jobs/sales-academy-2027-sales-development-program-362752e0c093?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mills Auto Group",
-   "title": "Sales/Management Trainee Associate",
-   "places": [
-    "Fort Mill, SC"
-   ],
-   "states": [
-    "SC"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-management-trainee-associate-70da0cd5d5f8?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Mills Auto Group",
@@ -7258,7 +7230,7 @@
    "title": "Associate Solutions Engineer, New Grad",
    "places": [],
    "states": [],
-   "pay": null,
+   "pay": "$65,000–$85,000/yr",
    "season": null,
    "posted": "2026-11-17",
    "url": "https://salesjobs.now/jobs/associate-solutions-engineer-new-grad-1919b37385df?utm_source=github&utm_medium=new-grad-sales-list"
@@ -8154,6 +8126,20 @@
    "season": null,
    "posted": "2026-11-11",
    "url": "https://salesjobs.now/jobs/sales-and-operations-management-trainee-edf2f157aa1b?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Lennar",
+   "title": "New Home Sales Consultant Trainee",
+   "places": [
+    "Dallas, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-11",
+   "url": "https://salesjobs.now/jobs/new-home-sales-consultant-trainee-6ed5c9a6f115?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "JASPER Engines & Transmissions",
@@ -10203,20 +10189,6 @@
    "company": "Cintas",
    "title": "Sales Trainee",
    "places": [
-    "Knoxville, TN"
-   ],
-   "states": [
-    "TN"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-07",
-   "url": "https://salesjobs.now/jobs/sales-trainee-cf1d3d310b76?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Cintas",
-   "title": "Sales Trainee",
-   "places": [
     "Nashville, TN"
    ],
    "states": [
@@ -10226,6 +10198,20 @@
    "season": null,
    "posted": "2026-11-07",
    "url": "https://salesjobs.now/jobs/sales-trainee-81feca116f57?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Cintas",
+   "title": "Sales Trainee",
+   "places": [
+    "Knoxville, TN"
+   ],
+   "states": [
+    "TN"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-07",
+   "url": "https://salesjobs.now/jobs/sales-trainee-cf1d3d310b76?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "CarMax",
@@ -10876,6 +10862,34 @@
   },
   {
    "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Chicago North Market",
+   "places": [
+    "Northbrook, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "pay": "$80,000–$90,000/yr",
+   "season": null,
+   "posted": "2026-11-05",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-chicago-north-market-8f142e2bad8a?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Carolina East Market",
+   "places": [
+    "Wilson, NC"
+   ],
+   "states": [
+    "NC"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-05",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-carolina-east-market-36da16f08c9c?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
    "title": "Merrill Advisor Development Program - Financial Advisor: Bloomfield Hills Greater Detroit Market",
    "places": [
     "Bloomfield Hills, MI"
@@ -10999,6 +11013,20 @@
    "season": null,
    "posted": "2026-11-04",
    "url": "https://salesjobs.now/jobs/sales-trainee-electrical-fec4c264325e?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Chicago Metro Market",
+   "places": [
+    "Chicago, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "pay": "$80,000–$90,000/yr",
+   "season": null,
+   "posted": "2026-11-04",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-chicago-metro-market-30582264ee44?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Teledyne",
@@ -11231,6 +11259,16 @@
   {
    "company": "RR Donnelley",
    "title": "Sales Associate Development Program",
+   "places": [],
+   "states": [],
+   "pay": "$50,000–$60,000/yr",
+   "season": null,
+   "posted": "2026-11-02",
+   "url": "https://salesjobs.now/jobs/sales-associate-development-program-3f0fe04f0d2e?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "RR Donnelley",
+   "title": "Sales Associate Development Program",
    "places": [
     "Cincinnati, OH"
    ],
@@ -11241,16 +11279,6 @@
    "season": null,
    "posted": "2026-11-02",
    "url": "https://salesjobs.now/jobs/sales-associate-development-program-e20e1a91598e?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "RR Donnelley",
-   "title": "Sales Associate Development Program",
-   "places": [],
-   "states": [],
-   "pay": "$50,000–$60,000/yr",
-   "season": null,
-   "posted": "2026-11-02",
-   "url": "https://salesjobs.now/jobs/sales-associate-development-program-3f0fe04f0d2e?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Penske Truck Leasing",
@@ -11630,6 +11658,34 @@
    "company": "3 Day Blinds",
    "title": "Sales Trainee",
    "places": [
+    "Cherry Hill, NJ"
+   ],
+   "states": [
+    "NJ"
+   ],
+   "pay": "$68,200–$87,100/yr",
+   "season": null,
+   "posted": "2026-11-01",
+   "url": "https://salesjobs.now/jobs/sales-trainee-ce4acfe428d3?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "3 Day Blinds",
+   "title": "Sales Trainee",
+   "places": [
+    "Marietta, GA"
+   ],
+   "states": [
+    "GA"
+   ],
+   "pay": "$68,200–$87,100/yr",
+   "season": null,
+   "posted": "2026-11-01",
+   "url": "https://salesjobs.now/jobs/sales-trainee-d706dc7e1b9f?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "3 Day Blinds",
+   "title": "Sales Trainee",
+   "places": [
     "Fort Lee, NJ"
    ],
    "states": [
@@ -11653,34 +11709,6 @@
    "season": null,
    "posted": "2026-11-01",
    "url": "https://salesjobs.now/jobs/sales-trainee-515bc2c4cff5?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "3 Day Blinds",
-   "title": "Sales Trainee",
-   "places": [
-    "Marietta, GA"
-   ],
-   "states": [
-    "GA"
-   ],
-   "pay": "$68,200–$87,100/yr",
-   "season": null,
-   "posted": "2026-11-01",
-   "url": "https://salesjobs.now/jobs/sales-trainee-d706dc7e1b9f?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "3 Day Blinds",
-   "title": "Sales Trainee",
-   "places": [
-    "Cherry Hill, NJ"
-   ],
-   "states": [
-    "NJ"
-   ],
-   "pay": "$68,200–$87,100/yr",
-   "season": null,
-   "posted": "2026-11-01",
-   "url": "https://salesjobs.now/jobs/sales-trainee-ce4acfe428d3?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "United Rentals",
@@ -12819,7 +12847,7 @@
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-10-15",
-   "url": "https://salesjobs.now/jobs/sales-associate-development-program-4c82b34d1366?utm_source=github&utm_medium=new-grad-sales-list"
+   "url": "https://salesjobs.now/jobs/sales-associate-development-program-2a77b261b287?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "RR Donnelley",
@@ -12847,7 +12875,7 @@
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-10-15",
-   "url": "https://salesjobs.now/jobs/sales-associate-development-program-2a77b261b287?utm_source=github&utm_medium=new-grad-sales-list"
+   "url": "https://salesjobs.now/jobs/sales-associate-development-program-4c82b34d1366?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Mutual of Omaha Mortgage",
@@ -12999,7 +13027,7 @@
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-10-14",
-   "url": "https://salesjobs.now/jobs/sales-associate-development-program-bfd642c07301?utm_source=github&utm_medium=new-grad-sales-list"
+   "url": "https://salesjobs.now/jobs/sales-associate-development-program-f612a9d09160?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "RR Donnelley",
@@ -13013,21 +13041,7 @@
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-10-14",
-   "url": "https://salesjobs.now/jobs/sales-associate-development-program-f612a9d09160?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "RR Donnelley",
-   "title": "Sales Associate Development Program",
-   "places": [
-    "Madison Heights, MI"
-   ],
-   "states": [
-    "MI"
-   ],
-   "pay": "$50,000–$60,000/yr",
-   "season": null,
-   "posted": "2026-10-14",
-   "url": "https://salesjobs.now/jobs/sales-associate-development-program-ebd6f0ee8c7d?utm_source=github&utm_medium=new-grad-sales-list"
+   "url": "https://salesjobs.now/jobs/sales-associate-development-program-bfd642c07301?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "RR Donnelley",
@@ -13042,6 +13056,20 @@
    "season": null,
    "posted": "2026-10-14",
    "url": "https://salesjobs.now/jobs/sales-associate-development-program-0a082bfe45d3?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "RR Donnelley",
+   "title": "Sales Associate Development Program",
+   "places": [
+    "Madison Heights, MI"
+   ],
+   "states": [
+    "MI"
+   ],
+   "pay": "$50,000–$60,000/yr",
+   "season": null,
+   "posted": "2026-10-14",
+   "url": "https://salesjobs.now/jobs/sales-associate-development-program-ebd6f0ee8c7d?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Kemper",
@@ -13150,20 +13178,6 @@
    "season": null,
    "posted": "2026-10-13",
    "url": "https://salesjobs.now/jobs/sales-associate-development-program-71a94e211793?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Lennar",
-   "title": "New Home Sales Consultant Trainee",
-   "places": [
-    "Dallas, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-10-13",
-   "url": "https://salesjobs.now/jobs/new-home-sales-consultant-trainee-6ed5c9a6f115?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Kemper",
@@ -13291,20 +13305,6 @@
    "company": "Kemper",
    "title": "Insurance Agent Trainee",
    "places": [
-    "Amite City, LA"
-   ],
-   "states": [
-    "LA"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-10-12",
-   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-6bcfb06dd698?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Kemper",
-   "title": "Insurance Agent Trainee",
-   "places": [
     "Greensburg, LA"
    ],
    "states": [
@@ -13333,7 +13333,7 @@
    "company": "Kemper",
    "title": "Insurance Agent Trainee",
    "places": [
-    "Bogalusa, LA"
+    "Amite City, LA"
    ],
    "states": [
     "LA"
@@ -13341,7 +13341,7 @@
    "pay": null,
    "season": null,
    "posted": "2026-10-12",
-   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-7261de176483?utm_source=github&utm_medium=new-grad-sales-list"
+   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-6bcfb06dd698?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Kemper",
@@ -13356,6 +13356,20 @@
    "season": null,
    "posted": "2026-10-12",
    "url": "https://salesjobs.now/jobs/insurance-agent-trainee-0b05e8138634?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Kemper",
+   "title": "Insurance Agent Trainee",
+   "places": [
+    "Bogalusa, LA"
+   ],
+   "states": [
+    "LA"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-10-12",
+   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-7261de176483?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Kemper",
@@ -13473,20 +13487,6 @@
    "company": "Kemper",
    "title": "Insurance Agent Trainee",
    "places": [
-    "Sikeston, MO"
-   ],
-   "states": [
-    "MO"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-10-09",
-   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-61340884c56f?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Kemper",
-   "title": "Insurance Agent Trainee",
-   "places": [
     "Jasper, AL"
    ],
    "states": [
@@ -13496,6 +13496,20 @@
    "season": null,
    "posted": "2026-10-09",
    "url": "https://salesjobs.now/jobs/insurance-agent-trainee-41b076d27366?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Kemper",
+   "title": "Insurance Agent Trainee",
+   "places": [
+    "Sikeston, MO"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-10-09",
+   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-61340884c56f?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Kemper",
@@ -13742,20 +13756,6 @@
    "company": "Kemper",
    "title": "Insurance Agent Trainee",
    "places": [
-    "Corpus Christi, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-10-02",
-   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-8da8e13e6b0a?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Kemper",
-   "title": "Insurance Agent Trainee",
-   "places": [
     "Ontario, CA"
    ],
    "states": [
@@ -13765,6 +13765,20 @@
    "season": null,
    "posted": "2026-10-02",
    "url": "https://salesjobs.now/jobs/insurance-agent-trainee-3003e49e4ee2?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Kemper",
+   "title": "Insurance Agent Trainee",
+   "places": [
+    "Corpus Christi, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-10-02",
+   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-8da8e13e6b0a?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Kemper",
@@ -14836,6 +14850,62 @@
    "company": "Kemper",
    "title": "Insurance Agent Trainee",
    "places": [
+    "Beaumont, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-09-15",
+   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-2a31d30b1475?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Kemper",
+   "title": "Insurance Agent Trainee",
+   "places": [
+    "Metairie, LA"
+   ],
+   "states": [
+    "LA"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-09-15",
+   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-2f76e2bc6a4c?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Kemper",
+   "title": "Insurance Agent Trainee",
+   "places": [
+    "Tyler, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-09-15",
+   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-303a6450d962?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Kemper",
+   "title": "Insurance Agent Trainee",
+   "places": [
+    "Jacksonville, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-09-15",
+   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-446ea9c8a7e6?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Kemper",
+   "title": "Insurance Agent Trainee",
+   "places": [
     "Sacramento, CA"
    ],
    "states": [
@@ -14920,62 +14990,6 @@
    "company": "Kemper",
    "title": "Insurance Agent Trainee",
    "places": [
-    "Beaumont, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-09-15",
-   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-2a31d30b1475?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Kemper",
-   "title": "Insurance Agent Trainee",
-   "places": [
-    "Metairie, LA"
-   ],
-   "states": [
-    "LA"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-09-15",
-   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-2f76e2bc6a4c?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Kemper",
-   "title": "Insurance Agent Trainee",
-   "places": [
-    "Tyler, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-09-15",
-   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-303a6450d962?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Kemper",
-   "title": "Insurance Agent Trainee",
-   "places": [
-    "Jacksonville, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-09-15",
-   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-446ea9c8a7e6?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Kemper",
-   "title": "Insurance Agent Trainee",
-   "places": [
     "San Francisco, CA"
    ],
    "states": [
@@ -15018,20 +15032,6 @@
    "company": "Kemper",
    "title": "Bilingual Insurance Agent Trainee",
    "places": [
-    "Lexington, KY"
-   ],
-   "states": [
-    "KY"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-09-15",
-   "url": "https://salesjobs.now/jobs/bilingual-insurance-agent-trainee-56c58941f10e?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Kemper",
-   "title": "Bilingual Insurance Agent Trainee",
-   "places": [
     "Cincinnati, OH"
    ],
    "states": [
@@ -15041,6 +15041,20 @@
    "season": null,
    "posted": "2026-09-15",
    "url": "https://salesjobs.now/jobs/bilingual-insurance-agent-trainee-8ebc6687b224?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Kemper",
+   "title": "Bilingual Insurance Agent Trainee",
+   "places": [
+    "Lexington, KY"
+   ],
+   "states": [
+    "KY"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-09-15",
+   "url": "https://salesjobs.now/jobs/bilingual-insurance-agent-trainee-56c58941f10e?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Graybar",
@@ -15481,6 +15495,20 @@
    "season": null,
    "posted": "2026-09-10",
    "url": "https://salesjobs.now/jobs/sales-trainee-d89b0ad9ac27?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "BBI Logistics",
+   "title": "Account Executive-- May 2027 Grads",
+   "places": [
+    "Tampa, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "pay": "up to $107,000/yr",
+   "season": null,
+   "posted": "2026-09-10",
+   "url": "https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Verkada",
@@ -16258,20 +16286,6 @@
    "company": "Trane Technologies",
    "title": "Technical Sales Associate Development Program - Services",
    "places": [
-    "Greenville, SC"
-   ],
-   "states": [
-    "SC"
-   ],
-   "pay": "$73,000/yr",
-   "season": null,
-   "posted": "2026-08-31",
-   "url": "https://salesjobs.now/jobs/technical-sales-associate-development-program-services-4899a1313951?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Trane Technologies",
-   "title": "Technical Sales Associate Development Program - Services",
-   "places": [
     "Charlotte, NC"
    ],
    "states": [
@@ -16281,6 +16295,20 @@
    "season": null,
    "posted": "2026-08-31",
    "url": "https://salesjobs.now/jobs/technical-sales-associate-development-program-services-8bed320a1a7a?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Trane Technologies",
+   "title": "Technical Sales Associate Development Program - Services",
+   "places": [
+    "Greenville, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "pay": "$73,000/yr",
+   "season": null,
+   "posted": "2026-08-31",
+   "url": "https://salesjobs.now/jobs/technical-sales-associate-development-program-services-4899a1313951?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Trane Technologies",
@@ -16560,24 +16588,6 @@
    "company": "Sherwin-Williams",
    "title": "Management & Sales Training Program",
    "places": [
-    "Portsmouth, NH",
-    "Hampton, NH",
-    "Seabrook, NH",
-    "Stratham, NH",
-    "Epping, NH"
-   ],
-   "states": [
-    "NH"
-   ],
-   "pay": "$55,100/yr",
-   "season": null,
-   "posted": "2026-08-31",
-   "url": "https://salesjobs.now/jobs/management-sales-training-program-0d99f9daf74b?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Sherwin-Williams",
-   "title": "Management & Sales Training Program",
-   "places": [
     "Syracuse, NY",
     "Camillus, NY",
     "Liverpool, NY",
@@ -16591,6 +16601,24 @@
    "season": null,
    "posted": "2026-08-31",
    "url": "https://salesjobs.now/jobs/management-sales-training-program-9da600c8aaa3?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Sherwin-Williams",
+   "title": "Management & Sales Training Program",
+   "places": [
+    "Portsmouth, NH",
+    "Hampton, NH",
+    "Seabrook, NH",
+    "Stratham, NH",
+    "Epping, NH"
+   ],
+   "states": [
+    "NH"
+   ],
+   "pay": "$55,100/yr",
+   "season": null,
+   "posted": "2026-08-31",
+   "url": "https://salesjobs.now/jobs/management-sales-training-program-0d99f9daf74b?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Sherwin-Williams",
@@ -16918,20 +16946,6 @@
    "season": null,
    "posted": "2026-08-24",
    "url": "https://salesjobs.now/jobs/management-sales-training-program-dc466a80ee88?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "BBI Logistics",
-   "title": "Account Executive-- May 2027 Grads",
-   "places": [
-    "Tampa, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay": "up to $107,000/yr",
-   "season": null,
-   "posted": "2026-08-24",
-   "url": "https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Whirlpool Corporation",
@@ -17453,6 +17467,34 @@
    "season": null,
    "posted": "2026-06-01",
    "url": "https://salesjobs.now/jobs/entry-level-sales-trainee-fae5926a6591?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Pasadena Central Valley Market",
+   "places": [
+    "Pasadena, CA"
+   ],
+   "states": [
+    "CA"
+   ],
+   "pay": "$80,000–$90,000/yr",
+   "season": null,
+   "posted": "2026-05-28",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-pasadena-central-valley-25895b97ce7c?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: East Bay Market",
+   "places": [
+    "Walnut Creek, CA"
+   ],
+   "states": [
+    "CA"
+   ],
+   "pay": "$80,000–$90,000/yr",
+   "season": null,
+   "posted": "2026-05-28",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-east-bay-market-01b9b2a09df6?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "SunSource",

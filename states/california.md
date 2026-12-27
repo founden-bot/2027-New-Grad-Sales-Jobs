@@ -5,7 +5,7 @@ description: "90 open new grad sales jobs and training programs in California, a
 
 # New grad sales jobs and training programs in California (2027)
 
-**90 open at 30 companies, newest first. Updated Dec 26, 2026.**
+**90 open at 30 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [California on SalesJobs.Now](https://salesjobs.now/programs?state=california&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,9 +13,6 @@ Read from the companies' own careers pages. [California on SalesJobs.Now](https:
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Valley Coast Market](https://salesjobs.now/?job=2c0b9392-bd05-4df9-834c-d7d2087752b5&utm_source=github&utm_medium=new-grad-sales-list) | Woodland Hills, CA |  | Dec 26 |
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Pasadena Central Valley Market](https://salesjobs.now/?job=25895b97-ce7c-4bd2-8a6b-95b42a6a0393&utm_source=github&utm_medium=new-grad-sales-list) | Pasadena, CA |  | Dec 26 |
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: East Bay Market](https://salesjobs.now/?job=01b9b2a0-9df6-48eb-b985-7fc6fca9702b&utm_source=github&utm_medium=new-grad-sales-list) | Walnut Creek, CA |  | Dec 26 |
 | Tencent | [Tencent Cloud Sales Trainee](https://salesjobs.now/jobs/tencent-cloud-sales-trainee-2c9b943bedd0?utm_source=github&utm_medium=new-grad-sales-list) | California-Palo Alto, CA | $79,800.00–$97,700.00/yr | Dec 24 |
 | Patsnap | [Sales Development Representative (Life Science Graduates)](https://salesjobs.now/jobs/sales-development-representative-life-science-graduates-6c4fd5105d00?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $72,384/yr | Dec 22 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-3786b4eb6da3?utm_source=github&utm_medium=new-grad-sales-list) | Los Angeles, CA | $21.62–$23.96/hr | Dec 18 |
@@ -37,6 +34,7 @@ Read from the companies' own careers pages. [California on SalesJobs.Now](https:
 | Analog Devices | [Graduate Rotational Development Program – Field Sales Engineer](https://salesjobs.now/jobs/graduate-rotational-development-program-field-sales-engineer-166cf5a7347c?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $87,188–$119,906/yr | Dec 3 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Sacramento)](https://salesjobs.now/jobs/2027-management-sales-training-program-sacramento-a27366a9f0d8?utm_source=github&utm_medium=new-grad-sales-list) | Sacramento, CA and 4 more places |  | Dec 2 |
 | Allied Roofing Partners | [Roofing Outside Sales Trainee](https://salesjobs.now/jobs/roofing-outside-sales-trainee-2f7fa47b0b31?utm_source=github&utm_medium=new-grad-sales-list) | Santa Rosa, CA |  | Nov 23 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Valley Coast Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-valley-coast-market-2c0b9392bd05?utm_source=github&utm_medium=new-grad-sales-list) | Woodland Hills, CA | $80,000–$90,000/yr | Nov 19 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Bay Area)](https://salesjobs.now/jobs/2027-management-sales-training-program-bay-area-521ffb35a2b3?utm_source=github&utm_medium=new-grad-sales-list) | Walnut Creek, CA and 12 more places |  | Nov 17 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-588dbd6437ba?utm_source=github&utm_medium=new-grad-sales-list) | San Leandro, CA | $33.42/hr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-f13e340726a9?utm_source=github&utm_medium=new-grad-sales-list) | South San Francisco, CA | $100,000/yr | Nov 17 |
@@ -101,5 +99,7 @@ Read from the companies' own careers pages. [California on SalesJobs.Now](https:
 | Wesco | [2027 Sales & Operations Development Program (Begins June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-begins-june-2027-b57389e688e9?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA and 24 more places | $24.04–$26.45/hr | Jul 20 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-b7f740d25b8a?utm_source=github&utm_medium=new-grad-sales-list) | Branch LAX South Gate, CA | $31.05–$46.60/hr | Jul 17 |
 | IXL Learning | [Associate Educational Sales Consultant, Inside Sales, New Grad](https://salesjobs.now/jobs/associate-educational-sales-consultant-inside-sales-new-grad-58fd818febea?utm_source=github&utm_medium=new-grad-sales-list) | San Mateo, CA | $25–$26/hr | Jun 15 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Pasadena Central Valley Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-pasadena-central-valley-25895b97ce7c?utm_source=github&utm_medium=new-grad-sales-list) | Pasadena, CA | $80,000–$90,000/yr | May 28 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: East Bay Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-east-bay-market-01b9b2a09df6?utm_source=github&utm_medium=new-grad-sales-list) | Walnut Creek, CA | $80,000–$90,000/yr | May 28 |
 | Sherwin-Williams | [2026 Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/2026-management-sales-training-program-floorcovering-0a44a85345ec?utm_source=github&utm_medium=new-grad-sales-list) | Downey, CA and 7 more places |  | Dec 11, 2025 |
 | Service Corporation International | [Sales Trainee (Rose Hills)](https://salesjobs.now/jobs/sales-trainee-rose-hills-a63c1d2ffffa?utm_source=github&utm_medium=new-grad-sales-list) | Whittier, CA | $25,000/yr | Feb 4, 2022 |

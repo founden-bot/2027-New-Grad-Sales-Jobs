@@ -5,7 +5,7 @@ description: "1 open new grad sales jobs and training programs in Alaska, at Joh
 
 # New grad sales jobs and training programs in Alaska (2027)
 
-**1 open at 1 company, newest first. Updated Dec 26, 2026.**
+**1 open at 1 company, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [Alaska on SalesJobs.Now](https://salesjobs.now/programs?state=alaska&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

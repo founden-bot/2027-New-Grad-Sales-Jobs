@@ -5,7 +5,7 @@ description: "8 open new grad sales jobs and training programs in Nebraska, at E
 
 # New grad sales jobs and training programs in Nebraska (2027)
 
-**8 open at 6 companies, newest first. Updated Dec 26, 2026.**
+**8 open at 6 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [Nebraska on SalesJobs.Now](https://salesjobs.now/programs?state=nebraska&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

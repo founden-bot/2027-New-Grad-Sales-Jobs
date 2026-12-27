@@ -5,7 +5,7 @@ description: "13 open new grad sales jobs and training programs in Washington, a
 
 # New grad sales jobs and training programs in Washington (2027)
 
-**13 open at 8 companies, newest first. Updated Dec 26, 2026.**
+**13 open at 8 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [Washington on SalesJobs.Now](https://salesjobs.now/programs?state=washington&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,7 +13,7 @@ Read from the companies' own careers pages. [Washington on SalesJobs.Now](https:
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor- Partially Registered: Greater Seattle Market](https://salesjobs.now/?job=59c60379-fd70-42a9-9e35-f845416f93b3&utm_source=github&utm_medium=new-grad-sales-list) | Bellevue, WA |  | Dec 26 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor- Partially Registered: Greater Seattle Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-partially-registered-59c60379fd70?utm_source=github&utm_medium=new-grad-sales-list) | Bellevue, WA | $38.46–$43.27/hr | Dec 14 |
 | Johnson Controls | [BEST Technical Sales Trainee - Security - Seattle, WA](https://salesjobs.now/jobs/best-technical-sales-trainee-security-seattle-wa-de4a77b6516a?utm_source=github&utm_medium=new-grad-sales-list) | Seattle, WA | $91,000/yr | Nov 30 |
 | United Rentals | [Sales Development Program Sales Associate - PHVAC](https://salesjobs.now/jobs/sales-development-program-sales-associate-phvac-1ff51d20634e?utm_source=github&utm_medium=new-grad-sales-list) | Kennewick, WA | $29.05–$41.85/hr | Nov 18 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor - Mountain West Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-mountain-west-market-0f428a4e75df?utm_source=github&utm_medium=new-grad-sales-list) | Spokane, WA | $80,000–$90,000/yr | Nov 11 |

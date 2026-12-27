@@ -5,7 +5,7 @@ description: "16 open new grad sales jobs and training programs in Utah, at Red 
 
 # New grad sales jobs and training programs in Utah (2027)
 
-**16 open at 13 companies, newest first. Updated Dec 26, 2026.**
+**16 open at 13 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [Utah on SalesJobs.Now](https://salesjobs.now/programs?state=utah&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

@@ -5,7 +5,7 @@ description: "70 open new grad sales jobs and training programs at Red Bull. Upd
 
 # Red Bull: new grad sales jobs and training programs (2027)
 
-**70 open, newest first. Updated Dec 26, 2026.**
+**70 open, newest first. Updated Dec 27, 2026.**
 
 Read from its own careers page. [Red Bull on SalesJobs.Now](https://salesjobs.now/platforms/red-bull?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -13,8 +13,8 @@ Read from its own careers page. [Red Bull on SalesJobs.Now](https://salesjobs.no
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ec56b69a0dd0?utm_source=github&utm_medium=new-grad-sales-list) | Sierra Vista, AZ |  | Dec 23 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-653109166c83?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 23 |
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ec56b69a0dd0?utm_source=github&utm_medium=new-grad-sales-list) | Sierra Vista, AZ |  | Dec 23 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-4f2209b8b027?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Dec 22 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-e51ff1629efd?utm_source=github&utm_medium=new-grad-sales-list) | Waite Park, MN | $25/hr | Dec 22 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-227d4b3f4884?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Dec 22 |

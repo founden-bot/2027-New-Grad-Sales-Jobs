@@ -5,7 +5,7 @@ description: "48 open new grad sales jobs and training programs in Georgia, at S
 
 # New grad sales jobs and training programs in Georgia (2027)
 
-**48 open at 26 companies, newest first. Updated Dec 26, 2026.**
+**48 open at 26 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [Georgia on SalesJobs.Now](https://salesjobs.now/programs?state=georgia&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -38,8 +38,8 @@ Read from the companies' own careers pages. [Georgia on SalesJobs.Now](https://s
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-f07e2dec2621?utm_source=github&utm_medium=new-grad-sales-list) | Kennesaw, GA | $68,200–$87,100/yr | Nov 3 |
 | Convergint | [2027 College Development Program - Sales in Atlanta, GA](https://salesjobs.now/jobs/2027-college-development-program-sales-in-atlanta-ga-3bbb3b83dede?utm_source=github&utm_medium=new-grad-sales-list) | Atlanta, GA |  | Nov 2 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ca1569b1b94f?utm_source=github&utm_medium=new-grad-sales-list) | Buford, GA | $68,200–$87,100/yr | Nov 1 |
-| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-515bc2c4cff5?utm_source=github&utm_medium=new-grad-sales-list) | Conyers, GA | $68,200–$87,100/yr | Nov 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d706dc7e1b9f?utm_source=github&utm_medium=new-grad-sales-list) | Marietta, GA | $68,200–$87,100/yr | Nov 1 |
+| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-515bc2c4cff5?utm_source=github&utm_medium=new-grad-sales-list) | Conyers, GA | $68,200–$87,100/yr | Nov 1 |
 | Shaw Industries | [Residential Sales Trainee](https://salesjobs.now/jobs/residential-sales-trainee-e1da42054245?utm_source=github&utm_medium=new-grad-sales-list) | Dalton, GA |  | Oct 21 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-5ab4f0f05b96?utm_source=github&utm_medium=new-grad-sales-list) | Atlanta, GA | $50,000–$60,000/yr | Oct 21 |
 | US Foods | [Sales Pathway Program 2027 - South Atlanta, Georgia](https://salesjobs.now/jobs/sales-pathway-program-2027-south-atlanta-georgia-22de6d0db132?utm_source=github&utm_medium=new-grad-sales-list) | Fairburn, GA | $55,000–$95,000/yr | Oct 19 |

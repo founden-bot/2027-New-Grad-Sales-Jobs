@@ -5,7 +5,7 @@ description: "8 open new grad sales jobs and training programs in Maine, at Sher
 
 # New grad sales jobs and training programs in Maine (2027)
 
-**8 open at 5 companies, newest first. Updated Dec 26, 2026.**
+**8 open at 5 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [Maine on SalesJobs.Now](https://salesjobs.now/programs?state=maine&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,7 +13,7 @@ Read from the companies' own careers pages. [Maine on SalesJobs.Now](https://sal
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Northern NE Market](https://salesjobs.now/?job=6dd799bd-9462-4d30-a3c4-4bb3d542a361&utm_source=github&utm_medium=new-grad-sales-list) | Portland, ME |  | Dec 26 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Northern NE Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-northern-ne-market-6dd799bd9462?utm_source=github&utm_medium=new-grad-sales-list) | Portland, ME | $80,000–$90,000/yr | Dec 22 |
 | Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-1f1be71716b2?utm_source=github&utm_medium=new-grad-sales-list) | Yarmouth, ME and 10 more places |  | Nov 24 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-256496be87f8?utm_source=github&utm_medium=new-grad-sales-list) | Portland, ME | $100,000/yr | Nov 17 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-31e1fd2e1d94?utm_source=github&utm_medium=new-grad-sales-list) | Auburn, ME | $27.85/hr | Nov 7 |

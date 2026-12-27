@@ -5,7 +5,7 @@ description: "39 open new grad sales jobs and training programs in Michigan, at 
 
 # New grad sales jobs and training programs in Michigan (2027)
 
-**39 open at 19 companies, newest first. Updated Dec 26, 2026.**
+**39 open at 19 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [Michigan on SalesJobs.Now](https://salesjobs.now/programs?state=michigan&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -22,8 +22,8 @@ Read from the companies' own careers pages. [Michigan on SalesJobs.Now](https://
 | Farmers Insurance District 40 | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-49fc37fefaec?utm_source=github&utm_medium=new-grad-sales-list) | Portage, MI | $55,000–$85,000/yr | Dec 10 |
 | Farmers Insurance District 40 | [Insurance Sales Trainee](https://salesjobs.now/jobs/insurance-sales-trainee-116636416100?utm_source=github&utm_medium=new-grad-sales-list) | Laingsburg, MI | $55,000–$85,000/yr | Dec 3 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-aa992115e905?utm_source=github&utm_medium=new-grad-sales-list) | Grand Rapids, MI | $25/hr | Nov 30 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-d1d233c74008?utm_source=github&utm_medium=new-grad-sales-list) | Clare, MI | $25/hr | Nov 26 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list) | Wyoming, MI | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-d1d233c74008?utm_source=github&utm_medium=new-grad-sales-list) | Clare, MI | $25/hr | Nov 25 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list) | Wyoming, MI | $25/hr | Nov 25 |
 | CG Financial Services | [Financial Advisor Pathway Program](https://salesjobs.now/?job=45205234-8a09-4a82-88b4-cfe3b5dcaf3f&utm_source=github&utm_medium=new-grad-sales-list) | Williamston, MI |  | Nov 18 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-66562d88bf53?utm_source=github&utm_medium=new-grad-sales-list) | Ann Arbor, MI | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-77c0fe3b2434?utm_source=github&utm_medium=new-grad-sales-list) | Grand Rapids, MI | $100,000/yr | Nov 17 |

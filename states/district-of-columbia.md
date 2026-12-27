@@ -5,7 +5,7 @@ description: "6 open new grad sales jobs and training programs in District of Co
 
 # New grad sales jobs and training programs in District of Columbia (2027)
 
-**6 open at 5 companies, newest first. Updated Dec 26, 2026.**
+**6 open at 5 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [District of Columbia on SalesJobs.Now](https://salesjobs.now/programs?state=district-of-columbia&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

@@ -5,7 +5,7 @@ description: "37 open new grad sales jobs and training programs at Graybar. Upda
 
 # Graybar: new grad sales jobs and training programs (2027)
 
-**37 open, newest first. Updated Dec 26, 2026.**
+**37 open, newest first. Updated Dec 27, 2026.**
 
 Read from its own careers page. [Graybar on SalesJobs.Now](https://salesjobs.now/platforms/graybar?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 

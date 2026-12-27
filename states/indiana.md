@@ -5,7 +5,7 @@ description: "31 open new grad sales jobs and training programs in Indiana, at S
 
 # New grad sales jobs and training programs in Indiana (2027)
 
-**31 open at 15 companies, newest first. Updated Dec 26, 2026.**
+**31 open at 15 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [Indiana on SalesJobs.Now](https://salesjobs.now/programs?state=indiana&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -18,7 +18,7 @@ Read from the companies' own careers pages. [Indiana on SalesJobs.Now](https://s
 | Bone Dry Roofing | [Roofing Sales Trainee / Paid Career Development Program](https://salesjobs.now/jobs/roofing-sales-trainee-paid-career-development-program-020ed60279cb?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Dec 15 |
 | Sherwin-Williams | [Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/management-sales-training-program-floorcovering-12cb478f75c0?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Dec 4 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-748a16457b45?utm_source=github&utm_medium=new-grad-sales-list) | Fort Wayne, IN | $20.00/hr | Nov 30 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-a2793ce45ae6?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-a2793ce45ae6?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $25/hr | Nov 25 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c835a996a498?utm_source=github&utm_medium=new-grad-sales-list) | South Bend, IN | $19.00–$22.00/hr | Nov 23 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-ba720230f450?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Nov 19 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-1236ed1d1848?utm_source=github&utm_medium=new-grad-sales-list) | French Lick, IN | $100,000/yr | Nov 17 |

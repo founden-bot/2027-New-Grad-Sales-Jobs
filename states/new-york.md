@@ -5,7 +5,7 @@ description: "55 open new grad sales jobs and training programs in New York, at 
 
 # New grad sales jobs and training programs in New York (2027)
 
-**55 open at 20 companies, newest first. Updated Dec 26, 2026.**
+**55 open at 20 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [New York on SalesJobs.Now](https://salesjobs.now/programs?state=new-york&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,14 +13,14 @@ Read from the companies' own careers pages. [New York on SalesJobs.Now](https://
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Western Long Island Market](https://salesjobs.now/?job=7ae57fb4-a2bb-4881-9032-b1fef7774f5c&utm_source=github&utm_medium=new-grad-sales-list) | Garden City, NY |  | Dec 26 |
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: SD Financial Center Market](https://salesjobs.now/?job=c563e7e3-1889-4726-9ac9-79d8ec6ec994&utm_source=github&utm_medium=new-grad-sales-list) | New York |  | Dec 26 |
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: NY Capital/Central NY Market](https://salesjobs.now/?job=db9e1224-a03f-4e97-9e73-4989ed93f469&utm_source=github&utm_medium=new-grad-sales-list) | Albany, NY |  | Dec 26 |
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Midtown Manhattan Market](https://salesjobs.now/?job=510b7463-3f24-4490-bd33-4d7093f5e6e4&utm_source=github&utm_medium=new-grad-sales-list) | White Plains, NY |  | Dec 26 |
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Long Island East Market](https://salesjobs.now/?job=c915bfed-d0c2-4868-94be-013e7fa56f63&utm_source=github&utm_medium=new-grad-sales-list) | Melville, NY |  | Dec 26 |
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor- Partially Registered: SD Financial Market](https://salesjobs.now/?job=499f36a2-49ef-4af8-ad96-325c97b3b000&utm_source=github&utm_medium=new-grad-sales-list) | New York |  | Dec 26 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Midtown Manhattan Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-midtown-manhattan-market-510b74633f24?utm_source=github&utm_medium=new-grad-sales-list) | White Plains, NY | $80,000–$92,500/yr | Dec 21 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Long Island East Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-long-island-east-market-c915bfedd0c2?utm_source=github&utm_medium=new-grad-sales-list) | Melville, NY | $80,000–$92,500/yr | Dec 21 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: SD Financial Center Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-sd-financial-center-market-c563e7e31889?utm_source=github&utm_medium=new-grad-sales-list) | New York | $80,000–$90,000/yr | Dec 17 |
 | Ramp | [Sales Development Representative / New Grad](https://salesjobs.now/jobs/sales-development-representative-new-grad-f520c6140a44?utm_source=github&utm_medium=new-grad-sales-list) | New York, NY | $85,000–$105,000/yr | Dec 16 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor- Partially Registered: SD Financial Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-partially-registered-sd-499f36a249ef?utm_source=github&utm_medium=new-grad-sales-list) | New York | $38.46–$43.27/hr | Dec 16 |
 | Red Bull | [Sales Trainee - Bronx, NY](https://salesjobs.now/jobs/sales-trainee-bronx-ny-3a0d9777f00a?utm_source=github&utm_medium=new-grad-sales-list) | New York, NY | $20.35–$30.53/hr | Dec 14 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: NY Capital/Central NY Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-ny-capital-central-ny-db9e1224a03f?utm_source=github&utm_medium=new-grad-sales-list) | Albany, NY | $80,000–$90,000/yr | Dec 14 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Western Long Island Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-western-long-island-market-7ae57fb4a2bb?utm_source=github&utm_medium=new-grad-sales-list) | Garden City, NY | $80,000–$90,000/yr | Dec 8 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Westchester/Rockland Counties)](https://salesjobs.now/jobs/2027-management-sales-training-program-westchester-rockland-counties-9ee8c7c3af52?utm_source=github&utm_medium=new-grad-sales-list) | Danbury, CT and 7 more places |  | Dec 2 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (The Hamptons)](https://salesjobs.now/jobs/2027-management-sales-training-program-the-hamptons-527cd5b9014b?utm_source=github&utm_medium=new-grad-sales-list) | Southampton, NY and 1 more place |  | Dec 2 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Staten Island)](https://salesjobs.now/jobs/2027-management-sales-training-program-staten-island-d32d47ff58c8?utm_source=github&utm_medium=new-grad-sales-list) | Staten Island, NY |  | Dec 2 |
@@ -55,9 +55,9 @@ Read from the companies' own careers pages. [New York on SalesJobs.Now](https://
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-2ee873373ee3?utm_source=github&utm_medium=new-grad-sales-list) | Garden City, NY | $25.00/hr | Oct 27 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-1861dee09d87?utm_source=github&utm_medium=new-grad-sales-list) | Rochester, NY | $51,000/yr | Oct 23 |
 | US Foods | [Sales Pathway Program 2027 - Long Island, New York (Nassau County/Brooklyn)](https://salesjobs.now/jobs/sales-pathway-program-2027-long-island-new-york-nassau-county-brooklyn-812ed901d6f2?utm_source=github&utm_medium=new-grad-sales-list) | New York, NY | $55,000–$95,000/yr | Oct 19 |
-| RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-4c82b34d1366?utm_source=github&utm_medium=new-grad-sales-list) | Buffalo, NY | $50,000–$60,000/yr | Oct 15 |
-| RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-703c57949061?utm_source=github&utm_medium=new-grad-sales-list) | Buffalo, NY | $50,000–$60,000/yr | Oct 15 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-2a77b261b287?utm_source=github&utm_medium=new-grad-sales-list) | Buffalo, NY | $50,000–$60,000/yr | Oct 15 |
+| RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-703c57949061?utm_source=github&utm_medium=new-grad-sales-list) | Buffalo, NY | $50,000–$60,000/yr | Oct 15 |
+| RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-4c82b34d1366?utm_source=github&utm_medium=new-grad-sales-list) | Buffalo, NY | $50,000–$60,000/yr | Oct 15 |
 | Sherwin-Williams | [Management & Sales Training Program](https://salesjobs.now/jobs/management-sales-training-program-74d171fc54c4?utm_source=github&utm_medium=new-grad-sales-list) | Lowville, NY and 3 more places | $53,000/yr | Sep 16 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d89b0ad9ac27?utm_source=github&utm_medium=new-grad-sales-list) | Albany, NY | $20.00–$23.00/hr | Sep 10 |
 | Heidelberg Materials | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-fae3ea06780d?utm_source=github&utm_medium=new-grad-sales-list) | Pavilion, NY | $61,030–$81,376.66/yr | Sep 1 |

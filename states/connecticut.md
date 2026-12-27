@@ -5,7 +5,7 @@ description: "15 open new grad sales jobs and training programs in Connecticut, 
 
 # New grad sales jobs and training programs in Connecticut (2027)
 
-**15 open at 8 companies, newest first. Updated Dec 26, 2026.**
+**15 open at 8 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [Connecticut on SalesJobs.Now](https://salesjobs.now/programs?state=connecticut&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,9 +13,9 @@ Read from the companies' own careers pages. [Connecticut on SalesJobs.Now](https
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Southern CT Market](https://salesjobs.now/?job=604935b2-2273-4534-84d9-d3bda7479b2f&utm_source=github&utm_medium=new-grad-sales-list) | Stamford, CT |  | Dec 26 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-509a17028ddf?utm_source=github&utm_medium=new-grad-sales-list) | West Haven, CT | $25/hr | Dec 22 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-15c523cd8903?utm_source=github&utm_medium=new-grad-sales-list) | East Windsor, CT | $25/hr | Dec 8 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Southern CT Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-southern-ct-market-604935b22273?utm_source=github&utm_medium=new-grad-sales-list) | Stamford, CT | $80,000–$90,000/yr | Dec 8 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Westchester/Rockland Counties)](https://salesjobs.now/jobs/2027-management-sales-training-program-westchester-rockland-counties-9ee8c7c3af52?utm_source=github&utm_medium=new-grad-sales-list) | Danbury, CT and 7 more places |  | Dec 2 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Fairfield/New Haven Counties)](https://salesjobs.now/jobs/2027-management-sales-training-program-fairfield-new-haven-counties-7e0bc7024d46?utm_source=github&utm_medium=new-grad-sales-list) | Danbury, CT and 8 more places |  | Dec 2 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Putnum/Dutchess/Orange/Ulster Counties)](https://salesjobs.now/jobs/2027-management-sales-training-program-putnum-dutchess-orange-ulster-counties-849d864f03ed?utm_source=github&utm_medium=new-grad-sales-list) | Danbury, CT and 22 more places |  | Nov 24 |

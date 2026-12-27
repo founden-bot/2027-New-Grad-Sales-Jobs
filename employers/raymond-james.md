@@ -5,7 +5,7 @@ description: "23 open new grad sales jobs and training programs at Raymond James
 
 # Raymond James: new grad sales jobs and training programs (2027)
 
-**23 open, newest first. Updated Dec 26, 2026.**
+**23 open, newest first. Updated Dec 27, 2026.**
 
 Read from its own careers page. [Raymond James on SalesJobs.Now](https://salesjobs.now/platforms/raymond-james?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 

@@ -5,7 +5,7 @@ description: "82 open new grad sales jobs and training programs at Penske Truck 
 
 # Penske Truck Leasing: new grad sales jobs and training programs (2027)
 
-**82 open, newest first. Updated Dec 26, 2026.**
+**82 open, newest first. Updated Dec 27, 2026.**
 
 Read from its own careers page. [Penske Truck Leasing on SalesJobs.Now](https://salesjobs.now/platforms/penske?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 

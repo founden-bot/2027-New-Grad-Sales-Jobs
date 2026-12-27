@@ -5,7 +5,7 @@ description: "150 open new grad sales jobs and training programs at Sherwin-Will
 
 # Sherwin-Williams: new grad sales jobs and training programs (2027)
 
-**150 open, newest first. Updated Dec 26, 2026.**
+**150 open, newest first. Updated Dec 27, 2026.**
 
 Read from its own careers page. [Sherwin-Williams on SalesJobs.Now](https://salesjobs.now/platforms/sherwin-williams?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -13,8 +13,8 @@ Read from its own careers page. [Sherwin-Williams on SalesJobs.Now](https://sale
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-0429f3ac6219?utm_source=github&utm_medium=new-grad-sales-list) | Jupiter, FL and 2 more places | $55,100/yr | Dec 21 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-8e43bee67f45?utm_source=github&utm_medium=new-grad-sales-list) | Melbourne, FL | $53,000/yr | Dec 21 |
+| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-0429f3ac6219?utm_source=github&utm_medium=new-grad-sales-list) | Jupiter, FL and 2 more places | $55,100/yr | Dec 21 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-28a9f52545d4?utm_source=github&utm_medium=new-grad-sales-list) | Lake Worth, FL and 2 more places | $55,100/yr | Dec 21 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-76f5f362150f?utm_source=github&utm_medium=new-grad-sales-list) | Port Saint Lucie, FL | $53,000/yr | Dec 21 |
 | Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-3c8df47673e0?utm_source=github&utm_medium=new-grad-sales-list) | Tallahassee, FL |  | Dec 18 |
@@ -142,8 +142,8 @@ Read from its own careers page. [Sherwin-Williams on SalesJobs.Now](https://sale
 | Sherwin-Williams | [2027 Management & Sales Training Program (Central Illinois District)](https://salesjobs.now/jobs/2027-management-sales-training-program-central-illinois-district-f7d20f5d02f9?utm_source=github&utm_medium=new-grad-sales-list) | Champaign, IL and 12 more places |  | Sep 1 |
 | Sherwin-Williams | [Management & Sales Training Program](https://salesjobs.now/jobs/management-sales-training-program-04cd9e42082a?utm_source=github&utm_medium=new-grad-sales-list) | Ithaca, NY and 3 more places | $53,000/yr | Aug 31 |
 | Sherwin-Williams | [Management & Sales Training Program](https://salesjobs.now/jobs/management-sales-training-program-3bac92a619a0?utm_source=github&utm_medium=new-grad-sales-list) | Essex, VT and 5 more places | $55,100/yr | Aug 31 |
-| Sherwin-Williams | [Management & Sales Training Program](https://salesjobs.now/jobs/management-sales-training-program-0d99f9daf74b?utm_source=github&utm_medium=new-grad-sales-list) | Portsmouth, NH and 4 more places | $55,100/yr | Aug 31 |
 | Sherwin-Williams | [Management & Sales Training Program](https://salesjobs.now/jobs/management-sales-training-program-9da600c8aaa3?utm_source=github&utm_medium=new-grad-sales-list) | Syracuse, NY and 4 more places | $53,000/yr | Aug 31 |
+| Sherwin-Williams | [Management & Sales Training Program](https://salesjobs.now/jobs/management-sales-training-program-0d99f9daf74b?utm_source=github&utm_medium=new-grad-sales-list) | Portsmouth, NH and 4 more places | $55,100/yr | Aug 31 |
 | Sherwin-Williams | [Management & Sales Training Program](https://salesjobs.now/jobs/management-sales-training-program-098e2334949a?utm_source=github&utm_medium=new-grad-sales-list) | Albany, NY and 4 more places | $53,000/yr | Aug 31 |
 | Sherwin-Williams | [Management & Sales Training Program](https://salesjobs.now/jobs/management-sales-training-program-8575c7b37f79?utm_source=github&utm_medium=new-grad-sales-list) | Manchester, NH and 4 more places | $55,100/yr | Aug 31 |
 | Sherwin-Williams | [Management & Sales Training Program](https://salesjobs.now/jobs/management-sales-training-program-68553808f8ec?utm_source=github&utm_medium=new-grad-sales-list) | Plymouth, NH and 3 more places | $55,100/yr | Aug 31 |

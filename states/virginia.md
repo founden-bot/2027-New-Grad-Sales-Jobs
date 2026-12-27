@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Virginia (2027)"
-description: "37 open new grad sales jobs and training programs in Virginia, at Sherwin-Williams, Kemper, Ryder and others. Updated every day."
+description: "38 open new grad sales jobs and training programs in Virginia, at Sherwin-Williams, Kemper, Ryder and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Virginia (2027)
 
-**37 open at 19 companies, newest first. Updated Dec 26, 2026.**
+**38 open at 19 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [Virginia on SalesJobs.Now](https://salesjobs.now/programs?state=virginia&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -14,6 +14,7 @@ Read from the companies' own careers pages. [Virginia on SalesJobs.Now](https://
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Rexel | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-da156801b8e6?utm_source=github&utm_medium=new-grad-sales-list) | Richmond, VA |  | Dec 23 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: North Virginia Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-north-virginia-market-30d490cf93c6?utm_source=github&utm_medium=new-grad-sales-list) | Vienna, VA | $80,000–$92,500/yr | Dec 22 |
 | Coca-Cola Consolidated | [Trainee Route Sales](https://salesjobs.now/jobs/trainee-route-sales-56ea38e69877?utm_source=github&utm_medium=new-grad-sales-list) | Staunton, VA |  | Dec 17 |
 | Terminix | [100713D - Sales Trainee Resi](https://salesjobs.now/jobs/100713d-sales-trainee-resi-2c0f44aa3b26?utm_source=github&utm_medium=new-grad-sales-list) | Manassas, VA |  | Dec 15 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-23963a174713?utm_source=github&utm_medium=new-grad-sales-list) | Harrisonburg, VA | $55,000/yr | Dec 15 |

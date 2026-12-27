@@ -5,7 +5,7 @@ description: "12 open new grad sales jobs and training programs at Rexel. Update
 
 # Rexel: new grad sales jobs and training programs (2027)
 
-**12 open, newest first. Updated Dec 26, 2026.**
+**12 open, newest first. Updated Dec 27, 2026.**
 
 Read from its own careers page. [Rexel on SalesJobs.Now](https://salesjobs.now/platforms/rexel?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
