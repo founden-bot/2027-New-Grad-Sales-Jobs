@@ -1,11 +1,11 @@
 ---
 title: "Trane Technologies: new grad sales jobs and training programs (2027)"
-description: "24 open new grad sales jobs and training programs at Trane Technologies. Updated every day."
+description: "22 open new grad sales jobs and training programs at Trane Technologies. Updated every day."
 ---
 
 # Trane Technologies: new grad sales jobs and training programs (2027)
 
-**24 open, newest first. Updated Dec 27, 2026.**
+**22 open, newest first. Updated Dec 27, 2026.**
 
 Read from its own careers page. [Trane Technologies on SalesJobs.Now](https://salesjobs.now/platforms/trane-technologies?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -16,7 +16,6 @@ Read from its own careers page. [Trane Technologies on SalesJobs.Now](https://sa
 | Trane Technologies | [Technical Sales Associate Development Program - Services](https://salesjobs.now/jobs/technical-sales-associate-development-program-services-457b48902194?utm_source=github&utm_medium=new-grad-sales-list) | Miramar, FL | $73,000/yr OTE | Dec 14 |
 | Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-40b52afa45ed?utm_source=github&utm_medium=new-grad-sales-list) | Long Island City, NY | $61,300–$140,900/yr OTE | Nov 7 |
 | Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-001441eb3335?utm_source=github&utm_medium=new-grad-sales-list) | King Of Prussia, PA | $78,840/yr | Sep 25 |
-| Trane Technologies | [Technical Sales Associate Development Program - Services](https://salesjobs.now/jobs/technical-sales-associate-development-program-services-2c5c3787cf87?utm_source=github&utm_medium=new-grad-sales-list) | Cincinnati, OH | $73,000/yr | Sep 9 |
 | Trane Technologies | [Technical Sales Associate Development Program - Services](https://salesjobs.now/jobs/technical-sales-associate-development-program-services-8bed320a1a7a?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $73,000/yr | Aug 31 |
 | Trane Technologies | [Technical Sales Associate Development Program - Services](https://salesjobs.now/jobs/technical-sales-associate-development-program-services-4899a1313951?utm_source=github&utm_medium=new-grad-sales-list) | Greenville, SC | $73,000/yr | Aug 31 |
 | Trane Technologies | [Technical Sales Associate Development Program - Services](https://salesjobs.now/jobs/technical-sales-associate-development-program-services-2b6874e30281?utm_source=github&utm_medium=new-grad-sales-list) | Broken Arrow, OK | $73,000/yr | Aug 31 |
@@ -29,7 +28,6 @@ Read from its own careers page. [Trane Technologies on SalesJobs.Now](https://sa
 | Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-a2d5687aaffc?utm_source=github&utm_medium=new-grad-sales-list) | Willowbrook, IL | $78,840/yr | Aug 31 |
 | Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-c4ea60e29e77?utm_source=github&utm_medium=new-grad-sales-list) | North Charleston, SC | $73,000/yr | Aug 31 |
 | Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-d7e255ceaf4c?utm_source=github&utm_medium=new-grad-sales-list) | Augusta, GA | $73,000/yr | Aug 31 |
-| Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-eb166e097c6f?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $78,840/yr | Aug 31 |
 | Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-fd7332003484?utm_source=github&utm_medium=new-grad-sales-list) | Salt Lake City, UT | $73,000/yr | Aug 31 |
 | Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-7d9e873990a8?utm_source=github&utm_medium=new-grad-sales-list) | Wilkes Barre, PA | $73,000/yr | Aug 31 |
 | Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-f2f5f4cb1aa7?utm_source=github&utm_medium=new-grad-sales-list) | Fenton, MO | $73,000/yr | Aug 31 |

@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Ohio (2027)"
-description: "56 open new grad sales jobs and training programs in Ohio, at Kemper, Penske Truck Leasing, Mutual of Omaha Mortgage and others. Updated every day."
+description: "55 open new grad sales jobs and training programs in Ohio, at Kemper, Penske Truck Leasing, Mutual of Omaha Mortgage and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Ohio (2027)
 
-**56 open at 20 companies, newest first. Updated Dec 27, 2026.**
+**55 open at 19 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [Ohio on SalesJobs.Now](https://salesjobs.now/programs?state=ohio&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -29,11 +29,11 @@ Read from the companies' own careers pages. [Ohio on SalesJobs.Now](https://sale
 | Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-a9658c9703ce?utm_source=github&utm_medium=new-grad-sales-list) | Charleston, WV and 8 more places |  | Nov 24 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-c5f6e5b05746?utm_source=github&utm_medium=new-grad-sales-list) | Brookpark, OH | $25/hr | Nov 23 |
 | Great American Insurance Group | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-21a873856ee2?utm_source=github&utm_medium=new-grad-sales-list) | Richfield, OH |  | Nov 19 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-067a703d40e8?utm_source=github&utm_medium=new-grad-sales-list) | Akron, OH | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-1d7be480a117?utm_source=github&utm_medium=new-grad-sales-list) | Cincinnati, OH | $100,000/yr | Nov 17 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-9a0bc4e563da?utm_source=github&utm_medium=new-grad-sales-list) | Toledo, OH | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-587f2b1ae7cd?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, OH | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-a4e472d5f0b6?utm_source=github&utm_medium=new-grad-sales-list) | Dayton, OH | $100,000/yr | Nov 17 |
-| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-067a703d40e8?utm_source=github&utm_medium=new-grad-sales-list) | Akron, OH | $100,000/yr | Nov 17 |
-| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-9a0bc4e563da?utm_source=github&utm_medium=new-grad-sales-list) | Toledo, OH | $100,000/yr | Nov 17 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-401cdb2ef207?utm_source=github&utm_medium=new-grad-sales-list) | North Canton, OH | $21.63/hr | Nov 10 |
 | Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-3afa6f6f9996?utm_source=github&utm_medium=new-grad-sales-list) | Huber Heights, OH |  | Nov 10 |
 | Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-5b582e920326?utm_source=github&utm_medium=new-grad-sales-list) | West Chester, OH |  | Nov 10 |
@@ -63,7 +63,6 @@ Read from the companies' own careers pages. [Ohio on SalesJobs.Now](https://sale
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-8183884fcc07?utm_source=github&utm_medium=new-grad-sales-list) | Akron, OH |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-ca6768e3c6f0?utm_source=github&utm_medium=new-grad-sales-list) | Columbus, OH |  | Sep 15 |
 | Kemper | [Bilingual Insurance Agent Trainee](https://salesjobs.now/jobs/bilingual-insurance-agent-trainee-8ebc6687b224?utm_source=github&utm_medium=new-grad-sales-list) | Cincinnati, OH |  | Sep 15 |
-| Trane Technologies | [Technical Sales Associate Development Program - Services](https://salesjobs.now/jobs/technical-sales-associate-development-program-services-2c5c3787cf87?utm_source=github&utm_medium=new-grad-sales-list) | Cincinnati, OH | $73,000/yr | Sep 9 |
 | Wesco | [2027 Sales & Operations Development Program (Begins June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-begins-june-2027-b57389e688e9?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA and 24 more places | $24.04–$26.45/hr | Jul 20 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-08c17c5750be?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, OH | $22.00–$25.00/hr | Jun 19 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-701f2ef6baca?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, OH | $53,000/yr | Apr 9 |
