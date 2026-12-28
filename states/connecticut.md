@@ -5,7 +5,7 @@ description: "15 open new grad sales jobs and training programs in Connecticut, 
 
 # New grad sales jobs and training programs in Connecticut (2027)
 
-**15 open at 8 companies, newest first. Updated Dec 27, 2026.**
+**15 open at 8 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Connecticut on SalesJobs.Now](https://salesjobs.now/programs?state=connecticut&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

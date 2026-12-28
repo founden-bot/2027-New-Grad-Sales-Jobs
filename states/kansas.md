@@ -5,7 +5,7 @@ description: "11 open new grad sales jobs and training programs in Kansas, at Sh
 
 # New grad sales jobs and training programs in Kansas (2027)
 
-**11 open at 8 companies, newest first. Updated Dec 27, 2026.**
+**11 open at 8 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Kansas on SalesJobs.Now](https://salesjobs.now/programs?state=kansas&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

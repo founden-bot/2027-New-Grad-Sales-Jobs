@@ -5,7 +5,7 @@ description: "10 open new grad sales jobs and training programs in New Mexico, a
 
 # New grad sales jobs and training programs in New Mexico (2027)
 
-**10 open at 6 companies, newest first. Updated Dec 27, 2026.**
+**10 open at 6 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [New Mexico on SalesJobs.Now](https://salesjobs.now/programs?state=new-mexico&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

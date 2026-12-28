@@ -5,7 +5,7 @@ description: "23 open new grad sales jobs and training programs in Maryland, at 
 
 # New grad sales jobs and training programs in Maryland (2027)
 
-**23 open at 13 companies, newest first. Updated Dec 27, 2026.**
+**23 open at 13 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Maryland on SalesJobs.Now](https://salesjobs.now/programs?state=maryland&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

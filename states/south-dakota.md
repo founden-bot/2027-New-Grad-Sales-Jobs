@@ -5,7 +5,7 @@ description: "5 open new grad sales jobs and training programs in South Dakota, 
 
 # New grad sales jobs and training programs in South Dakota (2027)
 
-**5 open at 4 companies, newest first. Updated Dec 27, 2026.**
+**5 open at 4 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [South Dakota on SalesJobs.Now](https://salesjobs.now/programs?state=south-dakota&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

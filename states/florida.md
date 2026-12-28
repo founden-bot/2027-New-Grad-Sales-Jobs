@@ -5,7 +5,7 @@ description: "68 open new grad sales jobs and training programs in Florida, at S
 
 # New grad sales jobs and training programs in Florida (2027)
 
-**68 open at 21 companies, newest first. Updated Dec 27, 2026.**
+**68 open at 21 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Florida on SalesJobs.Now](https://salesjobs.now/programs?state=florida&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -76,8 +76,8 @@ Read from the companies' own careers pages. [Florida on SalesJobs.Now](https://s
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-4cffc7e34f46?utm_source=github&utm_medium=new-grad-sales-list) | Tampa, FL |  | Sep 16 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-984f5267785b?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-446ea9c8a7e6?utm_source=github&utm_medium=new-grad-sales-list) | Jacksonville, FL |  | Sep 15 |
-| BBI Logistics | [Account Executive-- May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list) | Tampa, FL | up to $107,000/yr | Sep 10 |
 | Sherwin-Williams | [2026 Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/2026-management-sales-training-program-floorcovering-a444b391f8a6?utm_source=github&utm_medium=new-grad-sales-list) | Tampa, FL and 8 more places |  | Aug 26 |
+| BBI Logistics | [Account Executive-- May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list) | Tampa, FL | up to $107,000/yr | Aug 24 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-947b4c28cd87?utm_source=github&utm_medium=new-grad-sales-list) | Tallahassee, FL | $20.50/hr | Aug 18 |
 | Wesco | [2027 Sales & Operations Development Program (Begins June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-begins-june-2027-b57389e688e9?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA and 24 more places | $24.04–$26.45/hr | Jul 20 |
 | Graybar | [Sales Trainee – Comm Data](https://salesjobs.now/jobs/sales-trainee-comm-data-1d8bf1f03222?utm_source=github&utm_medium=new-grad-sales-list) | Miami, FL | $25.48/hr | Jun 1 |

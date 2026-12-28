@@ -5,7 +5,7 @@ description: "23 open new grad sales jobs and training programs in Colorado, at 
 
 # New grad sales jobs and training programs in Colorado (2027)
 
-**23 open at 14 companies, newest first. Updated Dec 27, 2026.**
+**23 open at 14 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Colorado on SalesJobs.Now](https://salesjobs.now/programs?state=colorado&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

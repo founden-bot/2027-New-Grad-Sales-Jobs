@@ -5,7 +5,7 @@ description: "43 open new grad sales jobs and training programs in North Carolin
 
 # New grad sales jobs and training programs in North Carolina (2027)
 
-**43 open at 23 companies, newest first. Updated Dec 27, 2026.**
+**43 open at 23 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [North Carolina on SalesJobs.Now](https://salesjobs.now/programs?state=north-carolina&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -45,9 +45,9 @@ Read from the companies' own careers pages. [North Carolina on SalesJobs.Now](ht
 | Hewlett Packard Enterprise | [Associate Sales Engineer Graduate](https://salesjobs.now/jobs/associate-sales-engineer-graduate-116d49206aa2?utm_source=github&utm_medium=new-grad-sales-list) | Durham, NC | $77,500–$179,000/yr | Oct 31 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-9e43ba699d1c?utm_source=github&utm_medium=new-grad-sales-list) | Union, NC |  | Oct 23 |
 | US Foods | [Sales Pathway Program 2027 - Raleigh/Durham/Chapel Hill, North Carolina](https://salesjobs.now/jobs/sales-pathway-program-2027-raleigh-durham-chapel-hill-north-carolina-42ffcb31f67d?utm_source=github&utm_medium=new-grad-sales-list) | Zebulon, NC | $55,000–$95,000/yr | Oct 19 |
-| RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-a3a09402f474?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $50,000–$60,000/yr | Oct 14 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-f612a9d09160?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $50,000–$60,000/yr | Oct 14 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-bfd642c07301?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $50,000–$60,000/yr | Oct 14 |
+| RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-a3a09402f474?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $50,000–$60,000/yr | Oct 14 |
 | Sherwin-Williams | [2027 Management & Sales Training Program- Raleigh NC](https://salesjobs.now/jobs/2027-management-sales-training-program-raleigh-nc-a6e5fdbdb5f5?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC and 16 more places | $55,100/yr | Sep 14 |
 | Sherwin-Williams | [2027 Management & Sales Training Program- Greenville NC](https://salesjobs.now/jobs/2027-management-sales-training-program-greenville-nc-e5c54e339fb5?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC and 14 more places | $55,100/yr | Sep 14 |
 | Sherwin-Williams | [2027 Management & Sales Training Program- Charlotte NC](https://salesjobs.now/jobs/2027-management-sales-training-program-charlotte-nc-757a285b3f6f?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC and 7 more places | $53,000/yr | Sep 14 |

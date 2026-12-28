@@ -1,7 +1,7 @@
 {
  "source": "SalesJobs.Now (https://salesjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "jobs": [
   {
    "company": "Tencent",
@@ -606,20 +606,6 @@
    "url": "https://salesjobs.now/jobs/sales-trainee-6f2f0abfe74a?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
-   "company": "Raymond James",
-   "title": "AMP Financial Advisor Trainee",
-   "places": [
-    "Houston, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-18",
-   "url": "https://salesjobs.now/jobs/amp-financial-advisor-trainee-dc419b0b3bb5?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
    "company": "RR Donnelley",
    "title": "Sales Associate Development Program",
    "places": [
@@ -840,20 +826,6 @@
    "season": null,
    "posted": "2026-12-18",
    "url": "https://salesjobs.now/jobs/sales-and-management-trainee-comet-f0a0841078b9?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Ameriprise Financial",
-   "title": "Client Service Associate (CSA) / Financial Advisor Trainee",
-   "places": [
-    "Scottsdale, AZ"
-   ],
-   "states": [
-    "AZ"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-18",
-   "url": "https://salesjobs.now/jobs/client-service-associate-csa-financial-advisor-trainee-f5611ed1791e?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Sherwin-Williams",
@@ -3747,20 +3719,6 @@
    "url": "https://salesjobs.now/jobs/college-development-program-sales-tampa-fl-2f3aa2e87722?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
-   "company": "CG Financial Services",
-   "title": "Financial Advisor Pathway Program",
-   "places": [
-    "Williamston, MI"
-   ],
-   "states": [
-    "MI"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-02",
-   "url": "https://salesjobs.now/jobs/financial-advisor-pathway-program-452052348a09?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
    "company": "Bank of America",
    "title": "Merrill Advisor Development Program - Financial Advisor: Phoenix Market",
    "places": [
@@ -4230,15 +4188,29 @@
    "company": "JX Enterprises",
    "title": "Business Development Trainee",
    "places": [
-    "Clare, MI"
+    "Bloomington, IL"
    ],
    "states": [
-    "MI"
+    "IL"
    ],
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-26",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-d1d233c74008?utm_source=github&utm_medium=new-grad-sales-list"
+   "url": "https://salesjobs.now/jobs/business-development-trainee-10211cd6a0e9?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "JX Enterprises",
+   "title": "Business Development Trainee",
+   "places": [
+    "Bolingbrook, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "pay": "$27/hr",
+   "season": null,
+   "posted": "2026-11-26",
+   "url": "https://salesjobs.now/jobs/business-development-trainee-72e75790a5be?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "JX Enterprises",
@@ -4258,15 +4230,43 @@
    "company": "JX Enterprises",
    "title": "Business Development Trainee",
    "places": [
-    "Wyoming, MI"
+    "Rockford, IL"
    ],
    "states": [
-    "MI"
+    "IL"
    ],
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-26",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list"
+   "url": "https://salesjobs.now/jobs/business-development-trainee-5537a41ef38b?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "JX Enterprises",
+   "title": "Business Development Trainee",
+   "places": [
+    "De Pere, WI"
+   ],
+   "states": [
+    "WI"
+   ],
+   "pay": "$25/hr",
+   "season": null,
+   "posted": "2026-11-26",
+   "url": "https://salesjobs.now/jobs/business-development-trainee-ddb05bcda29e?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "JX Enterprises",
+   "title": "Business Development Trainee",
+   "places": [
+    "Indianapolis, IN"
+   ],
+   "states": [
+    "IN"
+   ],
+   "pay": "$25/hr",
+   "season": null,
+   "posted": "2026-11-26",
+   "url": "https://salesjobs.now/jobs/business-development-trainee-a2793ce45ae6?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "BBI Logistics",
@@ -4324,43 +4324,15 @@
    "company": "JX Enterprises",
    "title": "Business Development Trainee",
    "places": [
-    "Bloomington, IL"
+    "Clare, MI"
    ],
    "states": [
-    "IL"
+    "MI"
    ],
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-25",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-10211cd6a0e9?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "JX Enterprises",
-   "title": "Business Development Trainee",
-   "places": [
-    "Bolingbrook, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "pay": "$27/hr",
-   "season": null,
-   "posted": "2026-11-25",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-72e75790a5be?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "JX Enterprises",
-   "title": "Business Development Trainee",
-   "places": [
-    "Rockford, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "pay": "$25/hr",
-   "season": null,
-   "posted": "2026-11-25",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-5537a41ef38b?utm_source=github&utm_medium=new-grad-sales-list"
+   "url": "https://salesjobs.now/jobs/business-development-trainee-d1d233c74008?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "JX Enterprises",
@@ -4380,29 +4352,15 @@
    "company": "JX Enterprises",
    "title": "Business Development Trainee",
    "places": [
-    "De Pere, WI"
+    "Wyoming, MI"
    ],
    "states": [
-    "WI"
+    "MI"
    ],
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-25",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-ddb05bcda29e?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "JX Enterprises",
-   "title": "Business Development Trainee",
-   "places": [
-    "Indianapolis, IN"
-   ],
-   "states": [
-    "IN"
-   ],
-   "pay": "$25/hr",
-   "season": null,
-   "posted": "2026-11-25",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-a2793ce45ae6?utm_source=github&utm_medium=new-grad-sales-list"
+   "url": "https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "3MG Roofing & Solar",
@@ -5847,6 +5805,20 @@
    "season": null,
    "posted": "2026-11-18",
    "url": "https://salesjobs.now/jobs/trainee-driver-route-sales-ead2ba25f449?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "CG Financial Services",
+   "title": "Financial Advisor Pathway Program",
+   "places": [
+    "Williamston, MI"
+   ],
+   "states": [
+    "MI"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-18",
+   "url": "https://salesjobs.now/jobs/financial-advisor-pathway-program-452052348a09?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Ziegler CAT",
@@ -9321,20 +9293,6 @@
    "company": "Penske Truck Leasing",
    "title": "Sales and Operations Management Trainee",
    "places": [
-    "Medford, MA"
-   ],
-   "states": [
-    "MA"
-   ],
-   "pay": "$27.85/hr",
-   "season": null,
-   "posted": "2026-11-09",
-   "url": "https://salesjobs.now/jobs/sales-and-operations-management-trainee-4156a7436887?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Penske Truck Leasing",
-   "title": "Sales and Operations Management Trainee",
-   "places": [
     "Gulfport, MS"
    ],
    "states": [
@@ -9344,6 +9302,20 @@
    "season": null,
    "posted": "2026-11-09",
    "url": "https://salesjobs.now/jobs/sales-and-operations-management-trainee-11124bfc1e03?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Penske Truck Leasing",
+   "title": "Sales and Operations Management Trainee",
+   "places": [
+    "Medford, MA"
+   ],
+   "states": [
+    "MA"
+   ],
+   "pay": "$27.85/hr",
+   "season": null,
+   "posted": "2026-11-09",
+   "url": "https://salesjobs.now/jobs/sales-and-operations-management-trainee-4156a7436887?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "HCSC",
@@ -9937,20 +9909,6 @@
    "company": "Penske Truck Leasing",
    "title": "Sales and Operations Management Trainee",
    "places": [
-    "Canton, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay": "$25/hr",
-   "season": null,
-   "posted": "2026-11-07",
-   "url": "https://salesjobs.now/jobs/sales-and-operations-management-trainee-d42554a1f77d?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Penske Truck Leasing",
-   "title": "Sales and Operations Management Trainee",
-   "places": [
     "Albany, GA"
    ],
    "states": [
@@ -9965,15 +9923,15 @@
    "company": "Penske Truck Leasing",
    "title": "Sales and Operations Management Trainee",
    "places": [
-    "Sarasota, FL"
+    "Canton, OH"
    ],
    "states": [
-    "FL"
+    "OH"
    ],
-   "pay": "$25.00/hr",
+   "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-07",
-   "url": "https://salesjobs.now/jobs/sales-and-operations-management-trainee-1d1ec6389d9d?utm_source=github&utm_medium=new-grad-sales-list"
+   "url": "https://salesjobs.now/jobs/sales-and-operations-management-trainee-d42554a1f77d?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Penske Truck Leasing",
@@ -9988,6 +9946,20 @@
    "season": null,
    "posted": "2026-11-07",
    "url": "https://salesjobs.now/jobs/sales-and-operations-management-trainee-445d3bc67673?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Penske Truck Leasing",
+   "title": "Sales and Operations Management Trainee",
+   "places": [
+    "Sarasota, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "pay": "$25.00/hr",
+   "season": null,
+   "posted": "2026-11-07",
+   "url": "https://salesjobs.now/jobs/sales-and-operations-management-trainee-1d1ec6389d9d?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Penske Truck Leasing",
@@ -10189,20 +10161,6 @@
    "company": "Cintas",
    "title": "Sales Trainee",
    "places": [
-    "Nashville, TN"
-   ],
-   "states": [
-    "TN"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-07",
-   "url": "https://salesjobs.now/jobs/sales-trainee-81feca116f57?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Cintas",
-   "title": "Sales Trainee",
-   "places": [
     "Knoxville, TN"
    ],
    "states": [
@@ -10212,6 +10170,20 @@
    "season": null,
    "posted": "2026-11-07",
    "url": "https://salesjobs.now/jobs/sales-trainee-cf1d3d310b76?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Cintas",
+   "title": "Sales Trainee",
+   "places": [
+    "Nashville, TN"
+   ],
+   "states": [
+    "TN"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-07",
+   "url": "https://salesjobs.now/jobs/sales-trainee-81feca116f57?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "CarMax",
@@ -11658,20 +11630,6 @@
    "company": "3 Day Blinds",
    "title": "Sales Trainee",
    "places": [
-    "Cherry Hill, NJ"
-   ],
-   "states": [
-    "NJ"
-   ],
-   "pay": "$68,200–$87,100/yr",
-   "season": null,
-   "posted": "2026-11-01",
-   "url": "https://salesjobs.now/jobs/sales-trainee-ce4acfe428d3?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "3 Day Blinds",
-   "title": "Sales Trainee",
-   "places": [
     "Marietta, GA"
    ],
    "states": [
@@ -11695,6 +11653,20 @@
    "season": null,
    "posted": "2026-11-01",
    "url": "https://salesjobs.now/jobs/sales-trainee-f4c01e8f10f3?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "3 Day Blinds",
+   "title": "Sales Trainee",
+   "places": [
+    "Cherry Hill, NJ"
+   ],
+   "states": [
+    "NJ"
+   ],
+   "pay": "$68,200–$87,100/yr",
+   "season": null,
+   "posted": "2026-11-01",
+   "url": "https://salesjobs.now/jobs/sales-trainee-ce4acfe428d3?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "3 Day Blinds",
@@ -13013,20 +12985,6 @@
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-10-14",
-   "url": "https://salesjobs.now/jobs/sales-associate-development-program-a3a09402f474?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "RR Donnelley",
-   "title": "Sales Associate Development Program",
-   "places": [
-    "Charlotte, NC"
-   ],
-   "states": [
-    "NC"
-   ],
-   "pay": "$50,000–$60,000/yr",
-   "season": null,
-   "posted": "2026-10-14",
    "url": "https://salesjobs.now/jobs/sales-associate-development-program-f612a9d09160?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
@@ -13042,6 +13000,20 @@
    "season": null,
    "posted": "2026-10-14",
    "url": "https://salesjobs.now/jobs/sales-associate-development-program-bfd642c07301?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "RR Donnelley",
+   "title": "Sales Associate Development Program",
+   "places": [
+    "Charlotte, NC"
+   ],
+   "states": [
+    "NC"
+   ],
+   "pay": "$50,000–$60,000/yr",
+   "season": null,
+   "posted": "2026-10-14",
+   "url": "https://salesjobs.now/jobs/sales-associate-development-program-a3a09402f474?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "RR Donnelley",
@@ -13103,20 +13075,6 @@
    "company": "Kemper",
    "title": "Insurance Agent Trainee",
    "places": [
-    "West Chester, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-10-14",
-   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-3d97bfc766ab?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Kemper",
-   "title": "Insurance Agent Trainee",
-   "places": [
     "Natchitoches, LA"
    ],
    "states": [
@@ -13140,6 +13098,20 @@
    "season": null,
    "posted": "2026-10-14",
    "url": "https://salesjobs.now/jobs/insurance-agent-trainee-c1836d22e69e?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Kemper",
+   "title": "Insurance Agent Trainee",
+   "places": [
+    "West Chester, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-10-14",
+   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-3d97bfc766ab?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Ryder",
@@ -13319,20 +13291,6 @@
    "company": "Kemper",
    "title": "Insurance Agent Trainee",
    "places": [
-    "Upstate, SC"
-   ],
-   "states": [
-    "SC"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-10-12",
-   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-4b6f99f51409?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Kemper",
-   "title": "Insurance Agent Trainee",
-   "places": [
     "Amite City, LA"
    ],
    "states": [
@@ -13347,15 +13305,15 @@
    "company": "Kemper",
    "title": "Insurance Agent Trainee",
    "places": [
-    "Hearne, TX"
+    "Upstate, SC"
    ],
    "states": [
-    "TX"
+    "SC"
    ],
    "pay": null,
    "season": null,
    "posted": "2026-10-12",
-   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-0b05e8138634?utm_source=github&utm_medium=new-grad-sales-list"
+   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-4b6f99f51409?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Kemper",
@@ -13370,6 +13328,20 @@
    "season": null,
    "posted": "2026-10-12",
    "url": "https://salesjobs.now/jobs/insurance-agent-trainee-7261de176483?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Kemper",
+   "title": "Insurance Agent Trainee",
+   "places": [
+    "Hearne, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-10-12",
+   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-0b05e8138634?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Kemper",
@@ -13487,20 +13459,6 @@
    "company": "Kemper",
    "title": "Insurance Agent Trainee",
    "places": [
-    "Jasper, AL"
-   ],
-   "states": [
-    "AL"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-10-09",
-   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-41b076d27366?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Kemper",
-   "title": "Insurance Agent Trainee",
-   "places": [
     "Sikeston, MO"
    ],
    "states": [
@@ -13515,15 +13473,15 @@
    "company": "Kemper",
    "title": "Insurance Agent Trainee",
    "places": [
-    "Mt Pleasant, TX"
+    "Jasper, AL"
    ],
    "states": [
-    "TX"
+    "AL"
    ],
    "pay": null,
    "season": null,
    "posted": "2026-10-09",
-   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-35ab893df57b?utm_source=github&utm_medium=new-grad-sales-list"
+   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-41b076d27366?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Kemper",
@@ -13538,6 +13496,20 @@
    "season": null,
    "posted": "2026-10-09",
    "url": "https://salesjobs.now/jobs/insurance-agent-trainee-b1aed0d5e2c9?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Kemper",
+   "title": "Insurance Agent Trainee",
+   "places": [
+    "Mt Pleasant, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-10-09",
+   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-35ab893df57b?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "3MG Roofing & Solar",
@@ -13756,20 +13728,6 @@
    "company": "Kemper",
    "title": "Insurance Agent Trainee",
    "places": [
-    "Ontario, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-10-02",
-   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-3003e49e4ee2?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Kemper",
-   "title": "Insurance Agent Trainee",
-   "places": [
     "Corpus Christi, TX"
    ],
    "states": [
@@ -13779,6 +13737,20 @@
    "season": null,
    "posted": "2026-10-02",
    "url": "https://salesjobs.now/jobs/insurance-agent-trainee-8da8e13e6b0a?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Kemper",
+   "title": "Insurance Agent Trainee",
+   "places": [
+    "Ontario, CA"
+   ],
+   "states": [
+    "CA"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-10-02",
+   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-3003e49e4ee2?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Kemper",
@@ -13924,20 +13896,6 @@
    "company": "Kemper",
    "title": "Insurance Agent Trainee",
    "places": [
-    "Eureka, MO"
-   ],
-   "states": [
-    "MO"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-09-29",
-   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-3f5f31b7e638?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Kemper",
-   "title": "Insurance Agent Trainee",
-   "places": [
     "Pittsburgh, PA"
    ],
    "states": [
@@ -13947,6 +13905,20 @@
    "season": null,
    "posted": "2026-09-29",
    "url": "https://salesjobs.now/jobs/insurance-agent-trainee-c8ad308607d0?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Kemper",
+   "title": "Insurance Agent Trainee",
+   "places": [
+    "Eureka, MO"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-09-29",
+   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-3f5f31b7e638?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Kemper",
@@ -14358,6 +14330,21 @@
    "company": "Sherwin-Williams",
    "title": "2027 Management & Sales Training Program",
    "places": [
+    "Pensacola, FL",
+    "Santa Rosa Beach, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-09-18",
+   "url": "https://salesjobs.now/jobs/2027-management-sales-training-program-386be3f2076e?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Sherwin-Williams",
+   "title": "2027 Management & Sales Training Program",
+   "places": [
     "Birmingham, AL",
     "Hoover, AL",
     "Pelham, AL"
@@ -14369,21 +14356,6 @@
    "season": null,
    "posted": "2026-09-18",
    "url": "https://salesjobs.now/jobs/2027-management-sales-training-program-6c0e60612e2c?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Sherwin-Williams",
-   "title": "2027 Management & Sales Training Program",
-   "places": [
-    "Pensacola, FL",
-    "Santa Rosa Beach, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-09-18",
-   "url": "https://salesjobs.now/jobs/2027-management-sales-training-program-386be3f2076e?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Sherwin-Williams",
@@ -14864,48 +14836,6 @@
    "company": "Kemper",
    "title": "Insurance Agent Trainee",
    "places": [
-    "Metairie, LA"
-   ],
-   "states": [
-    "LA"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-09-15",
-   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-2f76e2bc6a4c?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Kemper",
-   "title": "Insurance Agent Trainee",
-   "places": [
-    "Tyler, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-09-15",
-   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-303a6450d962?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Kemper",
-   "title": "Insurance Agent Trainee",
-   "places": [
-    "Jacksonville, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-09-15",
-   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-446ea9c8a7e6?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Kemper",
-   "title": "Insurance Agent Trainee",
-   "places": [
     "Sacramento, CA"
    ],
    "states": [
@@ -14990,15 +14920,43 @@
    "company": "Kemper",
    "title": "Insurance Agent Trainee",
    "places": [
-    "San Francisco, CA"
+    "Metairie, LA"
    ],
    "states": [
-    "CA"
+    "LA"
    ],
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
-   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-348bd5501c26?utm_source=github&utm_medium=new-grad-sales-list"
+   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-2f76e2bc6a4c?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Kemper",
+   "title": "Insurance Agent Trainee",
+   "places": [
+    "Tyler, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-09-15",
+   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-303a6450d962?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Kemper",
+   "title": "Insurance Agent Trainee",
+   "places": [
+    "Jacksonville, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-09-15",
+   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-446ea9c8a7e6?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Kemper",
@@ -15030,17 +14988,17 @@
   },
   {
    "company": "Kemper",
-   "title": "Bilingual Insurance Agent Trainee",
+   "title": "Insurance Agent Trainee",
    "places": [
-    "Cincinnati, OH"
+    "San Francisco, CA"
    ],
    "states": [
-    "OH"
+    "CA"
    ],
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
-   "url": "https://salesjobs.now/jobs/bilingual-insurance-agent-trainee-8ebc6687b224?utm_source=github&utm_medium=new-grad-sales-list"
+   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-348bd5501c26?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Kemper",
@@ -15055,6 +15013,20 @@
    "season": null,
    "posted": "2026-09-15",
    "url": "https://salesjobs.now/jobs/bilingual-insurance-agent-trainee-56c58941f10e?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Kemper",
+   "title": "Bilingual Insurance Agent Trainee",
+   "places": [
+    "Cincinnati, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-09-15",
+   "url": "https://salesjobs.now/jobs/bilingual-insurance-agent-trainee-8ebc6687b224?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Graybar",
@@ -15495,20 +15467,6 @@
    "season": null,
    "posted": "2026-09-10",
    "url": "https://salesjobs.now/jobs/sales-trainee-d89b0ad9ac27?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "BBI Logistics",
-   "title": "Account Executive-- May 2027 Grads",
-   "places": [
-    "Tampa, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay": "up to $107,000/yr",
-   "season": null,
-   "posted": "2026-09-10",
-   "url": "https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Verkada",
@@ -16272,20 +16230,6 @@
    "company": "Trane Technologies",
    "title": "Technical Sales Associate Development Program - Services",
    "places": [
-    "Charlotte, NC"
-   ],
-   "states": [
-    "NC"
-   ],
-   "pay": "$73,000/yr",
-   "season": null,
-   "posted": "2026-08-31",
-   "url": "https://salesjobs.now/jobs/technical-sales-associate-development-program-services-8bed320a1a7a?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Trane Technologies",
-   "title": "Technical Sales Associate Development Program - Services",
-   "places": [
     "Greenville, SC"
    ],
    "states": [
@@ -16295,6 +16239,20 @@
    "season": null,
    "posted": "2026-08-31",
    "url": "https://salesjobs.now/jobs/technical-sales-associate-development-program-services-4899a1313951?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Trane Technologies",
+   "title": "Technical Sales Associate Development Program - Services",
+   "places": [
+    "Charlotte, NC"
+   ],
+   "states": [
+    "NC"
+   ],
+   "pay": "$73,000/yr",
+   "season": null,
+   "posted": "2026-08-31",
+   "url": "https://salesjobs.now/jobs/technical-sales-associate-development-program-services-8bed320a1a7a?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Trane Technologies",
@@ -16384,34 +16342,6 @@
    "company": "Trane Technologies",
    "title": "Technical Sales Associate Development Program - Equipment",
    "places": [
-    "Louisville, KY"
-   ],
-   "states": [
-    "KY"
-   ],
-   "pay": "$73,000/yr",
-   "season": null,
-   "posted": "2026-08-31",
-   "url": "https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-a05bea0173a0?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Trane Technologies",
-   "title": "Technical Sales Associate Development Program - Equipment",
-   "places": [
-    "Willowbrook, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "pay": "$78,840/yr",
-   "season": null,
-   "posted": "2026-08-31",
-   "url": "https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-a2d5687aaffc?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Trane Technologies",
-   "title": "Technical Sales Associate Development Program - Equipment",
-   "places": [
     "North Charleston, SC"
    ],
    "states": [
@@ -16449,6 +16379,34 @@
    "season": null,
    "posted": "2026-08-31",
    "url": "https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-fd7332003484?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Trane Technologies",
+   "title": "Technical Sales Associate Development Program - Equipment",
+   "places": [
+    "Louisville, KY"
+   ],
+   "states": [
+    "KY"
+   ],
+   "pay": "$73,000/yr",
+   "season": null,
+   "posted": "2026-08-31",
+   "url": "https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-a05bea0173a0?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Trane Technologies",
+   "title": "Technical Sales Associate Development Program - Equipment",
+   "places": [
+    "Willowbrook, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "pay": "$78,840/yr",
+   "season": null,
+   "posted": "2026-08-31",
+   "url": "https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-a2d5687aaffc?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Trane Technologies",
@@ -16560,24 +16518,6 @@
    "company": "Sherwin-Williams",
    "title": "Management & Sales Training Program",
    "places": [
-    "Syracuse, NY",
-    "Camillus, NY",
-    "Liverpool, NY",
-    "Fayetteville, NY",
-    "North Syracuse, NY"
-   ],
-   "states": [
-    "NY"
-   ],
-   "pay": "$53,000/yr",
-   "season": null,
-   "posted": "2026-08-31",
-   "url": "https://salesjobs.now/jobs/management-sales-training-program-9da600c8aaa3?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Sherwin-Williams",
-   "title": "Management & Sales Training Program",
-   "places": [
     "Portsmouth, NH",
     "Hampton, NH",
     "Seabrook, NH",
@@ -16591,6 +16531,24 @@
    "season": null,
    "posted": "2026-08-31",
    "url": "https://salesjobs.now/jobs/management-sales-training-program-0d99f9daf74b?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Sherwin-Williams",
+   "title": "Management & Sales Training Program",
+   "places": [
+    "Syracuse, NY",
+    "Camillus, NY",
+    "Liverpool, NY",
+    "Fayetteville, NY",
+    "North Syracuse, NY"
+   ],
+   "states": [
+    "NY"
+   ],
+   "pay": "$53,000/yr",
+   "season": null,
+   "posted": "2026-08-31",
+   "url": "https://salesjobs.now/jobs/management-sales-training-program-9da600c8aaa3?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Sherwin-Williams",
@@ -16918,6 +16876,20 @@
    "season": null,
    "posted": "2026-08-24",
    "url": "https://salesjobs.now/jobs/management-sales-training-program-dc466a80ee88?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "BBI Logistics",
+   "title": "Account Executive-- May 2027 Grads",
+   "places": [
+    "Tampa, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "pay": "up to $107,000/yr",
+   "season": null,
+   "posted": "2026-08-24",
+   "url": "https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Whirlpool Corporation",
@@ -17856,20 +17828,6 @@
    "company": "memoryBlue",
    "title": "High-Tech Sales Development Representative (December 2026 & May 2027 Grads)",
    "places": [
-    "Tysons, VA"
-   ],
-   "states": [
-    "VA"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2022-12-16",
-   "url": "https://salesjobs.now/jobs/high-tech-sales-development-representative-december-2026-may-2027-grads-be4dd481eae5?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "memoryBlue",
-   "title": "High-Tech Sales Development Representative (December 2026 & May 2027 Grads)",
-   "places": [
     "Denver, CO"
    ],
    "states": [
@@ -17879,6 +17837,20 @@
    "season": null,
    "posted": "2022-12-16",
    "url": "https://salesjobs.now/jobs/high-tech-sales-development-representative-december-2026-may-2027-grads-a18ec3b48ec1?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "memoryBlue",
+   "title": "High-Tech Sales Development Representative (December 2026 & May 2027 Grads)",
+   "places": [
+    "Tysons, VA"
+   ],
+   "states": [
+    "VA"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2022-12-16",
+   "url": "https://salesjobs.now/jobs/high-tech-sales-development-representative-december-2026-may-2027-grads-be4dd481eae5?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "memoryBlue",

@@ -5,7 +5,7 @@ description: "17 open new grad sales jobs and training programs in Kentucky, at 
 
 # New grad sales jobs and training programs in Kentucky (2027)
 
-**17 open at 12 companies, newest first. Updated Dec 27, 2026.**
+**17 open at 12 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Kentucky on SalesJobs.Now](https://salesjobs.now/programs?state=kentucky&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

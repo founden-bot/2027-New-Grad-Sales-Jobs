@@ -5,7 +5,7 @@ description: "55 open new grad sales jobs and training programs in Ohio, at Kemp
 
 # New grad sales jobs and training programs in Ohio (2027)
 
-**55 open at 19 companies, newest first. Updated Dec 27, 2026.**
+**55 open at 19 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Ohio on SalesJobs.Now](https://salesjobs.now/programs?state=ohio&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

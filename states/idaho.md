@@ -5,7 +5,7 @@ description: "4 open new grad sales jobs and training programs in Idaho, at Sher
 
 # New grad sales jobs and training programs in Idaho (2027)
 
-**4 open at 3 companies, newest first. Updated Dec 27, 2026.**
+**4 open at 3 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Idaho on SalesJobs.Now](https://salesjobs.now/programs?state=idaho&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

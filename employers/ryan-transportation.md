@@ -5,7 +5,7 @@ description: "8 open new grad sales jobs and training programs at Shamrock Tradi
 
 # Shamrock Trading Corporation: new grad sales jobs and training programs (2027)
 
-**8 open, newest first. Updated Dec 27, 2026.**
+**8 open, newest first. Updated Dec 28, 2026.**
 
 Read from its own careers page. [Shamrock Trading Corporation on SalesJobs.Now](https://salesjobs.now/platforms/ryan-transportation?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 

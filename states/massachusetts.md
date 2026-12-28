@@ -5,7 +5,7 @@ description: "27 open new grad sales jobs and training programs in Massachusetts
 
 # New grad sales jobs and training programs in Massachusetts (2027)
 
-**27 open at 14 companies, newest first. Updated Dec 27, 2026.**
+**27 open at 14 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Massachusetts on SalesJobs.Now](https://salesjobs.now/programs?state=massachusetts&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

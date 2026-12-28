@@ -5,7 +5,7 @@ description: "5 open new grad sales jobs and training programs at Drees Homes. U
 
 # Drees Homes: new grad sales jobs and training programs (2027)
 
-**5 open, newest first. Updated Dec 27, 2026.**
+**5 open, newest first. Updated Dec 28, 2026.**
 
 Read from its own careers page. [Drees Homes on SalesJobs.Now](https://salesjobs.now/platforms/drees-homes?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 

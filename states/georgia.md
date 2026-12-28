@@ -5,7 +5,7 @@ description: "48 open new grad sales jobs and training programs in Georgia, at S
 
 # New grad sales jobs and training programs in Georgia (2027)
 
-**48 open at 26 companies, newest first. Updated Dec 27, 2026.**
+**48 open at 26 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Georgia on SalesJobs.Now](https://salesjobs.now/programs?state=georgia&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

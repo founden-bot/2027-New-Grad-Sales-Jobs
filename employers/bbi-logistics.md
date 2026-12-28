@@ -5,7 +5,7 @@ description: "5 open new grad sales jobs and training programs at BBI Logistics.
 
 # BBI Logistics: new grad sales jobs and training programs (2027)
 
-**5 open, newest first. Updated Dec 27, 2026.**
+**5 open, newest first. Updated Dec 28, 2026.**
 
 Read from its own careers page. [BBI Logistics on SalesJobs.Now](https://salesjobs.now/platforms/bbi-logistics?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -17,4 +17,4 @@ Read from its own careers page. [BBI Logistics on SalesJobs.Now](https://salesjo
 | BBI Logistics | [Account Executive - May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-dfce5d15606d?utm_source=github&utm_medium=new-grad-sales-list) |  | up to $137,000/yr | Nov 26 |
 | BBI Logistics | [Account Executive - December 2026 Grads](https://salesjobs.now/jobs/account-executive-december-2026-grads-850808ac0711?utm_source=github&utm_medium=new-grad-sales-list) | Columbus, OH | up to $137,000/yr | Nov 26 |
 | BBI Logistics | [Account Executive May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-bd9eacda8b11?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | up to $134,000/yr | Nov 2 |
-| BBI Logistics | [Account Executive-- May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list) | Tampa, FL | up to $107,000/yr | Sep 10 |
+| BBI Logistics | [Account Executive-- May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list) | Tampa, FL | up to $107,000/yr | Aug 24 |

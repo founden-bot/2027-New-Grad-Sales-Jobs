@@ -5,7 +5,7 @@ description: "23 open new grad sales jobs and training programs in Alabama, at K
 
 # New grad sales jobs and training programs in Alabama (2027)
 
-**23 open at 8 companies, newest first. Updated Dec 27, 2026.**
+**23 open at 8 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Alabama on SalesJobs.Now](https://salesjobs.now/programs?state=alabama&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

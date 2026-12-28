@@ -5,7 +5,7 @@ description: "20 open new grad sales jobs and training programs at Johnson Contr
 
 # Johnson Controls: new grad sales jobs and training programs (2027)
 
-**20 open, newest first. Updated Dec 27, 2026.**
+**20 open, newest first. Updated Dec 28, 2026.**
 
 Read from its own careers page. [Johnson Controls on SalesJobs.Now](https://salesjobs.now/platforms/johnson-controls?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 

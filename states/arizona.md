@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Arizona (2027)"
-description: "28 open new grad sales jobs and training programs in Arizona, at Bank of America, Sherwin-Williams, Johnson Controls and others. Updated every day."
+description: "27 open new grad sales jobs and training programs in Arizona, at Bank of America, Sherwin-Williams, Johnson Controls and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Arizona (2027)
 
-**28 open at 21 companies, newest first. Updated Dec 27, 2026.**
+**27 open at 20 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Arizona on SalesJobs.Now](https://salesjobs.now/programs?state=arizona&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -16,7 +16,6 @@ Read from the companies' own careers pages. [Arizona on SalesJobs.Now](https://s
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ec56b69a0dd0?utm_source=github&utm_medium=new-grad-sales-list) | Sierra Vista, AZ |  | Dec 23 |
 | Johnson Controls | [BEST Technical Sales Trainee - HVAC Controls](https://salesjobs.now/jobs/best-technical-sales-trainee-hvac-controls-7a81b9f4a29c?utm_source=github&utm_medium=new-grad-sales-list) | Tempe, AZ | $98,600/yr | Dec 18 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Tucson Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-tucson-market-0dc5009bf6df?utm_source=github&utm_medium=new-grad-sales-list) | Tucson, AZ |  | Dec 18 |
-| Ameriprise Financial | [Client Service Associate (CSA) / Financial Advisor Trainee](https://salesjobs.now/jobs/client-service-associate-csa-financial-advisor-trainee-f5611ed1791e?utm_source=github&utm_medium=new-grad-sales-list) | Scottsdale, AZ |  | Dec 18 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - Southern Arizona](https://salesjobs.now/jobs/2027-management-sales-training-program-southern-arizona-2a9b2c2ae37c?utm_source=github&utm_medium=new-grad-sales-list) | Tucson, AZ and 6 more places |  | Dec 10 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-2db3c6d36c66?utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ | $25.00/hr | Dec 10 |
 | Sonepar | [Sales Trainee Program Associate - Mesa, AZ](https://salesjobs.now/jobs/sales-trainee-program-associate-mesa-az-ff36da35c3a0?utm_source=github&utm_medium=new-grad-sales-list) | Mesa, AZ | $65,000/yr | Dec 5 |

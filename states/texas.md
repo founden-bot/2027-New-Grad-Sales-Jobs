@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Texas (2027)"
-description: "106 open new grad sales jobs and training programs in Texas, at Kemper, Sherwin-Williams, Bank of America and others. Updated every day."
+description: "105 open new grad sales jobs and training programs in Texas, at Kemper, Sherwin-Williams, Bank of America and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Texas (2027)
 
-**106 open at 37 companies, newest first. Updated Dec 27, 2026.**
+**105 open at 37 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://salesjobs.now/programs?state=texas&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -16,7 +16,6 @@ Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://sal
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-653109166c83?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 23 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-23c7b2379a2d?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Dec 21 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-7c5a34bacad3?utm_source=github&utm_medium=new-grad-sales-list) | Baytown, TX |  | Dec 21 |
-| Raymond James | [AMP Financial Advisor Trainee](https://salesjobs.now/jobs/amp-financial-advisor-trainee-dc419b0b3bb5?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Dec 18 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-f555fcdc687b?utm_source=github&utm_medium=new-grad-sales-list) | Odessa, TX |  | Dec 18 |
 | Applied Industrial Technologies | [Sales and Management Trainee - COMET](https://salesjobs.now/jobs/sales-and-management-trainee-comet-f0a0841078b9?utm_source=github&utm_medium=new-grad-sales-list) | Fort Worth, TX |  | Dec 18 |
 | Kemper | [Insurance Agent Trainee-Houston East](https://salesjobs.now/jobs/insurance-agent-trainee-houston-east-cb9c9de59247?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Dec 16 |
@@ -106,8 +105,8 @@ Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://sal
 | Kemper | [Insurance Agent Trainee- Houston North](https://salesjobs.now/jobs/insurance-agent-trainee-houston-north-9cb453d02d6d?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-94bc1cbd44ff?utm_source=github&utm_medium=new-grad-sales-list) | Mesquite, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-2a31d30b1475?utm_source=github&utm_medium=new-grad-sales-list) | Beaumont, TX |  | Sep 15 |
-| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-303a6450d962?utm_source=github&utm_medium=new-grad-sales-list) | Tyler, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-cbdd5e2a7696?utm_source=github&utm_medium=new-grad-sales-list) | San Antonio, TX |  | Sep 15 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-303a6450d962?utm_source=github&utm_medium=new-grad-sales-list) | Tyler, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee-Houston West](https://salesjobs.now/jobs/insurance-agent-trainee-houston-west-a1d089519641?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Sep 14 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-247c6d358025?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX | $25.00/hr | Sep 1 |
 | Emerson | [Graduate Sales Engineer](https://salesjobs.now/jobs/graduate-sales-engineer-5b50fa611279?utm_source=github&utm_medium=new-grad-sales-list) | Austin, TX |  | Sep 1 |

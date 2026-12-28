@@ -5,7 +5,7 @@ description: "24 open new grad sales jobs and training programs at RR Donnelley.
 
 # RR Donnelley: new grad sales jobs and training programs (2027)
 
-**24 open, newest first. Updated Dec 27, 2026.**
+**24 open, newest first. Updated Dec 28, 2026.**
 
 Read from its own careers page. [RR Donnelley on SalesJobs.Now](https://salesjobs.now/platforms/rr-donnelley?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -30,9 +30,9 @@ Read from its own careers page. [RR Donnelley on SalesJobs.Now](https://salesjob
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-2a77b261b287?utm_source=github&utm_medium=new-grad-sales-list) | Buffalo, NY | $50,000–$60,000/yr | Oct 15 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-703c57949061?utm_source=github&utm_medium=new-grad-sales-list) | Buffalo, NY | $50,000–$60,000/yr | Oct 15 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-4c82b34d1366?utm_source=github&utm_medium=new-grad-sales-list) | Buffalo, NY | $50,000–$60,000/yr | Oct 15 |
-| RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-a3a09402f474?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $50,000–$60,000/yr | Oct 14 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-f612a9d09160?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $50,000–$60,000/yr | Oct 14 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-bfd642c07301?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $50,000–$60,000/yr | Oct 14 |
+| RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-a3a09402f474?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $50,000–$60,000/yr | Oct 14 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-0a082bfe45d3?utm_source=github&utm_medium=new-grad-sales-list) | Laguna Hills, CA | $50,000–$60,000/yr | Oct 14 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-ebd6f0ee8c7d?utm_source=github&utm_medium=new-grad-sales-list) | Madison Heights, MI | $50,000–$60,000/yr | Oct 14 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-71a94e211793?utm_source=github&utm_medium=new-grad-sales-list) |  | $50,000–$60,000/yr | Oct 13 |

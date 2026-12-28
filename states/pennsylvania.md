@@ -5,7 +5,7 @@ description: "57 open new grad sales jobs and training programs in Pennsylvania,
 
 # New grad sales jobs and training programs in Pennsylvania (2027)
 
-**57 open at 17 companies, newest first. Updated Dec 27, 2026.**
+**57 open at 17 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Pennsylvania on SalesJobs.Now](https://salesjobs.now/programs?state=pennsylvania&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

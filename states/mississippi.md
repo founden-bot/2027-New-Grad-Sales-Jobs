@@ -5,7 +5,7 @@ description: "14 open new grad sales jobs and training programs in Mississippi, 
 
 # New grad sales jobs and training programs in Mississippi (2027)
 
-**14 open at 3 companies, newest first. Updated Dec 27, 2026.**
+**14 open at 3 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Mississippi on SalesJobs.Now](https://salesjobs.now/programs?state=mississippi&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

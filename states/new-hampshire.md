@@ -5,7 +5,7 @@ description: "13 open new grad sales jobs and training programs in New Hampshire
 
 # New grad sales jobs and training programs in New Hampshire (2027)
 
-**13 open at 7 companies, newest first. Updated Dec 27, 2026.**
+**13 open at 7 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [New Hampshire on SalesJobs.Now](https://salesjobs.now/programs?state=new-hampshire&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

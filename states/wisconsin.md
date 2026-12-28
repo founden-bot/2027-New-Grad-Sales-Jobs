@@ -5,7 +5,7 @@ description: "24 open new grad sales jobs and training programs in Wisconsin, at
 
 # New grad sales jobs and training programs in Wisconsin (2027)
 
-**24 open at 12 companies, newest first. Updated Dec 27, 2026.**
+**24 open at 12 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Wisconsin on SalesJobs.Now](https://salesjobs.now/programs?state=wisconsin&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -20,7 +20,7 @@ Read from the companies' own careers pages. [Wisconsin on SalesJobs.Now](https:/
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6f75e03167e5?utm_source=github&utm_medium=new-grad-sales-list) | Weston, WI |  | Dec 4 |
 | Johnson Controls | [BEST Technical Sales Trainee - HVAC Controls, Greenville, SC](https://salesjobs.now/jobs/best-technical-sales-trainee-hvac-controls-greenville-sc-170e3ea6b2f6?utm_source=github&utm_medium=new-grad-sales-list) | Greenville, WI | $98,800/yr | Dec 4 |
 | United Rentals | [Sales Development Program Sales Associate](https://salesjobs.now/jobs/sales-development-program-sales-associate-0283b0ec9905?utm_source=github&utm_medium=new-grad-sales-list) | Deforest, WI |  | Dec 2 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-ddb05bcda29e?utm_source=github&utm_medium=new-grad-sales-list) | De Pere, WI | $25/hr | Nov 25 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-ddb05bcda29e?utm_source=github&utm_medium=new-grad-sales-list) | De Pere, WI | $25/hr | Nov 26 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-3387b51ba241?utm_source=github&utm_medium=new-grad-sales-list) | Madison, WI | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-3b2c521afadd?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-68fecc849839?utm_source=github&utm_medium=new-grad-sales-list) | Green Bay and 1 more place | $100,000/yr | Nov 17 |

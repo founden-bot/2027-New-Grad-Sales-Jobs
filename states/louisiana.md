@@ -5,7 +5,7 @@ description: "37 open new grad sales jobs and training programs in Louisiana, at
 
 # New grad sales jobs and training programs in Louisiana (2027)
 
-**37 open at 9 companies, newest first. Updated Dec 27, 2026.**
+**37 open at 9 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Louisiana on SalesJobs.Now](https://salesjobs.now/programs?state=louisiana&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -43,8 +43,8 @@ Read from the companies' own careers pages. [Louisiana on SalesJobs.Now](https:/
 | Terminix | [Residential Sales Trainee](https://salesjobs.now/jobs/residential-sales-trainee-6f32d1bcf9eb?utm_source=github&utm_medium=new-grad-sales-list) | Lafayette, LA |  | Sep 29 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-f8a92c448f36?utm_source=github&utm_medium=new-grad-sales-list) | Gretna, LA |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-81f21711d64f?utm_source=github&utm_medium=new-grad-sales-list) | Hammond, LA |  | Sep 15 |
-| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-2f76e2bc6a4c?utm_source=github&utm_medium=new-grad-sales-list) | Metairie, LA |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-cd10d4ca8469?utm_source=github&utm_medium=new-grad-sales-list) | New Orleans, LA |  | Sep 15 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-2f76e2bc6a4c?utm_source=github&utm_medium=new-grad-sales-list) | Metairie, LA |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-da3e2ce1331c?utm_source=github&utm_medium=new-grad-sales-list) | Eunice, LA |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-ebd77f60a63b?utm_source=github&utm_medium=new-grad-sales-list) | Plaquemine, LA |  | Sep 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-ee9bc6b3b03e?utm_source=github&utm_medium=new-grad-sales-list) | Donaldsonville, LA |  | Sep 14 |

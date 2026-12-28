@@ -1,11 +1,11 @@
 ---
 title: "Raymond James: new grad sales jobs and training programs (2027)"
-description: "23 open new grad sales jobs and training programs at Raymond James. Updated every day."
+description: "22 open new grad sales jobs and training programs at Raymond James. Updated every day."
 ---
 
 # Raymond James: new grad sales jobs and training programs (2027)
 
-**23 open, newest first. Updated Dec 27, 2026.**
+**22 open, newest first. Updated Dec 28, 2026.**
 
 Read from its own careers page. [Raymond James on SalesJobs.Now](https://salesjobs.now/platforms/raymond-james?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -13,7 +13,6 @@ Read from its own careers page. [Raymond James on SalesJobs.Now](https://salesjo
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Raymond James | [AMP Financial Advisor Trainee](https://salesjobs.now/jobs/amp-financial-advisor-trainee-dc419b0b3bb5?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Dec 18 |
 | Raymond James | [Financial Advisor Trainee (Bend, OR)](https://salesjobs.now/jobs/financial-advisor-trainee-bend-or-c907c9e3e91c?utm_source=github&utm_medium=new-grad-sales-list) | Bend, OR |  | Dec 17 |
 | Raymond James | [Financial Advisor Trainee-Wilmington, NC](https://salesjobs.now/jobs/financial-advisor-trainee-wilmington-nc-92dc1fa08760?utm_source=github&utm_medium=new-grad-sales-list) | Wilmington, NC |  | Dec 9 |
 | Raymond James | [AMP Financial Advisor Trainee](https://salesjobs.now/jobs/amp-financial-advisor-trainee-9467f20056b9?utm_source=github&utm_medium=new-grad-sales-list) | Dublin, OH | $22,880–$90,000/yr | Dec 9 |

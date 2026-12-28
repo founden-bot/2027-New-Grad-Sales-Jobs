@@ -5,7 +5,7 @@ description: "31 open new grad sales jobs and training programs in Tennessee, at
 
 # New grad sales jobs and training programs in Tennessee (2027)
 
-**31 open at 17 companies, newest first. Updated Dec 27, 2026.**
+**31 open at 17 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Tennessee on SalesJobs.Now](https://salesjobs.now/programs?state=tennessee&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -30,8 +30,8 @@ Read from the companies' own careers pages. [Tennessee on SalesJobs.Now](https:/
 | Coca-Cola Consolidated | [Driver Trainee Route Sales](https://salesjobs.now/jobs/driver-trainee-route-sales-2146f2e7a3d7?utm_source=github&utm_medium=new-grad-sales-list) | Cookeville, TN | $112–$140/day | Nov 17 |
 | Coca-Cola Consolidated | [Driver Trainee Route Sales](https://salesjobs.now/jobs/driver-trainee-route-sales-24a5cf0a5ecd?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, TN | $112–$140/day | Nov 17 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Volunteer State Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-volunteer-state-market-453ef8a39d17?utm_source=github&utm_medium=new-grad-sales-list) | Nashville, TN |  | Nov 11 |
-| Cintas | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-81feca116f57?utm_source=github&utm_medium=new-grad-sales-list) | Nashville, TN |  | Nov 7 |
 | Cintas | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-cf1d3d310b76?utm_source=github&utm_medium=new-grad-sales-list) | Knoxville, TN |  | Nov 7 |
+| Cintas | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-81feca116f57?utm_source=github&utm_medium=new-grad-sales-list) | Nashville, TN |  | Nov 7 |
 | Sherwin-Williams | [2027 Management & Sales Training Program- Nashville](https://salesjobs.now/jobs/2027-management-sales-training-program-nashville-120bf4964b22?utm_source=github&utm_medium=new-grad-sales-list) | Nashville, TN and 4 more places | $53,000/yr | Nov 3 |
 | Shamrock Trading Corporation | [Carrier Sales Representative - December 2026 Graduates](https://salesjobs.now/jobs/carrier-sales-representative-december-2026-graduates-14772a6d41e0?utm_source=github&utm_medium=new-grad-sales-list) | Franklin, TN |  | Nov 3 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-ddfe65241f49?utm_source=github&utm_medium=new-grad-sales-list) | Smyrna, TN | $50,000–$60,000/yr | Nov 1 |

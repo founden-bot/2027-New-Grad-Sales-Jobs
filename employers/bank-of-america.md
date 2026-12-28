@@ -5,7 +5,7 @@ description: "92 open new grad sales jobs and training programs at Bank of Ameri
 
 # Bank of America: new grad sales jobs and training programs (2027)
 
-**92 open, newest first. Updated Dec 27, 2026.**
+**92 open, newest first. Updated Dec 28, 2026.**
 
 Read from its own careers page. [Bank of America on SalesJobs.Now](https://salesjobs.now/platforms/bank-of-america?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
