@@ -13,8 +13,8 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| BBI Logistics | [Account Executive-- December 2026 Grads](https://salesjobs.now/jobs/account-executive-december-2026-grads-c8a440da4a2e?utm_source=github&utm_medium=new-grad-sales-list) | Tampa, FL | up to $134,000/yr | Dec 4 |
-| BBI Logistics | [Account Executive - May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-dfce5d15606d?utm_source=github&utm_medium=new-grad-sales-list) |  | up to $137,000/yr | Nov 26 |
-| BBI Logistics | [Account Executive - December 2026 Grads](https://salesjobs.now/jobs/account-executive-december-2026-grads-850808ac0711?utm_source=github&utm_medium=new-grad-sales-list) | Columbus, OH | up to $137,000/yr | Nov 26 |
-| BBI Logistics | [Account Executive May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-bd9eacda8b11?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | up to $134,000/yr | Nov 2 |
-| BBI Logistics | [Account Executive-- May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list) | Tampa, FL | up to $107,000/yr | Sep 10 |
+| BBI Logistics | [Account Executive-- December 2026 Grads](https://salesjobs.now/jobs/account-executive-december-2026-grads-c8a440da4a2e?utm_source=github&utm_medium=new-grad-sales-list)<br>December 2026 graduates | Tampa, FL | up to $134,000/yr | Dec 4 |
+| BBI Logistics | [Account Executive - May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-dfce5d15606d?utm_source=github&utm_medium=new-grad-sales-list)<br>May 2027 graduates |  | up to $137,000/yr | Nov 26 |
+| BBI Logistics | [Account Executive - December 2026 Grads](https://salesjobs.now/jobs/account-executive-december-2026-grads-850808ac0711?utm_source=github&utm_medium=new-grad-sales-list)<br>December 2026 graduates | Columbus, OH | up to $137,000/yr | Nov 26 |
+| BBI Logistics | [Account Executive May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-bd9eacda8b11?utm_source=github&utm_medium=new-grad-sales-list)<br>May 2027 graduates | Charlotte, NC | up to $134,000/yr | Nov 2 |
+| BBI Logistics | [Account Executive-- May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list)<br>May 2027 graduates | Tampa, FL | up to $107,000/yr | Sep 10 |

@@ -13,15 +13,15 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-3afa6f6f9996?utm_source=github&utm_medium=new-grad-sales-list) | Huber Heights, OH |  | Nov 10 |
-| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-10b1e6b9eed7?utm_source=github&utm_medium=new-grad-sales-list) | Grandview, MO |  | Nov 10 |
-| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-5b582e920326?utm_source=github&utm_medium=new-grad-sales-list) | West Chester, OH |  | Nov 10 |
-| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-a17c44839ab1?utm_source=github&utm_medium=new-grad-sales-list) | Waterford, MI |  | Nov 10 |
-| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-ed64ca2ee876?utm_source=github&utm_medium=new-grad-sales-list) | Crest Hill, IL | $60,000/yr | Nov 10 |
-| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-7ae90cfcf7ca?utm_source=github&utm_medium=new-grad-sales-list) | Lakeville, MN | $60,000/yr | Nov 10 |
-| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-a352edb7ebbd?utm_source=github&utm_medium=new-grad-sales-list) | Hampshire, IL | $60,000/yr | Nov 10 |
-| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-af83168907e3?utm_source=github&utm_medium=new-grad-sales-list) | Des Plaines, IL | $60,000/yr | Nov 10 |
-| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-b7762f92b581?utm_source=github&utm_medium=new-grad-sales-list) | Lexington, KY |  | Nov 10 |
-| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-c1bcda21ad6f?utm_source=github&utm_medium=new-grad-sales-list) | Roseville, MN |  | Nov 10 |
-| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-ca2b789a57d6?utm_source=github&utm_medium=new-grad-sales-list) | Rockford, IL | $60,000/yr | Nov 10 |
-| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-eb2b8a637680?utm_source=github&utm_medium=new-grad-sales-list) | Greenwood, IN |  | Nov 10 |
+| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-3afa6f6f9996?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates and graduating seniors · 24 weeks | Huber Heights, OH |  | Nov 10 |
+| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-10b1e6b9eed7?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates and graduating seniors · 24 weeks | Grandview, MO |  | Nov 10 |
+| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-5b582e920326?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates and graduating seniors · 24 weeks | West Chester, OH |  | Nov 10 |
+| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-a17c44839ab1?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates and graduating seniors · 24 weeks | Waterford, MI |  | Nov 10 |
+| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-ed64ca2ee876?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating seniors and recent graduates · 24 weeks | Crest Hill, IL | $60,000/yr | Nov 10 |
+| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-7ae90cfcf7ca?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating seniors and recent graduates · 24 weeks | Lakeville, MN | $60,000/yr | Nov 10 |
+| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-a352edb7ebbd?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating seniors and recent graduates · 24 weeks | Hampshire, IL | $60,000/yr | Nov 10 |
+| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-af83168907e3?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating seniors and recent graduates · 24 weeks | Des Plaines, IL | $60,000/yr | Nov 10 |
+| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-b7762f92b581?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates and graduating seniors · 24 weeks | Lexington, KY |  | Nov 10 |
+| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-c1bcda21ad6f?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates and graduating seniors · 24 weeks | Roseville, MN |  | Nov 10 |
+| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-ca2b789a57d6?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating seniors and recent graduates · 24 weeks | Rockford, IL | $60,000/yr | Nov 10 |
+| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-eb2b8a637680?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates and graduating seniors · 24 weeks | Greenwood, IN |  | Nov 10 |

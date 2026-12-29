@@ -7,15 +7,15 @@ description: "37 open new grad sales jobs and training programs in Louisiana, at
 
 **37 open at 9 companies, newest first. Updated Dec 29, 2026.**
 
-Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Louisiana on SalesJobs.Now](https://salesjobs.now/programs?state=louisiana&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
+Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Louisiana on SalesJobs.Now](https://salesjobs.now/louisiana-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
 [All new grad sales jobs and training programs](../README.md) · [Other states](../README.md#by-state)
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-5a11bce51d78?utm_source=github&utm_medium=new-grad-sales-list) | Baton Rouge, LA |  | Dec 18 |
-| Sherwin-Williams | [2027 Management & Sales Training Program - Texarkana](https://salesjobs.now/jobs/2027-management-sales-training-program-texarkana-448627f5d609?utm_source=github&utm_medium=new-grad-sales-list) | Bossier City, LA and 7 more places |  | Dec 14 |
-| Phoenix Contact | [Technical Sales Trainee (Sales Engineer Training Program)](https://salesjobs.now/jobs/technical-sales-trainee-sales-engineer-training-program-f31ba68ae2f3?utm_source=github&utm_medium=new-grad-sales-list) | Baton Rouge, LA |  | Dec 9 |
+| Sherwin-Williams | [2027 Management & Sales Training Program - Texarkana](https://salesjobs.now/jobs/2027-management-sales-training-program-texarkana-448627f5d609?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree by program start · No visa sponsorship | Bossier City, LA and 7 more places |  | Dec 14 |
+| Phoenix Contact | [Technical Sales Trainee (Sales Engineer Training Program)](https://salesjobs.now/jobs/technical-sales-trainee-sales-engineer-training-program-f31ba68ae2f3?utm_source=github&utm_medium=new-grad-sales-list)<br>Apply by January 15 | Baton Rouge, LA |  | Dec 9 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-03a5c0e45424?utm_source=github&utm_medium=new-grad-sales-list) | Deridder, LA |  | Dec 9 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-8dc0efdf2b93?utm_source=github&utm_medium=new-grad-sales-list) | Gramercy, LA |  | Dec 2 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-fff63bf694e6?utm_source=github&utm_medium=new-grad-sales-list) | Houma, LA |  | Dec 1 |
@@ -28,7 +28,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-e631e7f7bcab?utm_source=github&utm_medium=new-grad-sales-list) | Opelousa, LA |  | Nov 18 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Louisiana/Mississippi Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-louisiana-mississippi-62f9ec80d20e?utm_source=github&utm_medium=new-grad-sales-list) | New Orleans, LA |  | Nov 13 |
 | United Rentals | [Sales Development Program Sales Associate](https://salesjobs.now/jobs/sales-development-program-sales-associate-1aac3b507098?utm_source=github&utm_medium=new-grad-sales-list) | Louisiana |  | Nov 11 |
-| Enterprise Mobility | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-917090eb449d?utm_source=github&utm_medium=new-grad-sales-list) | Louisiana | $52,000/yr | Nov 10 |
+| Enterprise Mobility | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-917090eb449d?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Louisiana | $52,000/yr | Nov 10 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-bfa967802e7d?utm_source=github&utm_medium=new-grad-sales-list) | Harahan, LA |  | Nov 7 |
 | Convergint | [2027 College Development Program - Sales in New Orleans, LA](https://salesjobs.now/jobs/2027-college-development-program-sales-in-new-orleans-la-6daeff01969f?utm_source=github&utm_medium=new-grad-sales-list) | St. Rose, LA |  | Nov 2 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-5afc6b0b1a10?utm_source=github&utm_medium=new-grad-sales-list) | Monroe, LA |  | Oct 23 |

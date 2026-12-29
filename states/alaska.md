@@ -13,4 +13,4 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Johnson Controls | [BEST Technical Sales Trainee - Fire - Anchorage, AK](https://salesjobs.now/jobs/best-technical-sales-trainee-fire-anchorage-ak-12a6895c83c9?utm_source=github&utm_medium=new-grad-sales-list) | Anchorage, AK | $91,000/yr | Sep 17 |
+| Johnson Controls | [BEST Technical Sales Trainee - Fire - Anchorage, AK](https://salesjobs.now/jobs/best-technical-sales-trainee-fire-anchorage-ak-12a6895c83c9?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's graduates expected December 2026 · US citizens and permanent residents only | Anchorage, AK | $91,000/yr | Sep 17 |

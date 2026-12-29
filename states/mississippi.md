@@ -7,7 +7,7 @@ description: "14 open new grad sales jobs and training programs in Mississippi, 
 
 **14 open at 3 companies, newest first. Updated Dec 29, 2026.**
 
-Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Mississippi on SalesJobs.Now](https://salesjobs.now/programs?state=mississippi&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
+Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Mississippi on SalesJobs.Now](https://salesjobs.now/mississippi-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
 [All new grad sales jobs and training programs](../README.md) · [Other states](../README.md#by-state)
 
@@ -26,4 +26,4 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-e4e5e5a84d4f?utm_source=github&utm_medium=new-grad-sales-list) | Batesville, MS |  | Oct 13 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-ca1ae7d05fb5?utm_source=github&utm_medium=new-grad-sales-list) | Pontotoc, MS |  | Sep 25 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-a854e0a00ac0?utm_source=github&utm_medium=new-grad-sales-list) | Natchez, MS |  | Sep 15 |
-| Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-f86f026b50df?utm_source=github&utm_medium=new-grad-sales-list) | Ridgeland, MS | $73,000/yr | Aug 20 |
+| Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-f86f026b50df?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent engineering bachelor's graduates · 14 weeks · No visa sponsorship · Lodging and relocation during training | Ridgeland, MS | $73,000/yr | Aug 20 |

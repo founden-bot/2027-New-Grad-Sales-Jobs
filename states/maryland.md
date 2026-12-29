@@ -7,17 +7,17 @@ description: "23 open new grad sales jobs and training programs in Maryland, at 
 
 **23 open at 13 companies, newest first. Updated Dec 29, 2026.**
 
-Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Maryland on SalesJobs.Now](https://salesjobs.now/programs?state=maryland&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
+Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Maryland on SalesJobs.Now](https://salesjobs.now/maryland-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
 [All new grad sales jobs and training programs](../README.md) · [Other states](../README.md#by-state)
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Coca-Cola Consolidated | [Trainee Route Sales](https://salesjobs.now/jobs/trainee-route-sales-454fecf9595b?utm_source=github&utm_medium=new-grad-sales-list) | Hagerstown, MD |  | Dec 9 |
-| Sherwin-Williams | [2027 Management & Sales Training Program-DelMar](https://salesjobs.now/jobs/2027-management-sales-training-program-delmar-11e889ebb476?utm_source=github&utm_medium=new-grad-sales-list) | Wilmington, DE and 5 more places | $55,100/yr | Nov 24 |
-| Sherwin-Williams | [2027 Management & Sales Training Program-Baltimore](https://salesjobs.now/jobs/2027-management-sales-training-program-baltimore-319989f1ee96?utm_source=github&utm_medium=new-grad-sales-list) | Baltimore, MD and 6 more places | $55,100/yr | Nov 24 |
+| Sherwin-Williams | [2027 Management & Sales Training Program-DelMar](https://salesjobs.now/jobs/2027-management-sales-training-program-delmar-11e889ebb476?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Wilmington, DE and 5 more places | $55,100/yr | Nov 24 |
+| Sherwin-Williams | [2027 Management & Sales Training Program-Baltimore](https://salesjobs.now/jobs/2027-management-sales-training-program-baltimore-319989f1ee96?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Baltimore, MD and 6 more places | $55,100/yr | Nov 24 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Baltimore & Associates Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-baltimore-associates-63f9b141b34c?utm_source=github&utm_medium=new-grad-sales-list) | Baltimore, MD | $80,000–$90,000/yr | Nov 24 |
-| Sherwin-Williams | [2027 Management & Sales Training Program - DC](https://salesjobs.now/jobs/2027-management-sales-training-program-dc-e86602368958?utm_source=github&utm_medium=new-grad-sales-list) | Washington, DC and 8 more places | $61,000/yr | Nov 23 |
+| Sherwin-Williams | [2027 Management & Sales Training Program - DC](https://salesjobs.now/jobs/2027-management-sales-training-program-dc-e86602368958?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Washington, DC and 8 more places | $61,000/yr | Nov 23 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ce3dcef99675?utm_source=github&utm_medium=new-grad-sales-list) | Frederick, MD | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-6005ac9854fb?utm_source=github&utm_medium=new-grad-sales-list) | Baltimore/DC, MD | $100,000/yr | Nov 17 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-fb355fbd79f4?utm_source=github&utm_medium=new-grad-sales-list) | Frederick, MD | $25.00/hr | Nov 16 |
@@ -33,6 +33,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-a66788d18fb5?utm_source=github&utm_medium=new-grad-sales-list) | Salisbury, MD |  | Sep 14 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d52770434727?utm_source=github&utm_medium=new-grad-sales-list) | Upper Marlboro, MD | $68,200–$87,100/yr | Sep 4 |
 | United Rentals | [Sales Development Program Sales Associate - Trench Safety](https://salesjobs.now/jobs/sales-development-program-sales-associate-trench-safety-c09285164ef0?utm_source=github&utm_medium=new-grad-sales-list) | Hyattsville, MD | $32.65–$48.95/hr | Aug 20 |
-| Freedom Mortgage | [Sales Training Program - Financial Services](https://salesjobs.now/jobs/sales-training-program-financial-services-e9dabecb3b27?utm_source=github&utm_medium=new-grad-sales-list) | Columbia, MD | $55,000–$65,000/yr | Jul 24 |
+| Freedom Mortgage | [Sales Training Program - Financial Services](https://salesjobs.now/jobs/sales-training-program-financial-services-e9dabecb3b27?utm_source=github&utm_medium=new-grad-sales-list)<br>College graduates with a bachelor's degree · No visa sponsorship | Columbia, MD | $55,000–$65,000/yr | Jul 24 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-9393567a04dc?utm_source=github&utm_medium=new-grad-sales-list) | Baltimore, MD | $32–$46.05/hr | Jun 25 |
-| Sherwin-Williams | [2026 Management & Sales Training Program](https://salesjobs.now/jobs/2026-management-sales-training-program-3dfae9dc1221?utm_source=github&utm_medium=new-grad-sales-list) | Baltimore, MD and 6 more places | $55,100/yr | Jun 9 |
+| Sherwin-Williams | [2026 Management & Sales Training Program](https://salesjobs.now/jobs/2026-management-sales-training-program-3dfae9dc1221?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Baltimore, MD and 6 more places | $55,100/yr | Jun 9 |

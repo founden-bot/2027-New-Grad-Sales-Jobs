@@ -13,5 +13,5 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-a9658c9703ce?utm_source=github&utm_medium=new-grad-sales-list) | Charleston, WV and 8 more places |  | Nov 24 |
+| Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-a9658c9703ce?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders by program start · No visa sponsorship | Charleston, WV and 8 more places |  | Nov 24 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d6ae8ce63e59?utm_source=github&utm_medium=new-grad-sales-list) | Wheeling, WV | $21.63/hr | Oct 29 |

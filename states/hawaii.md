@@ -13,4 +13,4 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Sherwin-Williams | [Management & Sales Training Program - Hawaii](https://salesjobs.now/jobs/management-sales-training-program-hawaii-64fc76db471a?utm_source=github&utm_medium=new-grad-sales-list) | Honolulu, HI and 10 more places |  | Dec 9 |
+| Sherwin-Williams | [Management & Sales Training Program - Hawaii](https://salesjobs.now/jobs/management-sales-training-program-hawaii-64fc76db471a?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Honolulu, HI and 10 more places |  | Dec 9 |

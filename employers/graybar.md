@@ -31,7 +31,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-e4c96814e064?utm_source=github&utm_medium=new-grad-sales-list) | La Porte, TX | $20.50/hr | Oct 30 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d6ae8ce63e59?utm_source=github&utm_medium=new-grad-sales-list) | Wheeling, WV | $21.63/hr | Oct 29 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c18f1eef325a?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL | $20.50/hr | Oct 28 |
-| Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-5864c0fed119?utm_source=github&utm_medium=new-grad-sales-list) | Minneapolis, MN | $24.03/hr | Oct 27 |
+| Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-5864c0fed119?utm_source=github&utm_medium=new-grad-sales-list)<br>Students graduating in May 2027 · Money for moving | Minneapolis, MN | $24.03/hr | Oct 27 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-2ee873373ee3?utm_source=github&utm_medium=new-grad-sales-list) | Garden City, NY | $25.00/hr | Oct 27 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-354eac21c853?utm_source=github&utm_medium=new-grad-sales-list) | Itasca, IL | $24.00/hr | Oct 22 |
 | Graybar | [Sales Trainee - Electrical](https://salesjobs.now/jobs/sales-trainee-electrical-41da0742690f?utm_source=github&utm_medium=new-grad-sales-list) | Manchester, NH | $21.50/hr | Oct 6 |
