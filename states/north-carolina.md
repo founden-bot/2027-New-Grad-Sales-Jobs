@@ -5,7 +5,7 @@ description: "43 open new grad sales jobs and training programs in North Carolin
 
 # New grad sales jobs and training programs in North Carolina (2027)
 
-**43 open at 23 companies, newest first. Updated Dec 28, 2026.**
+**43 open at 23 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [North Carolina on SalesJobs.Now](https://salesjobs.now/programs?state=north-carolina&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

@@ -5,7 +5,7 @@ description: "10 open new grad sales jobs and training programs in Oklahoma, at 
 
 # New grad sales jobs and training programs in Oklahoma (2027)
 
-**10 open at 10 companies, newest first. Updated Dec 28, 2026.**
+**10 open at 10 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Oklahoma on SalesJobs.Now](https://salesjobs.now/programs?state=oklahoma&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

@@ -5,7 +5,7 @@ description: "31 open new grad sales jobs and training programs at 3 Day Blinds.
 
 # 3 Day Blinds: new grad sales jobs and training programs (2027)
 
-**31 open, newest first. Updated Dec 28, 2026.**
+**31 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own careers page. [3 Day Blinds on SalesJobs.Now](https://salesjobs.now/platforms/3-day-blinds?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -22,6 +22,7 @@ Read from its own careers page. [3 Day Blinds on SalesJobs.Now](https://salesjob
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ac81604d9b4d?utm_source=github&utm_medium=new-grad-sales-list) | Westchester, NY | $68,200–$87,100/yr | Nov 11 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-fe057a8fe37c?utm_source=github&utm_medium=new-grad-sales-list) | Davenport, FL | $68,200–$87,100/yr | Nov 9 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-f07e2dec2621?utm_source=github&utm_medium=new-grad-sales-list) | Kennesaw, GA | $68,200–$87,100/yr | Nov 3 |
+| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-f47271bd84e8?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA | $68,200–$87,100/yr | Nov 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-cc5c94a0ff6b?utm_source=github&utm_medium=new-grad-sales-list) | San Bernardino, CA | $68,200–$87,100/yr | Nov 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ca1569b1b94f?utm_source=github&utm_medium=new-grad-sales-list) | Buford, GA | $68,200–$87,100/yr | Nov 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a5876c3da5ab?utm_source=github&utm_medium=new-grad-sales-list) | Huntington, NY | $68,200–$87,100/yr | Nov 1 |
@@ -33,7 +34,6 @@ Read from its own careers page. [3 Day Blinds on SalesJobs.Now](https://salesjob
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-fb902e0d8670?utm_source=github&utm_medium=new-grad-sales-list) | Pleasant View, TN | $68,200–$87,100/yr | Oct 22 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d3280bd7de8a?utm_source=github&utm_medium=new-grad-sales-list) | Washington, DC | $68,200–$87,100/yr | Oct 22 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-88fa4e63e0d5?utm_source=github&utm_medium=new-grad-sales-list) | Long Beach, CA | $68,200–$87,100/yr | Oct 13 |
-| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-f47271bd84e8?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA | $68,200–$87,100/yr | Sep 23 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-af118f76e429?utm_source=github&utm_medium=new-grad-sales-list) | Ventura, CA | $68,200–$87,100/yr | Sep 4 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-5947ce6ed0cd?utm_source=github&utm_medium=new-grad-sales-list) | Riverside, CA | $68,200–$87,100/yr | Sep 4 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-1ee2dca1109b?utm_source=github&utm_medium=new-grad-sales-list) | San Francisco, CA | $68,200–$87,100/yr | Sep 4 |

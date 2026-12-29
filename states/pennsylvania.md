@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Pennsylvania (2027)"
-description: "57 open new grad sales jobs and training programs in Pennsylvania, at Enterprise Mobility, Penske Truck Leasing, Red Bull and others. Updated every day."
+description: "58 open new grad sales jobs and training programs in Pennsylvania, at Enterprise Mobility, Penske Truck Leasing, Red Bull and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Pennsylvania (2027)
 
-**57 open at 17 companies, newest first. Updated Dec 28, 2026.**
+**58 open at 17 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Pennsylvania on SalesJobs.Now](https://salesjobs.now/programs?state=pennsylvania&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Read from the companies' own careers pages. [Pennsylvania on SalesJobs.Now](http
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-e7aca70cb0ff?utm_source=github&utm_medium=new-grad-sales-list) | Altoona, PA |  | Dec 28 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-58a9d6bef51c?utm_source=github&utm_medium=new-grad-sales-list) | Bensalem, PA |  | Dec 23 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-2f060b995e9b?utm_source=github&utm_medium=new-grad-sales-list) | Lancaster, PA |  | Dec 18 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-acb218d35c5e?utm_source=github&utm_medium=new-grad-sales-list) | Erie, PA | $25/hr | Dec 18 |
@@ -60,12 +61,12 @@ Read from the companies' own careers pages. [Pennsylvania on SalesJobs.Now](http
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Western Pennsylvania Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-western-pennsylvania-744c4c5e9388?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA |  | Nov 6 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Eastern Pennsylvania Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-eastern-pennsylvania-25829c7d2438?utm_source=github&utm_medium=new-grad-sales-list) | Allentown, PA |  | Nov 6 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-dacbac966117?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA | $21.63/hr | Nov 2 |
+| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-f47271bd84e8?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA | $68,200–$87,100/yr | Nov 1 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-314fac6cb5ec?utm_source=github&utm_medium=new-grad-sales-list) | Allentown, PA | $100,000/yr | Oct 15 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-0779bd06352d?utm_source=github&utm_medium=new-grad-sales-list) | Altoona, PA |  | Oct 13 |
 | Freedom Mortgage | [Sales Training Program - Financial Services](https://salesjobs.now/jobs/sales-training-program-financial-services-9ca7810ac427?utm_source=github&utm_medium=new-grad-sales-list) | Conshohocken, PA |  | Sep 30 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-c8ad308607d0?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA |  | Sep 29 |
 | Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-001441eb3335?utm_source=github&utm_medium=new-grad-sales-list) | King Of Prussia, PA | $78,840/yr | Sep 25 |
-| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-f47271bd84e8?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA | $68,200–$87,100/yr | Sep 23 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-1fcf5ef9bb97?utm_source=github&utm_medium=new-grad-sales-list) | Philadelphia, PA |  | Sep 14 |
 | Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-7d9e873990a8?utm_source=github&utm_medium=new-grad-sales-list) | Wilkes Barre, PA | $73,000/yr | Aug 31 |
 | Wesco | [2027 Sales & Operations Development Program (Begins June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-begins-june-2027-b57389e688e9?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA and 24 more places | $24.04–$26.45/hr | Jul 20 |

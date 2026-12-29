@@ -5,7 +5,7 @@ description: "150 open new grad sales jobs and training programs at Sherwin-Will
 
 # Sherwin-Williams: new grad sales jobs and training programs (2027)
 
-**150 open, newest first. Updated Dec 28, 2026.**
+**150 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own careers page. [Sherwin-Williams on SalesJobs.Now](https://salesjobs.now/platforms/sherwin-williams?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 

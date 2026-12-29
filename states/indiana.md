@@ -5,7 +5,7 @@ description: "31 open new grad sales jobs and training programs in Indiana, at S
 
 # New grad sales jobs and training programs in Indiana (2027)
 
-**31 open at 15 companies, newest first. Updated Dec 28, 2026.**
+**31 open at 15 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Indiana on SalesJobs.Now](https://salesjobs.now/programs?state=indiana&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

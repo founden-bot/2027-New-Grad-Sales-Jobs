@@ -5,7 +5,7 @@ description: "37 open new grad sales jobs and training programs in Louisiana, at
 
 # New grad sales jobs and training programs in Louisiana (2027)
 
-**37 open at 9 companies, newest first. Updated Dec 28, 2026.**
+**37 open at 9 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Louisiana on SalesJobs.Now](https://salesjobs.now/programs?state=louisiana&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

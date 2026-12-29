@@ -5,7 +5,7 @@ description: "18 open new grad sales jobs and training programs at Convergint. U
 
 # Convergint: new grad sales jobs and training programs (2027)
 
-**18 open, newest first. Updated Dec 28, 2026.**
+**18 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own careers page. [Convergint on SalesJobs.Now](https://salesjobs.now/platforms/convergint?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 

@@ -5,7 +5,7 @@ description: "23 open new grad sales jobs and training programs in New Jersey, a
 
 # New grad sales jobs and training programs in New Jersey (2027)
 
-**23 open at 9 companies, newest first. Updated Dec 28, 2026.**
+**23 open at 9 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [New Jersey on SalesJobs.Now](https://salesjobs.now/programs?state=new-jersey&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

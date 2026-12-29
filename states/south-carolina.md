@@ -5,7 +5,7 @@ description: "38 open new grad sales jobs and training programs in South Carolin
 
 # New grad sales jobs and training programs in South Carolina (2027)
 
-**38 open at 14 companies, newest first. Updated Dec 28, 2026.**
+**38 open at 14 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [South Carolina on SalesJobs.Now](https://salesjobs.now/programs?state=south-carolina&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

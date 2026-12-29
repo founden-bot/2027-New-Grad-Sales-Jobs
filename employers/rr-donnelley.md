@@ -5,7 +5,7 @@ description: "24 open new grad sales jobs and training programs at RR Donnelley.
 
 # RR Donnelley: new grad sales jobs and training programs (2027)
 
-**24 open, newest first. Updated Dec 28, 2026.**
+**24 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own careers page. [RR Donnelley on SalesJobs.Now](https://salesjobs.now/platforms/rr-donnelley?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 

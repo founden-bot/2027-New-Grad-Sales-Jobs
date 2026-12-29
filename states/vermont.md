@@ -5,7 +5,7 @@ description: "4 open new grad sales jobs and training programs in Vermont, at Sh
 
 # New grad sales jobs and training programs in Vermont (2027)
 
-**4 open at 3 companies, newest first. Updated Dec 28, 2026.**
+**4 open at 3 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Vermont on SalesJobs.Now](https://salesjobs.now/programs?state=vermont&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

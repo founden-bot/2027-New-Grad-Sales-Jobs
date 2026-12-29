@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Georgia (2027)"
-description: "48 open new grad sales jobs and training programs in Georgia, at Sherwin-Williams, Kemper, 3 Day Blinds and others. Updated every day."
+description: "47 open new grad sales jobs and training programs in Georgia, at Sherwin-Williams, Kemper, 3 Day Blinds and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Georgia (2027)
 
-**48 open at 26 companies, newest first. Updated Dec 28, 2026.**
+**47 open at 25 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Georgia on SalesJobs.Now](https://salesjobs.now/programs?state=georgia&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -19,7 +19,6 @@ Read from the companies' own careers pages. [Georgia on SalesJobs.Now](https://s
 | Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-260b4d42db14?utm_source=github&utm_medium=new-grad-sales-list) | Auburn, AL and 2 more places |  | Dec 10 |
 | Shaw Industries | [Commercial Sales Trainee - Salt Lake City, Utah](https://salesjobs.now/jobs/commercial-sales-trainee-salt-lake-city-utah-a81f3e44d8c7?utm_source=github&utm_medium=new-grad-sales-list) | Cartersville, GA and 1 more place |  | Dec 10 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-6381e93d1d07?utm_source=github&utm_medium=new-grad-sales-list) | Valdosta, GA | $50,000/yr | Dec 8 |
-| Equifax | [Sales Rotational Development Associate](https://salesjobs.now/jobs/sales-rotational-development-associate-74956e499720?utm_source=github&utm_medium=new-grad-sales-list) | Alpharetta, GA |  | Nov 20 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-23eac0381a52?utm_source=github&utm_medium=new-grad-sales-list) | Athens, GA | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-2f9c0276e2be?utm_source=github&utm_medium=new-grad-sales-list) | Savannah, GA | $100,000/yr | Nov 17 |
 | Mohawk Industries | [Sales Academy 2027 - Sales Development Program](https://salesjobs.now/jobs/sales-academy-2027-sales-development-program-362752e0c093?utm_source=github&utm_medium=new-grad-sales-list) | Calhoun, GA |  | Nov 17 |

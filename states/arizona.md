@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Arizona (2027)"
-description: "27 open new grad sales jobs and training programs in Arizona, at Bank of America, Sherwin-Williams, Johnson Controls and others. Updated every day."
+description: "28 open new grad sales jobs and training programs in Arizona, at Bank of America, Sherwin-Williams, Johnson Controls and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Arizona (2027)
 
-**27 open at 20 companies, newest first. Updated Dec 28, 2026.**
+**28 open at 20 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Arizona on SalesJobs.Now](https://salesjobs.now/programs?state=arizona&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Read from the companies' own careers pages. [Arizona on SalesJobs.Now](https://s
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a7243597955d?utm_source=github&utm_medium=new-grad-sales-list) | Fort Mohave, AZ |  | Dec 28 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ec56b69a0dd0?utm_source=github&utm_medium=new-grad-sales-list) | Sierra Vista, AZ |  | Dec 23 |
 | Johnson Controls | [BEST Technical Sales Trainee - HVAC Controls](https://salesjobs.now/jobs/best-technical-sales-trainee-hvac-controls-7a81b9f4a29c?utm_source=github&utm_medium=new-grad-sales-list) | Tempe, AZ | $98,600/yr | Dec 18 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Tucson Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-tucson-market-0dc5009bf6df?utm_source=github&utm_medium=new-grad-sales-list) | Tucson, AZ |  | Dec 18 |

@@ -1,8 +1,106 @@
 {
  "source": "SalesJobs.Now (https://salesjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "jobs": [
+  {
+   "company": "Red Bull",
+   "title": "Sales Trainee - Brooklyn, NY",
+   "places": [
+    "New York, NY"
+   ],
+   "states": [
+    "NY"
+   ],
+   "pay": "$20.35–$30.53/hr",
+   "season": null,
+   "posted": "2026-12-28",
+   "url": "https://salesjobs.now/jobs/sales-trainee-brooklyn-ny-4bfd58adc8e3?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Red Bull",
+   "title": "Sales Trainee",
+   "places": [
+    "Arlington Heights, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-28",
+   "url": "https://salesjobs.now/jobs/sales-trainee-aa00dcc4803d?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Red Bull",
+   "title": "Sales Trainee",
+   "places": [
+    "Altoona, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-28",
+   "url": "https://salesjobs.now/jobs/sales-trainee-e7aca70cb0ff?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Red Bull",
+   "title": "Sales Trainee",
+   "places": [
+    "San Antonio, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-28",
+   "url": "https://salesjobs.now/jobs/sales-trainee-cda0d3b754aa?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Red Bull",
+   "title": "Sales Trainee",
+   "places": [
+    "Fort Mohave, AZ"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-28",
+   "url": "https://salesjobs.now/jobs/sales-trainee-a7243597955d?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Red Bull",
+   "title": "Sales Trainee",
+   "places": [
+    "Little Rock, AR"
+   ],
+   "states": [
+    "AR"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-28",
+   "url": "https://salesjobs.now/jobs/sales-trainee-59fbbd08bdbe?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Palm Beach Market",
+   "places": [
+    "Palm Beach, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-28",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-palm-beach-market-57702b4fa2f5?utm_source=github&utm_medium=new-grad-sales-list"
+  },
   {
    "company": "Tencent",
    "title": "Tencent Cloud Sales Trainee",
@@ -1732,20 +1830,6 @@
    "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-partially-registered-59c60379fd70?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
-   "company": "Red Bull",
-   "title": "Sales Trainee",
-   "places": [
-    "Missouri City, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-12",
-   "url": "https://salesjobs.now/jobs/sales-trainee-fc6e29af4b9a?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
    "company": "Enterprise Mobility",
    "title": "Sales Management Trainee - Dixon, IL",
    "places": [
@@ -2035,20 +2119,6 @@
    "season": null,
    "posted": "2026-12-10",
    "url": "https://salesjobs.now/jobs/rental-sales-management-trainee-99875c5c554d?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Ryder",
-   "title": "Rental Sales Management Trainee",
-   "places": [
-    "Grapevine, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay": "$55,000/yr",
-   "season": null,
-   "posted": "2026-12-10",
-   "url": "https://salesjobs.now/jobs/rental-sales-management-trainee-cfaccefed9c3?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Ryder",
@@ -3719,6 +3789,20 @@
    "url": "https://salesjobs.now/jobs/college-development-program-sales-tampa-fl-2f3aa2e87722?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
+   "company": "CG Financial Services",
+   "title": "Financial Advisor Pathway Program",
+   "places": [
+    "Williamston, MI"
+   ],
+   "states": [
+    "MI"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-02",
+   "url": "https://salesjobs.now/jobs/financial-advisor-pathway-program-452052348a09?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
    "company": "Bank of America",
    "title": "Merrill Advisor Development Program - Financial Advisor: Phoenix Market",
    "places": [
@@ -4244,6 +4328,20 @@
    "company": "JX Enterprises",
    "title": "Business Development Trainee",
    "places": [
+    "Wadsworth, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "pay": "$25/hr",
+   "season": null,
+   "posted": "2026-11-26",
+   "url": "https://salesjobs.now/jobs/business-development-trainee-97810ca974b1?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "JX Enterprises",
+   "title": "Business Development Trainee",
+   "places": [
     "De Pere, WI"
    ],
    "states": [
@@ -4253,6 +4351,20 @@
    "season": null,
    "posted": "2026-11-26",
    "url": "https://salesjobs.now/jobs/business-development-trainee-ddb05bcda29e?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "JX Enterprises",
+   "title": "Business Development Trainee",
+   "places": [
+    "Wyoming, MI"
+   ],
+   "states": [
+    "MI"
+   ],
+   "pay": "$25/hr",
+   "season": null,
+   "posted": "2026-11-26",
+   "url": "https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "JX Enterprises",
@@ -4333,34 +4445,6 @@
    "season": null,
    "posted": "2026-11-25",
    "url": "https://salesjobs.now/jobs/business-development-trainee-d1d233c74008?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "JX Enterprises",
-   "title": "Business Development Trainee",
-   "places": [
-    "Wadsworth, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "pay": "$25/hr",
-   "season": null,
-   "posted": "2026-11-25",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-97810ca974b1?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "JX Enterprises",
-   "title": "Business Development Trainee",
-   "places": [
-    "Wyoming, MI"
-   ],
-   "states": [
-    "MI"
-   ],
-   "pay": "$25/hr",
-   "season": null,
-   "posted": "2026-11-25",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "3MG Roofing & Solar",
@@ -5413,20 +5497,6 @@
    "url": "https://salesjobs.now/jobs/sales-trainee-3f2559f7c8f8?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
-   "company": "Equifax",
-   "title": "Sales Rotational Development Associate",
-   "places": [
-    "Alpharetta, GA"
-   ],
-   "states": [
-    "GA"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-20",
-   "url": "https://salesjobs.now/jobs/sales-rotational-development-associate-74956e499720?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
    "company": "Builders FirstSource",
    "title": "Sales Trainee Sales - Outside Sales",
    "places": [
@@ -5779,20 +5849,6 @@
    "url": "https://salesjobs.now/jobs/sales-trainee-7714368dfad1?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
-   "company": "Equifax",
-   "title": "Sales Rotational Development Associate ID&F",
-   "places": [
-    "Boise, ID"
-   ],
-   "states": [
-    "ID"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-18",
-   "url": "https://salesjobs.now/jobs/sales-rotational-development-associate-id-f-d5d5c5a9ac33?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
    "company": "Coca-Cola Consolidated",
    "title": "Trainee Driver Route Sales",
    "places": [
@@ -5805,20 +5861,6 @@
    "season": null,
    "posted": "2026-11-18",
    "url": "https://salesjobs.now/jobs/trainee-driver-route-sales-ead2ba25f449?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "CG Financial Services",
-   "title": "Financial Advisor Pathway Program",
-   "places": [
-    "Williamston, MI"
-   ],
-   "states": [
-    "MI"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-18",
-   "url": "https://salesjobs.now/jobs/financial-advisor-pathway-program-452052348a09?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Ziegler CAT",
@@ -11588,6 +11630,20 @@
    "company": "3 Day Blinds",
    "title": "Sales Trainee",
    "places": [
+    "Pittsburgh, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "pay": "$68,200–$87,100/yr",
+   "season": null,
+   "posted": "2026-11-01",
+   "url": "https://salesjobs.now/jobs/sales-trainee-f47271bd84e8?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "3 Day Blinds",
+   "title": "Sales Trainee",
+   "places": [
     "San Bernardino, CA"
    ],
    "states": [
@@ -12033,20 +12089,6 @@
    "season": null,
    "posted": "2026-10-28",
    "url": "https://salesjobs.now/jobs/technical-sales-development-program-6df5010db176?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Ryder",
-   "title": "Rental Sales Management Trainee",
-   "places": [
-    "Grand Prairie, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-10-28",
-   "url": "https://salesjobs.now/jobs/rental-sales-management-trainee-800a85b96bfb?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Red Bull",
@@ -14145,20 +14187,6 @@
    "url": "https://salesjobs.now/jobs/sales-trainee-8e08b7a1ddfc?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
-   "company": "3 Day Blinds",
-   "title": "Sales Trainee",
-   "places": [
-    "Pittsburgh, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "pay": "$68,200–$87,100/yr",
-   "season": null,
-   "posted": "2026-09-23",
-   "url": "https://salesjobs.now/jobs/sales-trainee-f47271bd84e8?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
    "company": "Penske Truck Leasing",
    "title": "Sales and Operations Management Trainee",
    "places": [
@@ -15004,20 +15032,6 @@
    "company": "Kemper",
    "title": "Bilingual Insurance Agent Trainee",
    "places": [
-    "Lexington, KY"
-   ],
-   "states": [
-    "KY"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-09-15",
-   "url": "https://salesjobs.now/jobs/bilingual-insurance-agent-trainee-56c58941f10e?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Kemper",
-   "title": "Bilingual Insurance Agent Trainee",
-   "places": [
     "Cincinnati, OH"
    ],
    "states": [
@@ -15299,20 +15313,6 @@
    "season": null,
    "posted": "2026-09-14",
    "url": "https://salesjobs.now/jobs/insurance-agent-trainee-ee9bc6b3b03e?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Kemper",
-   "title": "Insurance Agent Trainee",
-   "places": [
-    "Montgomery, AL"
-   ],
-   "states": [
-    "AL"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-09-14",
-   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-df9f5ac5f07b?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Kemper",

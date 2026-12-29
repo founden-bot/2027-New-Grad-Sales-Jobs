@@ -5,7 +5,7 @@ description: "8 open new grad sales jobs and training programs in Maine, at Sher
 
 # New grad sales jobs and training programs in Maine (2027)
 
-**8 open at 5 companies, newest first. Updated Dec 28, 2026.**
+**8 open at 5 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Maine on SalesJobs.Now](https://salesjobs.now/programs?state=maine&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

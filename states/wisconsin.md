@@ -5,7 +5,7 @@ description: "24 open new grad sales jobs and training programs in Wisconsin, at
 
 # New grad sales jobs and training programs in Wisconsin (2027)
 
-**24 open at 12 companies, newest first. Updated Dec 28, 2026.**
+**24 open at 12 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Wisconsin on SalesJobs.Now](https://salesjobs.now/programs?state=wisconsin&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in New York (2027)"
-description: "55 open new grad sales jobs and training programs in New York, at Sherwin-Williams, Red Bull, Bank of America and others. Updated every day."
+description: "56 open new grad sales jobs and training programs in New York, at Sherwin-Williams, Red Bull, Bank of America and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in New York (2027)
 
-**55 open at 20 companies, newest first. Updated Dec 28, 2026.**
+**56 open at 20 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [New York on SalesJobs.Now](https://salesjobs.now/programs?state=new-york&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Read from the companies' own careers pages. [New York on SalesJobs.Now](https://
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Red Bull | [Sales Trainee - Brooklyn, NY](https://salesjobs.now/jobs/sales-trainee-brooklyn-ny-4bfd58adc8e3?utm_source=github&utm_medium=new-grad-sales-list) | New York, NY | $20.35–$30.53/hr | Dec 28 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Midtown Manhattan Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-midtown-manhattan-market-510b74633f24?utm_source=github&utm_medium=new-grad-sales-list) | White Plains, NY | $80,000–$92,500/yr | Dec 21 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Long Island East Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-long-island-east-market-c915bfedd0c2?utm_source=github&utm_medium=new-grad-sales-list) | Melville, NY | $80,000–$92,500/yr | Dec 21 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: SD Financial Center Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-sd-financial-center-market-c563e7e31889?utm_source=github&utm_medium=new-grad-sales-list) | New York | $80,000–$90,000/yr | Dec 17 |

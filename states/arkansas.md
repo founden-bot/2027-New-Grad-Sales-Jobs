@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Arkansas (2027)"
-description: "8 open new grad sales jobs and training programs in Arkansas, at Sherwin-Williams, Bank of America, Enterprise Mobility and others. Updated every day."
+description: "9 open new grad sales jobs and training programs in Arkansas, at Sherwin-Williams, Bank of America, Enterprise Mobility and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Arkansas (2027)
 
-**8 open at 6 companies, newest first. Updated Dec 28, 2026.**
+**9 open at 7 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Arkansas on SalesJobs.Now](https://salesjobs.now/programs?state=arkansas&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Read from the companies' own careers pages. [Arkansas on SalesJobs.Now](https://
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-59fbbd08bdbe?utm_source=github&utm_medium=new-grad-sales-list) | Little Rock, AR |  | Dec 28 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - Texarkana](https://salesjobs.now/jobs/2027-management-sales-training-program-texarkana-448627f5d609?utm_source=github&utm_medium=new-grad-sales-list) | Bossier City, LA and 7 more places |  | Dec 14 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Springfield District)](https://salesjobs.now/jobs/2027-management-sales-training-program-springfield-district-fcf31406c8e0?utm_source=github&utm_medium=new-grad-sales-list) | Springfield, MO and 4 more places |  | Dec 7 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-e9843f38ce50?utm_source=github&utm_medium=new-grad-sales-list) | Little Rock, AR | $55,000/yr | Dec 4 |

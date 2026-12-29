@@ -5,7 +5,7 @@ description: "85 open new grad sales jobs and training programs at Mutual of Oma
 
 # Mutual of Omaha Mortgage: new grad sales jobs and training programs (2027)
 
-**85 open, newest first. Updated Dec 28, 2026.**
+**85 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own careers page. [Mutual of Omaha Mortgage on SalesJobs.Now](https://salesjobs.now/platforms/mutual-of-omaha-mortgage?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 

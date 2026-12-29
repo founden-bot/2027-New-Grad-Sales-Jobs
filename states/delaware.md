@@ -5,7 +5,7 @@ description: "7 open new grad sales jobs and training programs in Delaware, at E
 
 # New grad sales jobs and training programs in Delaware (2027)
 
-**7 open at 6 companies, newest first. Updated Dec 28, 2026.**
+**7 open at 6 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Delaware on SalesJobs.Now](https://salesjobs.now/programs?state=delaware&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

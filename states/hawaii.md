@@ -5,7 +5,7 @@ description: "1 open new grad sales jobs and training programs in Hawaii, at She
 
 # New grad sales jobs and training programs in Hawaii (2027)
 
-**1 open at 1 company, newest first. Updated Dec 28, 2026.**
+**1 open at 1 company, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Hawaii on SalesJobs.Now](https://salesjobs.now/programs?state=hawaii&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

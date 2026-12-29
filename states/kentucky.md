@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Kentucky (2027)"
-description: "17 open new grad sales jobs and training programs in Kentucky, at Sherwin-Williams, Mutual of Omaha Mortgage, Penske Truck Leasing and others. Updated every day."
+description: "16 open new grad sales jobs and training programs in Kentucky, at Sherwin-Williams, Mutual of Omaha Mortgage, Penske Truck Leasing and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Kentucky (2027)
 
-**17 open at 12 companies, newest first. Updated Dec 28, 2026.**
+**16 open at 11 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Kentucky on SalesJobs.Now](https://salesjobs.now/programs?state=kentucky&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -22,7 +22,6 @@ Read from the companies' own careers pages. [Kentucky on SalesJobs.Now](https://
 | Drees Homes | [New Home Sales Trainee](https://salesjobs.now/jobs/new-home-sales-trainee-a97f303c1405?utm_source=github&utm_medium=new-grad-sales-list) | Fort Mitchell, KY |  | Nov 17 |
 | Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-b7762f92b581?utm_source=github&utm_medium=new-grad-sales-list) | Lexington, KY |  | Nov 10 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Louisville & Assoc. Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-louisville-assoc-market-6f00884a46c0?utm_source=github&utm_medium=new-grad-sales-list) | Louisville, KY |  | Nov 9 |
-| Kemper | [Bilingual Insurance Agent Trainee](https://salesjobs.now/jobs/bilingual-insurance-agent-trainee-56c58941f10e?utm_source=github&utm_medium=new-grad-sales-list) | Lexington, KY |  | Sep 15 |
 | Raymond James | [AMP Financial Advisor Trainee](https://salesjobs.now/jobs/amp-financial-advisor-trainee-ef23198feb02?utm_source=github&utm_medium=new-grad-sales-list) | Louisville, KY |  | Sep 10 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - Tri State](https://salesjobs.now/jobs/2027-management-sales-training-program-tri-state-83b216c85623?utm_source=github&utm_medium=new-grad-sales-list) | Evansville, IN and 6 more places | $53,000.00/yr | Sep 8 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Milwaukee)](https://salesjobs.now/jobs/2027-management-sales-training-program-milwaukee-e2e6b1d8a7fe?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI and 24 more places |  | Sep 8 |

@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Florida (2027)"
-description: "68 open new grad sales jobs and training programs in Florida, at Sherwin-Williams, Kemper, Mutual of Omaha Mortgage and others. Updated every day."
+description: "69 open new grad sales jobs and training programs in Florida, at Sherwin-Williams, Kemper, Mutual of Omaha Mortgage and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Florida (2027)
 
-**68 open at 21 companies, newest first. Updated Dec 28, 2026.**
+**69 open at 21 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Florida on SalesJobs.Now](https://salesjobs.now/programs?state=florida&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Read from the companies' own careers pages. [Florida on SalesJobs.Now](https://s
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Palm Beach Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-palm-beach-market-57702b4fa2f5?utm_source=github&utm_medium=new-grad-sales-list) | Palm Beach, FL |  | Dec 28 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-8e43bee67f45?utm_source=github&utm_medium=new-grad-sales-list) | Melbourne, FL | $53,000/yr | Dec 21 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-0429f3ac6219?utm_source=github&utm_medium=new-grad-sales-list) | Jupiter, FL and 2 more places | $55,100/yr | Dec 21 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-28a9f52545d4?utm_source=github&utm_medium=new-grad-sales-list) | Lake Worth, FL and 2 more places | $55,100/yr | Dec 21 |

@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Alabama (2027)"
-description: "23 open new grad sales jobs and training programs in Alabama, at Kemper, Penske Truck Leasing, Sherwin-Williams and others. Updated every day."
+description: "22 open new grad sales jobs and training programs in Alabama, at Kemper, Penske Truck Leasing, Sherwin-Williams and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Alabama (2027)
 
-**23 open at 8 companies, newest first. Updated Dec 28, 2026.**
+**22 open at 8 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Alabama on SalesJobs.Now](https://salesjobs.now/programs?state=alabama&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -34,5 +34,4 @@ Read from the companies' own careers pages. [Alabama on SalesJobs.Now](https://s
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-cb52957429b0?utm_source=github&utm_medium=new-grad-sales-list) | Pinson, AL |  | Sep 18 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-d05a6a13a528?utm_source=github&utm_medium=new-grad-sales-list) | Russellville, AL |  | Sep 16 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-7560b523ea70?utm_source=github&utm_medium=new-grad-sales-list) | Sylacauga, AL |  | Sep 16 |
-| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-df9f5ac5f07b?utm_source=github&utm_medium=new-grad-sales-list) | Montgomery, AL |  | Sep 14 |
 | Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-4e9ffb72a28f?utm_source=github&utm_medium=new-grad-sales-list) | Birmingham, AL | $73,000/yr | Aug 31 |

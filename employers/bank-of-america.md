@@ -1,11 +1,11 @@
 ---
 title: "Bank of America: new grad sales jobs and training programs (2027)"
-description: "92 open new grad sales jobs and training programs at Bank of America. Updated every day."
+description: "93 open new grad sales jobs and training programs at Bank of America. Updated every day."
 ---
 
 # Bank of America: new grad sales jobs and training programs (2027)
 
-**92 open, newest first. Updated Dec 28, 2026.**
+**93 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own careers page. [Bank of America on SalesJobs.Now](https://salesjobs.now/platforms/bank-of-america?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -13,6 +13,7 @@ Read from its own careers page. [Bank of America on SalesJobs.Now](https://sales
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Palm Beach Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-palm-beach-market-57702b4fa2f5?utm_source=github&utm_medium=new-grad-sales-list) | Palm Beach, FL |  | Dec 28 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Northern NE Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-northern-ne-market-6dd799bd9462?utm_source=github&utm_medium=new-grad-sales-list) | Portland, ME | $80,000–$90,000/yr | Dec 22 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: North Virginia Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-north-virginia-market-30d490cf93c6?utm_source=github&utm_medium=new-grad-sales-list) | Vienna, VA | $80,000–$92,500/yr | Dec 22 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Delaware South Jersey Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-delaware-south-jersey-d772be330706?utm_source=github&utm_medium=new-grad-sales-list) | Mount Laurel, NJ | $80,000–$92,500/yr | Dec 22 |

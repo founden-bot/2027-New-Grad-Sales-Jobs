@@ -5,7 +5,7 @@ description: "10 open new grad sales jobs and training programs in Nevada, at Jo
 
 # New grad sales jobs and training programs in Nevada (2027)
 
-**10 open at 8 companies, newest first. Updated Dec 28, 2026.**
+**10 open at 8 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Nevada on SalesJobs.Now](https://salesjobs.now/programs?state=nevada&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

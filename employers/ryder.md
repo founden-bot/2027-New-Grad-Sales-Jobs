@@ -1,11 +1,11 @@
 ---
 title: "Ryder: new grad sales jobs and training programs (2027)"
-description: "24 open new grad sales jobs and training programs at Ryder. Updated every day."
+description: "22 open new grad sales jobs and training programs at Ryder. Updated every day."
 ---
 
 # Ryder: new grad sales jobs and training programs (2027)
 
-**24 open, newest first. Updated Dec 28, 2026.**
+**22 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own careers page. [Ryder on SalesJobs.Now](https://salesjobs.now/platforms/ryder?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -18,7 +18,6 @@ Read from its own careers page. [Ryder on SalesJobs.Now](https://salesjobs.now/p
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-92f752b29a5b?utm_source=github&utm_medium=new-grad-sales-list) | Denver, CO | $55,000/yr | Dec 17 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-23963a174713?utm_source=github&utm_medium=new-grad-sales-list) | Harrisonburg, VA | $55,000/yr | Dec 15 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-99875c5c554d?utm_source=github&utm_medium=new-grad-sales-list) | Ypsilanti, MI | $55,000/yr | Dec 10 |
-| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-cfaccefed9c3?utm_source=github&utm_medium=new-grad-sales-list) | Grapevine, TX | $55,000/yr | Dec 10 |
 | Ryder | [Management Trainee - Rental Sales](https://salesjobs.now/jobs/management-trainee-rental-sales-281e23330af7?utm_source=github&utm_medium=new-grad-sales-list) | Austin, TX | $55,000/yr | Dec 10 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-6381e93d1d07?utm_source=github&utm_medium=new-grad-sales-list) | Valdosta, GA | $50,000/yr | Dec 8 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-e9843f38ce50?utm_source=github&utm_medium=new-grad-sales-list) | Little Rock, AR | $55,000/yr | Dec 4 |
@@ -28,7 +27,6 @@ Read from its own careers page. [Ryder on SalesJobs.Now](https://salesjobs.now/p
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-75938a970baf?utm_source=github&utm_medium=new-grad-sales-list) | South Boston, MA |  | Nov 5 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-379d211ac78f?utm_source=github&utm_medium=new-grad-sales-list) | Cedar Rapids, IA |  | Nov 5 |
 | Ryder | [Vehicles Sales Management Trainee](https://salesjobs.now/jobs/vehicles-sales-management-trainee-17b03596f11c?utm_source=github&utm_medium=new-grad-sales-list) | Hilliard, OH | $25/hr | Nov 2 |
-| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-800a85b96bfb?utm_source=github&utm_medium=new-grad-sales-list) | Grand Prairie, TX |  | Oct 28 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-1861dee09d87?utm_source=github&utm_medium=new-grad-sales-list) | Rochester, NY | $51,000/yr | Oct 23 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-9eb9f5d3efcd?utm_source=github&utm_medium=new-grad-sales-list) | Austin, TX |  | Oct 13 |
 | Ryder | [Vehicles Sales Management Trainee - Used Truck Center](https://salesjobs.now/jobs/vehicles-sales-management-trainee-used-truck-center-7c72f7c20bd5?utm_source=github&utm_medium=new-grad-sales-list) | Norwood, MA | $27/hr | Oct 9 |

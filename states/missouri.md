@@ -5,7 +5,7 @@ description: "28 open new grad sales jobs and training programs in Missouri, at 
 
 # New grad sales jobs and training programs in Missouri (2027)
 
-**28 open at 14 companies, newest first. Updated Dec 28, 2026.**
+**28 open at 14 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Missouri on SalesJobs.Now](https://salesjobs.now/programs?state=missouri&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

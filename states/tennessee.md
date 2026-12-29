@@ -5,7 +5,7 @@ description: "31 open new grad sales jobs and training programs in Tennessee, at
 
 # New grad sales jobs and training programs in Tennessee (2027)
 
-**31 open at 17 companies, newest first. Updated Dec 28, 2026.**
+**31 open at 17 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Tennessee on SalesJobs.Now](https://salesjobs.now/programs?state=tennessee&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

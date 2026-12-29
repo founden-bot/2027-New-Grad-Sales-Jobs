@@ -5,7 +5,7 @@ description: "3 open new grad sales jobs and training programs in Montana, at HC
 
 # New grad sales jobs and training programs in Montana (2027)
 
-**3 open at 3 companies, newest first. Updated Dec 28, 2026.**
+**3 open at 3 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Montana on SalesJobs.Now](https://salesjobs.now/programs?state=montana&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Texas (2027)"
-description: "105 open new grad sales jobs and training programs in Texas, at Kemper, Sherwin-Williams, Bank of America and others. Updated every day."
+description: "103 open new grad sales jobs and training programs in Texas, at Kemper, Sherwin-Williams, Bank of America and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Texas (2027)
 
-**105 open at 37 companies, newest first. Updated Dec 28, 2026.**
+**103 open at 37 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://salesjobs.now/programs?state=texas&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://sal
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-cda0d3b754aa?utm_source=github&utm_medium=new-grad-sales-list) | San Antonio, TX |  | Dec 28 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-653109166c83?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 23 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-23c7b2379a2d?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Dec 21 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-7c5a34bacad3?utm_source=github&utm_medium=new-grad-sales-list) | Baytown, TX |  | Dec 21 |
@@ -25,10 +26,8 @@ Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://sal
 | Sherwin-Williams | [2027 Management & Sales Training Program- San Antonio](https://salesjobs.now/jobs/2027-management-sales-training-program-san-antonio-680e66c88835?utm_source=github&utm_medium=new-grad-sales-list) | San Antonio, TX and 5 more places |  | Dec 14 |
 | Sherwin-Williams | [2027 Management & Sales Training Program- El Paso](https://salesjobs.now/jobs/2027-management-sales-training-program-el-paso-cb1d3d124894?utm_source=github&utm_medium=new-grad-sales-list) | El Paso, TX and 4 more places |  | Dec 14 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - Texarkana](https://salesjobs.now/jobs/2027-management-sales-training-program-texarkana-448627f5d609?utm_source=github&utm_medium=new-grad-sales-list) | Bossier City, LA and 7 more places |  | Dec 14 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-fc6e29af4b9a?utm_source=github&utm_medium=new-grad-sales-list) | Missouri City, TX |  | Dec 12 |
 | Redox | [Graduate Level Sales Representative (Chemicals) - Dallas, Texas](https://salesjobs.now/jobs/graduate-level-sales-representative-chemicals-dallas-texas-a2d26cf8bdbd?utm_source=github&utm_medium=new-grad-sales-list) | Plano, TX | $46,000–$60,000/yr | Dec 11 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-2e38698a125e?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Dec 11 |
-| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-cfaccefed9c3?utm_source=github&utm_medium=new-grad-sales-list) | Grapevine, TX | $55,000/yr | Dec 10 |
 | Ryder | [Management Trainee - Rental Sales](https://salesjobs.now/jobs/management-trainee-rental-sales-281e23330af7?utm_source=github&utm_medium=new-grad-sales-list) | Austin, TX | $55,000/yr | Dec 10 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-b1b4f3d5ac3e?utm_source=github&utm_medium=new-grad-sales-list) | Austin, TX |  | Dec 10 |
 | Kemper | [Bilingual Insurance Agent Trainee](https://salesjobs.now/jobs/bilingual-insurance-agent-trainee-d4ee4fab1136?utm_source=github&utm_medium=new-grad-sales-list) | Wichita Falls, TX |  | Dec 10 |
@@ -83,7 +82,6 @@ Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://sal
 | Convergint | [2027 College Development Program - Sales in Austin, TX](https://salesjobs.now/jobs/2027-college-development-program-sales-in-austin-tx-24ae7f5c85ad?utm_source=github&utm_medium=new-grad-sales-list) | Austin, TX |  | Nov 2 |
 | United Rentals | [Sales Development Program Sales Associate](https://salesjobs.now/jobs/sales-development-program-sales-associate-83b1f8c9fb38?utm_source=github&utm_medium=new-grad-sales-list) | Irving, TX |  | Oct 31 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-e4c96814e064?utm_source=github&utm_medium=new-grad-sales-list) | La Porte, TX | $20.50/hr | Oct 30 |
-| Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-800a85b96bfb?utm_source=github&utm_medium=new-grad-sales-list) | Grand Prairie, TX |  | Oct 28 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-0619527ae0d4?utm_source=github&utm_medium=new-grad-sales-list) | Palestine, TX |  | Oct 28 |
 | Hewlett Packard Enterprise | [Graduate Development Program - Sales Representative](https://salesjobs.now/jobs/graduate-development-program-sales-representative-abb5d06ec31e?utm_source=github&utm_medium=new-grad-sales-list) | Spring, TX | $25.77–$51.63/hr | Oct 27 |
 | Raymond James | [Financial Advisor Trainee (Boerne, TX)](https://salesjobs.now/jobs/financial-advisor-trainee-boerne-tx-f051b56b59a7?utm_source=github&utm_medium=new-grad-sales-list) | Boerne, TX |  | Oct 22 |

@@ -1,11 +1,11 @@
 ---
 title: "Kemper: new grad sales jobs and training programs (2027)"
-description: "155 open new grad sales jobs and training programs at Kemper. Updated every day."
+description: "153 open new grad sales jobs and training programs at Kemper. Updated every day."
 ---
 
 # Kemper: new grad sales jobs and training programs (2027)
 
-**155 open, newest first. Updated Dec 28, 2026.**
+**153 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own careers page. [Kemper on SalesJobs.Now](https://salesjobs.now/platforms/kemper?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -151,7 +151,6 @@ Read from its own careers page. [Kemper on SalesJobs.Now](https://salesjobs.now/
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-a854e0a00ac0?utm_source=github&utm_medium=new-grad-sales-list) | Natchez, MS |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-da3e2ce1331c?utm_source=github&utm_medium=new-grad-sales-list) | Eunice, LA |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-348bd5501c26?utm_source=github&utm_medium=new-grad-sales-list) | San Francisco, CA |  | Sep 15 |
-| Kemper | [Bilingual Insurance Agent Trainee](https://salesjobs.now/jobs/bilingual-insurance-agent-trainee-56c58941f10e?utm_source=github&utm_medium=new-grad-sales-list) | Lexington, KY |  | Sep 15 |
 | Kemper | [Bilingual Insurance Agent Trainee](https://salesjobs.now/jobs/bilingual-insurance-agent-trainee-8ebc6687b224?utm_source=github&utm_medium=new-grad-sales-list) | Cincinnati, OH |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee-Houston West](https://salesjobs.now/jobs/insurance-agent-trainee-houston-west-a1d089519641?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Sep 14 |
 | Kemper | [Insurance Agent Trainee - Chicago South](https://salesjobs.now/jobs/insurance-agent-trainee-chicago-south-1cf5fdfff708?utm_source=github&utm_medium=new-grad-sales-list) | East Chicago, IN |  | Sep 14 |
@@ -159,7 +158,6 @@ Read from its own careers page. [Kemper on SalesJobs.Now](https://salesjobs.now/
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-1fcf5ef9bb97?utm_source=github&utm_medium=new-grad-sales-list) | Philadelphia, PA |  | Sep 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-ebd77f60a63b?utm_source=github&utm_medium=new-grad-sales-list) | Plaquemine, LA |  | Sep 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-ee9bc6b3b03e?utm_source=github&utm_medium=new-grad-sales-list) | Donaldsonville, LA |  | Sep 14 |
-| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-df9f5ac5f07b?utm_source=github&utm_medium=new-grad-sales-list) | Montgomery, AL |  | Sep 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-4f96eca19cb2?utm_source=github&utm_medium=new-grad-sales-list) | Shreveport, LA |  | Sep 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-5f53c14e17bf?utm_source=github&utm_medium=new-grad-sales-list) | Baltimore, MD |  | Sep 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-67d2476eb927?utm_source=github&utm_medium=new-grad-sales-list) | Lancaster, SC |  | Sep 14 |
