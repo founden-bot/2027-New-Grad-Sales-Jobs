@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Illinois (2027)"
-description: "60 open new grad sales jobs and training programs in Illinois, at Enterprise Mobility, Sherwin-Williams, Red Bull and others. Updated every day."
+description: "61 open new grad sales jobs and training programs in Illinois, at Enterprise Mobility, Sherwin-Williams, Red Bull and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Illinois (2027)
 
-**60 open at 22 companies, newest first. Updated Dec 29, 2026.**
+**61 open at 22 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Illinois on SalesJobs.Now](https://salesjobs.now/programs?state=illinois&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -14,6 +14,7 @@ Read from the companies' own careers pages. [Illinois on SalesJobs.Now](https://
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-aa00dcc4803d?utm_source=github&utm_medium=new-grad-sales-list) | Arlington Heights, IL |  | Dec 28 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-49ebae2ddded?utm_source=github&utm_medium=new-grad-sales-list) | Franklin Park, IL | $25/hr | Dec 28 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-e45feb5a2c15?utm_source=github&utm_medium=new-grad-sales-list) | Elk Grove Village, IL | $25/hr | Dec 21 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-a2412494acd8?utm_source=github&utm_medium=new-grad-sales-list) | Chicago, IL | $50,000–$60,000/yr | Dec 15 |
 | Enterprise Mobility | [Sales Management Trainee - Dixon, IL](https://salesjobs.now/jobs/sales-management-trainee-dixon-il-a0c575f54bc6?utm_source=github&utm_medium=new-grad-sales-list) | Illinois | $49,202.40/yr | Dec 12 |
@@ -47,6 +48,7 @@ Read from the companies' own careers pages. [Illinois on SalesJobs.Now](https://
 | Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-a352edb7ebbd?utm_source=github&utm_medium=new-grad-sales-list) | Hampshire, IL | $60,000/yr | Nov 10 |
 | Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-af83168907e3?utm_source=github&utm_medium=new-grad-sales-list) | Des Plaines, IL | $60,000/yr | Nov 10 |
 | Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-ca2b789a57d6?utm_source=github&utm_medium=new-grad-sales-list) | Rockford, IL | $60,000/yr | Nov 10 |
+| CarMax | [Sales Consultant trainee - Full Time](https://salesjobs.now/jobs/sales-consultant-trainee-full-time-c4d7566516c8?utm_source=github&utm_medium=new-grad-sales-list) | Oak Lawn, IL | $15.41–$20/hr | Nov 7 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Chicago West Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-chicago-west-market-133386ebcd63?utm_source=github&utm_medium=new-grad-sales-list) | Oak Brook, IL | $80,000–$90,000/yr | Nov 5 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Chicago North Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-chicago-north-market-8f142e2bad8a?utm_source=github&utm_medium=new-grad-sales-list) | Northbrook, IL | $80,000–$90,000/yr | Nov 5 |
 | Sunbelt Rentals | [Outside Sales Representative Trainee](https://salesjobs.now/jobs/outside-sales-representative-trainee-8d216711d2a5?utm_source=github&utm_medium=new-grad-sales-list) | Bloomington, IL | $21.63–$30.96/hr | Nov 4 |
@@ -54,7 +56,6 @@ Read from the companies' own careers pages. [Illinois on SalesJobs.Now](https://
 | Shamrock Trading Corporation | [Carrier Sales Representative - December 2026 Graduates](https://salesjobs.now/jobs/carrier-sales-representative-december-2026-graduates-d5ce7fd9127a?utm_source=github&utm_medium=new-grad-sales-list) | Illinois |  | Nov 3 |
 | Sysco | [Sales Trainee- Downtown Indianapolis](https://salesjobs.now/jobs/sales-trainee-downtown-indianapolis-e112e593088b?utm_source=github&utm_medium=new-grad-sales-list) | Greco, IL | $48,600–$81,000/yr | Oct 23 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-354eac21c853?utm_source=github&utm_medium=new-grad-sales-list) | Itasca, IL | $24.00/hr | Oct 22 |
-| CarMax | [Sales Consultant trainee - Full Time](https://salesjobs.now/jobs/sales-consultant-trainee-full-time-c4d7566516c8?utm_source=github&utm_medium=new-grad-sales-list) | Oak Lawn, IL | $65,000/yr | Oct 15 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-c955406f4c2c?utm_source=github&utm_medium=new-grad-sales-list) | Chicago, IL | $50,000–$60,000/yr | Oct 12 |
 | Eaton | [Technical Sales Leadership Development Program](https://salesjobs.now/jobs/technical-sales-leadership-development-program-0af4b8ada450?utm_source=github&utm_medium=new-grad-sales-list) | Highland, IL | $82,000/yr | Sep 30 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-b29823af0755?utm_source=github&utm_medium=new-grad-sales-list) | South Roxana, IL | $32–$46.05/hr | Sep 25 |

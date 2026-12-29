@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Texas (2027)"
-description: "103 open new grad sales jobs and training programs in Texas, at Kemper, Sherwin-Williams, Bank of America and others. Updated every day."
+description: "102 open new grad sales jobs and training programs in Texas, at Kemper, Sherwin-Williams, Bank of America and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Texas (2027)
 
-**103 open at 37 companies, newest first. Updated Dec 29, 2026.**
+**102 open at 37 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://salesjobs.now/programs?state=texas&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -75,7 +75,6 @@ Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://sal
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-14ee896b17cb?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX | $50,000–$60,000/yr | Nov 6 |
 | Terminix | [Residential Sales Trainee](https://salesjobs.now/jobs/residential-sales-trainee-125cb300fddd?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 5 |
 | Shamrock Trading Corporation | [Carrier Sales Representative - December 2026 Graduates](https://salesjobs.now/jobs/carrier-sales-representative-december-2026-graduates-e1b310c57b5f?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Nov 3 |
-| Shamrock Trading Corporation | [Carrier Sales Representative - December 2026 Graduates](https://salesjobs.now/jobs/carrier-sales-representative-december-2026-graduates-1d3df7389678?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 3 |
 | Convergint | [2027 College Development Program - Sales in San Antonio, TX](https://salesjobs.now/jobs/2027-college-development-program-sales-in-san-antonio-tx-f5562a0b336d?utm_source=github&utm_medium=new-grad-sales-list) | San Antonio, TX |  | Nov 2 |
 | Convergint | [2027 College Development Program - Sales in Houston, TX](https://salesjobs.now/jobs/2027-college-development-program-sales-in-houston-tx-e8bb04a90a96?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 2 |
 | Convergint | [2027 College Development Program - Sales in Dallas, TX](https://salesjobs.now/jobs/2027-college-development-program-sales-in-dallas-tx-585d989d02ca?utm_source=github&utm_medium=new-grad-sales-list) | Irving, TX |  | Nov 2 |
@@ -95,15 +94,15 @@ Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://sal
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-ef245c4ff54d?utm_source=github&utm_medium=new-grad-sales-list) | Longview, TX |  | Sep 25 |
 | Raymond James | [Financial Advisor Trainee (Frisco, TX)](https://salesjobs.now/jobs/financial-advisor-trainee-frisco-tx-2b086e7c6b85?utm_source=github&utm_medium=new-grad-sales-list) | Frisco, TX |  | Sep 24 |
 | Oshkosh Corporation | [Sales Trainee - Access Equipment - Texas](https://salesjobs.now/jobs/sales-trainee-access-equipment-texas-9f0c9534b905?utm_source=github&utm_medium=new-grad-sales-list) | Texas | $51,400–$79,200/yr | Sep 24 |
-| CarMax | [Sales consultant trainee part time](https://salesjobs.now/jobs/sales-consultant-trainee-part-time-0f290cfca3c4?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX | $65,000/yr | Sep 22 |
+| CarMax | [Sales consultant trainee part time](https://salesjobs.now/jobs/sales-consultant-trainee-part-time-0f290cfca3c4?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX | $7.75–$20/hr | Sep 22 |
 | MetLife | [Sales Academy Trainee - Houston](https://salesjobs.now/jobs/sales-academy-trainee-houston-e23b7b8ef8ec?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Sep 18 |
 | Buckeye Corrugated (BCI) | [Sales Business Trainee](https://salesjobs.now/jobs/sales-business-trainee-50d16efba513?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Sep 18 |
 | Genuine Parts Company | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-0eaa562a2387?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Sep 16 |
 | Raymond James | [Financial Advisor Trainee](https://salesjobs.now/jobs/financial-advisor-trainee-51c4bed1dbf0?utm_source=github&utm_medium=new-grad-sales-list) | The Woodlands, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee- Houston North](https://salesjobs.now/jobs/insurance-agent-trainee-houston-north-9cb453d02d6d?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-94bc1cbd44ff?utm_source=github&utm_medium=new-grad-sales-list) | Mesquite, TX |  | Sep 15 |
-| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-2a31d30b1475?utm_source=github&utm_medium=new-grad-sales-list) | Beaumont, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-cbdd5e2a7696?utm_source=github&utm_medium=new-grad-sales-list) | San Antonio, TX |  | Sep 15 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-2a31d30b1475?utm_source=github&utm_medium=new-grad-sales-list) | Beaumont, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-303a6450d962?utm_source=github&utm_medium=new-grad-sales-list) | Tyler, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee-Houston West](https://salesjobs.now/jobs/insurance-agent-trainee-houston-west-a1d089519641?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Sep 14 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-247c6d358025?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX | $25.00/hr | Sep 1 |

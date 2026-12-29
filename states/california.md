@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in California (2027)"
-description: "89 open new grad sales jobs and training programs in California, at Bank of America, Mutual of Omaha Mortgage, 3 Day Blinds and others. Updated every day."
+description: "90 open new grad sales jobs and training programs in California, at Bank of America, Mutual of Omaha Mortgage, 3 Day Blinds and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in California (2027)
 
-**89 open at 29 companies, newest first. Updated Dec 29, 2026.**
+**90 open at 29 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [California on SalesJobs.Now](https://salesjobs.now/programs?state=california&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Read from the companies' own careers pages. [California on SalesJobs.Now](https:
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-b3345b984827?utm_source=github&utm_medium=new-grad-sales-list) | Fontana, CA | $26.80/hr | Dec 28 |
 | Tencent | [Tencent Cloud Sales Trainee](https://salesjobs.now/jobs/tencent-cloud-sales-trainee-2c9b943bedd0?utm_source=github&utm_medium=new-grad-sales-list) | California-Palo Alto, CA | $79,800.00–$97,700.00/yr | Dec 24 |
 | Patsnap | [Sales Development Representative (Life Science Graduates)](https://salesjobs.now/jobs/sales-development-representative-life-science-graduates-6c4fd5105d00?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $72,384/yr | Dec 22 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-3786b4eb6da3?utm_source=github&utm_medium=new-grad-sales-list) | Los Angeles, CA | $21.62–$23.96/hr | Dec 18 |
@@ -69,6 +70,7 @@ Read from the companies' own careers pages. [California on SalesJobs.Now](https:
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Palo Alto Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-palo-alto-market-4c1d0820cf57?utm_source=github&utm_medium=new-grad-sales-list) | Palo Alto, CA | $80,000–$90,000/yr | Nov 6 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: East Bay Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-east-bay-market-756f2745440c?utm_source=github&utm_medium=new-grad-sales-list) | Walnut Creek, CA | $80,000–$90,000/yr | Nov 6 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-bb7e0e561a0c?utm_source=github&utm_medium=new-grad-sales-list) | Laguna Hills, CA | $50,000–$60,000/yr | Nov 1 |
+| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-af118f76e429?utm_source=github&utm_medium=new-grad-sales-list) | Ventura, CA | $68,200–$87,100/yr | Nov 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-cc5c94a0ff6b?utm_source=github&utm_medium=new-grad-sales-list) | San Bernardino, CA | $68,200–$87,100/yr | Nov 1 |
 | Johnson Controls | [BEST Technical Sales Trainee - Fire - San Francisco, CA](https://salesjobs.now/jobs/best-technical-sales-trainee-fire-san-francisco-ca-a253d1db6e2c?utm_source=github&utm_medium=new-grad-sales-list) | San Francisco, CA | $89,800/yr | Oct 31 |
 | Salesforce | [Business Development Associate (Early Career)](https://salesjobs.now/jobs/business-development-associate-early-career-a431eeb2000a?utm_source=github&utm_medium=new-grad-sales-list) | San Francisco, CA | $69,500/yr | Oct 30 |
@@ -86,7 +88,6 @@ Read from the companies' own careers pages. [California on SalesJobs.Now](https:
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-6f4e167da638?utm_source=github&utm_medium=new-grad-sales-list) | Sacramento, CA |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-348bd5501c26?utm_source=github&utm_medium=new-grad-sales-list) | San Francisco, CA |  | Sep 15 |
 | Raymond James | [Financial Advisor Trainee (Modesto, CA)](https://salesjobs.now/jobs/financial-advisor-trainee-modesto-ca-bab83815e467?utm_source=github&utm_medium=new-grad-sales-list) | Modesto, CA | $70,304–$77,000/yr | Sep 14 |
-| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-af118f76e429?utm_source=github&utm_medium=new-grad-sales-list) | Ventura, CA | $68,200–$87,100/yr | Sep 4 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-5947ce6ed0cd?utm_source=github&utm_medium=new-grad-sales-list) | Riverside, CA | $68,200–$87,100/yr | Sep 4 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-1ee2dca1109b?utm_source=github&utm_medium=new-grad-sales-list) | San Francisco, CA | $68,200–$87,100/yr | Sep 4 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-b244dd11c19b?utm_source=github&utm_medium=new-grad-sales-list) | Santa Monica, CA | $68,200–$87,100/yr | Sep 4 |

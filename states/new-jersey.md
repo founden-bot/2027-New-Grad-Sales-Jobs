@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in New Jersey (2027)"
-description: "23 open new grad sales jobs and training programs in New Jersey, at Bank of America, 3 Day Blinds, Enterprise Mobility and others. Updated every day."
+description: "22 open new grad sales jobs and training programs in New Jersey, at Bank of America, 3 Day Blinds, Enterprise Mobility and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in New Jersey (2027)
 
-**23 open at 9 companies, newest first. Updated Dec 29, 2026.**
+**22 open at 8 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [New Jersey on SalesJobs.Now](https://salesjobs.now/programs?state=new-jersey&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -31,8 +31,7 @@ Read from the companies' own careers pages. [New Jersey on SalesJobs.Now](https:
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Northern New Jersey Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-northern-new-jersey-market-5ed1c9890a7a?utm_source=github&utm_medium=new-grad-sales-list) | Paramus, NJ | $80,000–$90,000/yr | Nov 6 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Morristown Short Hills Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-morristown-short-hills-89dfffd9d378?utm_source=github&utm_medium=new-grad-sales-list) | Florham Park, NJ | $80,000–$90,000/yr | Nov 6 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Bridgewater & Associates Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-bridgewater-associates-feefe483a4bd?utm_source=github&utm_medium=new-grad-sales-list) | Bridgewater, NJ | $80,000–$90,000/yr | Nov 6 |
-| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-f4c01e8f10f3?utm_source=github&utm_medium=new-grad-sales-list) | Fort Lee, NJ | $68,200–$87,100/yr | Nov 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ce4acfe428d3?utm_source=github&utm_medium=new-grad-sales-list) | Cherry Hill, NJ | $68,200–$87,100/yr | Nov 1 |
-| Dun & Bradstreet | [2027 Enterprise Sales Development Program](https://salesjobs.now/jobs/2027-enterprise-sales-development-program-1ddd31cdd23d?utm_source=github&utm_medium=new-grad-sales-list) | Florham Park, NJ | $55,300–$92,900/yr | Oct 15 |
+| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-f4c01e8f10f3?utm_source=github&utm_medium=new-grad-sales-list) | Fort Lee, NJ | $68,200–$87,100/yr | Nov 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c254917381e3?utm_source=github&utm_medium=new-grad-sales-list) | Marlboro, NJ | $68,200–$87,100/yr | Sep 4 |
 | Mondelēz International | [Sales Leadership Development Associate (24-month Rotational Program)](https://salesjobs.now/jobs/sales-leadership-development-associate-24-month-rotational-program-b745a2dd89cb?utm_source=github&utm_medium=new-grad-sales-list) | East Hanover, NJ | $69,000/yr | Sep 1 |

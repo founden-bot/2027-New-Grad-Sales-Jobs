@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in South Carolina (2027)"
-description: "38 open new grad sales jobs and training programs in South Carolina, at Kemper, Sherwin-Williams, Bank of America and others. Updated every day."
+description: "37 open new grad sales jobs and training programs in South Carolina, at Kemper, Sherwin-Williams, Bank of America and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in South Carolina (2027)
 
-**38 open at 14 companies, newest first. Updated Dec 29, 2026.**
+**37 open at 14 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [South Carolina on SalesJobs.Now](https://salesjobs.now/programs?state=south-carolina&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -32,7 +32,6 @@ Read from the companies' own careers pages. [South Carolina on SalesJobs.Now](ht
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-a24f2d8d661f?utm_source=github&utm_medium=new-grad-sales-list) | St. Matthews, SC |  | Nov 7 |
 | Johnson Controls | [BEST Technical Sales Trainee - Equipment - Greenville, SC](https://salesjobs.now/jobs/best-technical-sales-trainee-equipment-greenville-sc-f08c1c58f019?utm_source=github&utm_medium=new-grad-sales-list) | Greenville, SC | $85,000/yr | Oct 31 |
 | US Foods | [Sales Pathway Program 2027 - Charlotte, North Carolina](https://salesjobs.now/jobs/sales-pathway-program-2027-charlotte-north-carolina-57485489e8a8?utm_source=github&utm_medium=new-grad-sales-list) | Fort Mill/Rock Hill, SC | $55,000–$95,000/yr | Oct 19 |
-| US Foods | [Sales Pathway Program 2027 - Charleston, South Carolina](https://salesjobs.now/jobs/sales-pathway-program-2027-charleston-south-carolina-a8ef9d2a11d2?utm_source=github&utm_medium=new-grad-sales-list) | Charleston, SC | $55,000–$95,000/yr | Oct 19 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-fcc29f043cbd?utm_source=github&utm_medium=new-grad-sales-list) | Newberry, SC |  | Oct 13 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-4b6f99f51409?utm_source=github&utm_medium=new-grad-sales-list) | Upstate, SC |  | Oct 12 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-c5611a20b071?utm_source=github&utm_medium=new-grad-sales-list) | Clinton, SC |  | Oct 12 |

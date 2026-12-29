@@ -13,6 +13,7 @@ Read from the companies' own careers pages. [Michigan on SalesJobs.Now](https://
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-2ee614087e82?utm_source=github&utm_medium=new-grad-sales-list) | Detroit, MI | $68,200–$87,100/yr | Dec 28 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-e03ab3677146?utm_source=github&utm_medium=new-grad-sales-list) | Saginaw, MI |  | Dec 21 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-e483664834d2?utm_source=github&utm_medium=new-grad-sales-list) | Taylor, MI |  | Dec 21 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-1f841a3a9a2e?utm_source=github&utm_medium=new-grad-sales-list) | Portage, MI |  | Dec 21 |
@@ -23,8 +24,8 @@ Read from the companies' own careers pages. [Michigan on SalesJobs.Now](https://
 | Farmers Insurance District 40 | [Insurance Sales Trainee](https://salesjobs.now/jobs/insurance-sales-trainee-116636416100?utm_source=github&utm_medium=new-grad-sales-list) | Laingsburg, MI | $55,000–$85,000/yr | Dec 3 |
 | CG Financial Services | [Financial Advisor Pathway Program](https://salesjobs.now/jobs/financial-advisor-pathway-program-452052348a09?utm_source=github&utm_medium=new-grad-sales-list) | Williamston, MI |  | Dec 2 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-aa992115e905?utm_source=github&utm_medium=new-grad-sales-list) | Grand Rapids, MI | $25/hr | Nov 30 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-d1d233c74008?utm_source=github&utm_medium=new-grad-sales-list) | Clare, MI | $25/hr | Nov 26 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list) | Wyoming, MI | $25/hr | Nov 26 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-d1d233c74008?utm_source=github&utm_medium=new-grad-sales-list) | Clare, MI | $25/hr | Nov 25 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-66562d88bf53?utm_source=github&utm_medium=new-grad-sales-list) | Ann Arbor, MI | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-77c0fe3b2434?utm_source=github&utm_medium=new-grad-sales-list) | Grand Rapids, MI | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-c2e42636a5a6?utm_source=github&utm_medium=new-grad-sales-list) | Lansing, MI | $100,000/yr | Nov 17 |
@@ -46,7 +47,6 @@ Read from the companies' own careers pages. [Michigan on SalesJobs.Now](https://
 | Sherwin-Williams | [2027 Management & Sales Training Program (Western Michigan)](https://salesjobs.now/jobs/2027-management-sales-training-program-western-michigan-430a33fe1d1d?utm_source=github&utm_medium=new-grad-sales-list) | Grand Rapids, MI and 17 more places |  | Sep 8 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Green Bay)](https://salesjobs.now/jobs/2027-management-sales-training-program-green-bay-720ae56858c6?utm_source=github&utm_medium=new-grad-sales-list) | Green Bay, WI and 18 more places |  | Sep 8 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Detroit)](https://salesjobs.now/jobs/2027-management-sales-training-program-detroit-665138c908da?utm_source=github&utm_medium=new-grad-sales-list) | Detroit, MI and 24 more places |  | Sep 8 |
-| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d9f65f555259?utm_source=github&utm_medium=new-grad-sales-list) | Ann Arbor, MI | $68,200–$87,100/yr | Sep 4 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (South Bend)](https://salesjobs.now/jobs/2027-management-sales-training-program-south-bend-ff81faf05e0e?utm_source=github&utm_medium=new-grad-sales-list) | Mishawaka, IN and 8 more places |  | Sep 1 |
 | Whirlpool Corporation | [Real Whirled Sales Development Program - March 2027](https://salesjobs.now/jobs/real-whirled-sales-development-program-march-2027-bd0274a8ed56?utm_source=github&utm_medium=new-grad-sales-list) | Benton Harbor, MI |  | Aug 24 |
 | Whirlpool Corporation | [Real Whirled Sales Development Program - October 2027](https://salesjobs.now/jobs/real-whirled-sales-development-program-october-2027-a88ca1162567?utm_source=github&utm_medium=new-grad-sales-list) | Benton Harbor, MI |  | Aug 21 |

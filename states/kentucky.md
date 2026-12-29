@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Kentucky (2027)"
-description: "16 open new grad sales jobs and training programs in Kentucky, at Sherwin-Williams, Mutual of Omaha Mortgage, Penske Truck Leasing and others. Updated every day."
+description: "17 open new grad sales jobs and training programs in Kentucky, at Sherwin-Williams, Mutual of Omaha Mortgage, Penske Truck Leasing and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Kentucky (2027)
 
-**16 open at 11 companies, newest first. Updated Dec 29, 2026.**
+**17 open at 12 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Kentucky on SalesJobs.Now](https://salesjobs.now/programs?state=kentucky&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Read from the companies' own careers pages. [Kentucky on SalesJobs.Now](https://
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-615120f518f7?utm_source=github&utm_medium=new-grad-sales-list) | Louisville, KY | $21.62/hr | Dec 28 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-d5660b575be2?utm_source=github&utm_medium=new-grad-sales-list) | Erlanger, KY | $25/hr | Dec 18 |
 | Coca-Cola Consolidated | [Trainee Delivery Route Sales](https://salesjobs.now/jobs/trainee-delivery-route-sales-0b617fcfb788?utm_source=github&utm_medium=new-grad-sales-list) | Louisville, KY | $112–$140/day | Dec 18 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-15c847c037e4?utm_source=github&utm_medium=new-grad-sales-list) | Louisville, KY | $25/hr | Dec 17 |

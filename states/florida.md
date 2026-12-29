@@ -5,7 +5,7 @@ description: "69 open new grad sales jobs and training programs in Florida, at S
 
 # New grad sales jobs and training programs in Florida (2027)
 
-**69 open at 21 companies, newest first. Updated Dec 29, 2026.**
+**69 open at 20 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Florida on SalesJobs.Now](https://salesjobs.now/programs?state=florida&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Read from the companies' own careers pages. [Florida on SalesJobs.Now](https://s
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-222e6c63a445?utm_source=github&utm_medium=new-grad-sales-list) | Ft Myers, FL | $20/hr | Dec 28 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Palm Beach Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-palm-beach-market-57702b4fa2f5?utm_source=github&utm_medium=new-grad-sales-list) | Palm Beach, FL |  | Dec 28 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-8e43bee67f45?utm_source=github&utm_medium=new-grad-sales-list) | Melbourne, FL | $53,000/yr | Dec 21 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-0429f3ac6219?utm_source=github&utm_medium=new-grad-sales-list) | Jupiter, FL and 2 more places | $55,100/yr | Dec 21 |
@@ -59,7 +60,6 @@ Read from the companies' own careers pages. [Florida on SalesJobs.Now](https://s
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-1d1ec6389d9d?utm_source=github&utm_medium=new-grad-sales-list) | Sarasota, FL | $25.00/hr | Nov 7 |
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-18e42049c751?utm_source=github&utm_medium=new-grad-sales-list) | Pompano Beach, FL | $15.01–$20/hr | Nov 7 |
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-f7390e615e0f?utm_source=github&utm_medium=new-grad-sales-list) | Hialeah, FL | $15.01–$20/hr | Nov 7 |
-| Terminix | [Sales Trainee Resi](https://salesjobs.now/jobs/sales-trainee-resi-06e53b576f3b?utm_source=github&utm_medium=new-grad-sales-list) | Melbourne, FL |  | Nov 6 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-4a7b1a029a9f?utm_source=github&utm_medium=new-grad-sales-list) | Fort Lauderdale, FL and 1 more place | $55,100/yr | Nov 6 |
 | Convergint | [2027 College Development Program - Sales in Orlando, FL](https://salesjobs.now/jobs/2027-college-development-program-sales-in-orlando-fl-a0ca9107bb25?utm_source=github&utm_medium=new-grad-sales-list) | Lake Mary, FL |  | Nov 2 |
 | Convergint | [2027 College Development Program - Sales in Miami, FL](https://salesjobs.now/jobs/2027-college-development-program-sales-in-miami-fl-d08407142ec7?utm_source=github&utm_medium=new-grad-sales-list) | Miami, FL |  | Nov 2 |
@@ -77,8 +77,8 @@ Read from the companies' own careers pages. [Florida on SalesJobs.Now](https://s
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-4cffc7e34f46?utm_source=github&utm_medium=new-grad-sales-list) | Tampa, FL |  | Sep 16 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-984f5267785b?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-446ea9c8a7e6?utm_source=github&utm_medium=new-grad-sales-list) | Jacksonville, FL |  | Sep 15 |
+| BBI Logistics | [Account Executive-- May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list) | Tampa, FL | up to $107,000/yr | Sep 10 |
 | Sherwin-Williams | [2026 Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/2026-management-sales-training-program-floorcovering-a444b391f8a6?utm_source=github&utm_medium=new-grad-sales-list) | Tampa, FL and 8 more places |  | Aug 26 |
-| BBI Logistics | [Account Executive-- May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list) | Tampa, FL | up to $107,000/yr | Aug 24 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-947b4c28cd87?utm_source=github&utm_medium=new-grad-sales-list) | Tallahassee, FL | $20.50/hr | Aug 18 |
 | Wesco | [2027 Sales & Operations Development Program (Begins June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-begins-june-2027-b57389e688e9?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA and 24 more places | $24.04–$26.45/hr | Jul 20 |
 | Graybar | [Sales Trainee – Comm Data](https://salesjobs.now/jobs/sales-trainee-comm-data-1d8bf1f03222?utm_source=github&utm_medium=new-grad-sales-list) | Miami, FL | $25.48/hr | Jun 1 |
