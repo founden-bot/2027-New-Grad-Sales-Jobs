@@ -13,6 +13,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20.35–$30.53/hr",
    "season": null,
    "posted": "2026-12-28",
@@ -28,6 +30,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-28",
@@ -43,6 +47,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-28",
@@ -58,6 +64,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-28",
@@ -73,6 +81,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-28",
@@ -88,6 +98,8 @@
     "AR"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-28",
@@ -103,6 +115,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-28",
@@ -118,6 +132,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$26.80/hr",
    "season": null,
    "posted": "2026-12-28",
@@ -133,6 +149,8 @@
     "KY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$21.62/hr",
    "season": null,
    "posted": "2026-12-28",
@@ -148,6 +166,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20/hr",
    "season": null,
    "posted": "2026-12-28",
@@ -163,6 +183,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-28",
@@ -178,6 +200,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-12-28",
@@ -193,6 +217,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$79,800.00–$97,700.00/yr",
    "season": null,
    "posted": "2026-12-24",
@@ -208,6 +234,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-23",
@@ -223,6 +251,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-23",
@@ -238,6 +268,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-23",
@@ -253,6 +285,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-23",
@@ -268,6 +302,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-23",
@@ -283,6 +319,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-23",
@@ -298,6 +336,8 @@
     "WI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-22",
@@ -313,6 +353,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-22",
@@ -328,6 +370,8 @@
     "WI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-22",
@@ -343,6 +387,8 @@
     "CT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-22",
@@ -358,6 +404,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$72,384/yr",
    "season": null,
    "posted": "2026-12-22",
@@ -373,6 +421,8 @@
     "ME"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-12-22",
@@ -388,6 +438,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$92,500/yr",
    "season": null,
    "posted": "2026-12-22",
@@ -403,6 +455,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$92,500/yr",
    "season": null,
    "posted": "2026-12-22",
@@ -418,6 +472,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-22",
@@ -431,6 +487,8 @@
    ],
    "states": [],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-21",
@@ -446,6 +504,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-12-21",
@@ -463,6 +523,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,100/yr",
    "season": null,
    "posted": "2026-12-21",
@@ -480,6 +542,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,100/yr",
    "season": null,
    "posted": "2026-12-21",
@@ -495,6 +559,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-12-21",
@@ -510,6 +576,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-21",
@@ -525,6 +593,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-21",
@@ -540,6 +610,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-21",
@@ -555,6 +627,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-21",
@@ -570,6 +644,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-21",
@@ -585,6 +661,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-21",
@@ -600,6 +678,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-21",
@@ -615,6 +695,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-21",
@@ -630,6 +712,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-21",
@@ -645,6 +729,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-21",
@@ -660,6 +746,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-21",
@@ -675,6 +763,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-21",
@@ -690,6 +780,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$89,800/yr",
    "season": null,
    "posted": "2026-12-21",
@@ -705,6 +797,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$92,500/yr",
    "season": null,
    "posted": "2026-12-21",
@@ -720,6 +814,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$92,500/yr",
    "season": null,
    "posted": "2026-12-21",
@@ -735,6 +831,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$92,500/yr",
    "season": null,
    "posted": "2026-12-21",
@@ -750,6 +848,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$92,500/yr",
    "season": null,
    "posted": "2026-12-19",
@@ -763,6 +863,8 @@
    ],
    "states": [],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$63,448–$82,482/yr",
    "season": null,
    "posted": "2026-12-18",
@@ -778,6 +880,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-18",
@@ -793,6 +897,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$26/hr",
    "season": null,
    "posted": "2026-12-18",
@@ -808,6 +914,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$21.62–$23.96/hr",
    "season": null,
    "posted": "2026-12-18",
@@ -823,6 +931,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-18",
@@ -838,6 +948,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-12-18",
@@ -853,6 +965,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$33.42/hr",
    "season": null,
    "posted": "2026-12-18",
@@ -868,6 +982,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-18",
@@ -883,6 +999,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-18",
@@ -898,6 +1016,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-18",
@@ -913,6 +1033,8 @@
     "KY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-18",
@@ -928,6 +1050,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-18",
@@ -943,6 +1067,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-18",
@@ -958,6 +1084,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-18",
@@ -973,6 +1101,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$98,600/yr",
    "season": null,
    "posted": "2026-12-18",
@@ -988,6 +1118,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-18",
@@ -1003,6 +1135,8 @@
     "KY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$112–$140/day",
    "season": null,
    "posted": "2026-12-18",
@@ -1018,6 +1152,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-18",
@@ -1031,6 +1167,8 @@
    ],
    "states": [],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$92,500/yr",
    "season": null,
    "posted": "2026-12-18",
@@ -1046,6 +1184,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$92,500/yr",
    "season": null,
    "posted": "2026-12-18",
@@ -1061,6 +1201,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-18",
@@ -1076,6 +1218,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-17",
@@ -1091,6 +1235,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-12-17",
@@ -1102,6 +1248,8 @@
    "places": [],
    "states": [],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-17",
@@ -1124,6 +1272,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000.00/yr",
    "season": null,
    "posted": "2026-12-17",
@@ -1139,6 +1289,8 @@
     "DE"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000/yr",
    "season": null,
    "posted": "2026-12-17",
@@ -1154,6 +1306,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000/yr",
    "season": null,
    "posted": "2026-12-17",
@@ -1169,6 +1323,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$17.84–$26.76/hr",
    "season": null,
    "posted": "2026-12-17",
@@ -1184,6 +1340,8 @@
     "OR"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-17",
@@ -1199,6 +1357,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-17",
@@ -1214,6 +1374,8 @@
     "KY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-17",
@@ -1229,6 +1391,8 @@
     "UT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-17",
@@ -1244,6 +1408,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-17",
@@ -1259,6 +1425,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-12-17",
@@ -1274,6 +1442,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-17",
@@ -1292,6 +1462,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-16",
@@ -1314,6 +1486,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-16",
@@ -1329,6 +1503,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-16",
@@ -1344,6 +1520,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-16",
@@ -1359,6 +1537,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$85,000–$105,000/yr",
    "season": null,
    "posted": "2026-12-16",
@@ -1374,6 +1554,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$27/hr",
    "season": null,
    "posted": "2026-12-16",
@@ -1389,6 +1571,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$27.88/hr",
    "season": null,
    "posted": "2026-12-16",
@@ -1404,6 +1588,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$26.80/hr",
    "season": null,
    "posted": "2026-12-16",
@@ -1419,6 +1605,8 @@
     "OR"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25.00/hr",
    "season": null,
    "posted": "2026-12-16",
@@ -1434,6 +1622,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$26.80/hr",
    "season": null,
    "posted": "2026-12-16",
@@ -1449,6 +1639,8 @@
     "WI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-16",
@@ -1464,6 +1656,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-16",
@@ -1479,6 +1673,8 @@
     "AL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-16",
@@ -1494,6 +1690,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$27/hr",
    "season": null,
    "posted": "2026-12-16",
@@ -1509,6 +1707,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-16",
@@ -1524,6 +1724,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$27.64–$62.50/hr",
    "season": null,
    "posted": "2026-12-16",
@@ -1539,6 +1741,8 @@
     "NE"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-16",
@@ -1554,6 +1758,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$38.46–$43.27/hr",
    "season": null,
    "posted": "2026-12-16",
@@ -1569,6 +1775,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-15",
@@ -1588,6 +1796,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-15",
@@ -1603,6 +1813,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000/yr",
    "season": null,
    "posted": "2026-12-15",
@@ -1618,6 +1830,8 @@
     "UT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-15",
@@ -1633,6 +1847,8 @@
     "UT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-15",
@@ -1648,6 +1864,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25–$27/hr",
    "season": null,
    "posted": "2026-12-15",
@@ -1663,6 +1881,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-12-15",
@@ -1678,6 +1898,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$27/hr",
    "season": null,
    "posted": "2026-12-15",
@@ -1693,6 +1915,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-15",
@@ -1708,6 +1932,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-15",
@@ -1723,6 +1949,8 @@
     "AL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$46,000–$48,000/yr",
    "season": null,
    "posted": "2026-12-15",
@@ -1738,6 +1966,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$63,000–$70,700/yr",
    "season": null,
    "posted": "2026-12-14",
@@ -1753,6 +1983,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$73,000/yr OTE",
    "season": null,
    "posted": "2026-12-14",
@@ -1768,6 +2000,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-14",
@@ -1795,6 +2029,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-14",
@@ -1815,6 +2051,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-14",
@@ -1833,6 +2071,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-12-14",
@@ -1853,6 +2093,8 @@
     "NM"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-14",
@@ -1877,6 +2119,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-14",
@@ -1893,6 +2137,8 @@
     "KS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-14",
@@ -1908,6 +2154,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20.35–$30.53/hr",
    "season": null,
    "posted": "2026-12-14",
@@ -1923,6 +2171,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-14",
@@ -1938,6 +2188,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-14",
@@ -1951,6 +2203,8 @@
    ],
    "states": [],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-14",
@@ -1966,6 +2220,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-14",
@@ -1981,6 +2237,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$22.00/hr",
    "season": null,
    "posted": "2026-12-14",
@@ -1996,6 +2254,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-12-14",
@@ -2011,6 +2271,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-12-14",
@@ -2026,6 +2288,8 @@
     "WA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$38.46–$43.27/hr",
    "season": null,
    "posted": "2026-12-14",
@@ -2041,6 +2305,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-12-12",
@@ -2056,6 +2322,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-12",
@@ -2071,6 +2339,8 @@
     "WI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-11",
@@ -2086,6 +2356,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-11",
@@ -2101,6 +2373,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$26.44–$30/hr",
    "season": null,
    "posted": "2026-12-11",
@@ -2116,6 +2390,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$46,000–$60,000/yr",
    "season": null,
    "posted": "2026-12-11",
@@ -2131,6 +2407,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-11",
@@ -2146,6 +2424,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-11",
@@ -2161,6 +2441,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25.00/hr",
    "season": null,
    "posted": "2026-12-11",
@@ -2176,6 +2458,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-11",
@@ -2191,6 +2475,8 @@
     "UT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$89,800/yr",
    "season": null,
    "posted": "2026-12-11",
@@ -2206,6 +2492,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$203/day",
    "season": null,
    "posted": "2026-12-11",
@@ -2221,6 +2509,8 @@
     "IA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$8.76–$20/hr",
    "season": null,
    "posted": "2026-12-11",
@@ -2236,6 +2526,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$17.82–$20/hr",
    "season": null,
    "posted": "2026-12-11",
@@ -2251,6 +2543,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-12-11",
@@ -2266,6 +2560,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$48,600–$81,000/yr",
    "season": null,
    "posted": "2026-12-10",
@@ -2287,6 +2583,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-10",
@@ -2305,6 +2603,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-10",
@@ -2322,6 +2622,8 @@
     "UT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-10",
@@ -2337,6 +2639,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000/yr",
    "season": null,
    "posted": "2026-12-10",
@@ -2352,6 +2656,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000/yr",
    "season": null,
    "posted": "2026-12-10",
@@ -2367,6 +2673,8 @@
     "NH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-10",
@@ -2382,6 +2690,8 @@
     "NV"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25.00/hr",
    "season": null,
    "posted": "2026-12-10",
@@ -2397,6 +2707,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25.00/hr",
    "season": null,
    "posted": "2026-12-10",
@@ -2412,6 +2724,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-12-10",
@@ -2427,6 +2741,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-10",
@@ -2442,6 +2758,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-10",
@@ -2457,6 +2775,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-10",
@@ -2472,6 +2792,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$103,000/yr",
    "season": null,
    "posted": "2026-12-10",
@@ -2487,6 +2809,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$98,600/yr",
    "season": null,
    "posted": "2026-12-10",
@@ -2502,6 +2826,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000–$85,000/yr",
    "season": null,
    "posted": "2026-12-10",
@@ -2527,6 +2853,8 @@
     "HI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-09",
@@ -2542,6 +2870,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$56,850–$76,125/yr",
    "season": null,
    "posted": "2026-12-09",
@@ -2557,6 +2887,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-09",
@@ -2572,6 +2904,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$21.62–$23.96/hr",
    "season": null,
    "posted": "2026-12-09",
@@ -2587,6 +2921,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-09",
@@ -2602,6 +2938,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-09",
@@ -2617,6 +2955,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-09",
@@ -2632,6 +2972,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-09",
@@ -2647,6 +2989,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-09",
@@ -2662,6 +3006,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$22,880–$90,000/yr",
    "season": null,
    "posted": "2026-12-09",
@@ -2677,6 +3023,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-09",
@@ -2692,6 +3040,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-09",
@@ -2707,6 +3057,8 @@
     "UT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-09",
@@ -2722,6 +3074,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-09",
@@ -2737,6 +3091,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-09",
@@ -2752,6 +3108,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-09",
@@ -2767,6 +3125,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-09",
@@ -2782,6 +3142,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-09",
@@ -2797,6 +3159,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-09",
@@ -2812,6 +3176,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-09",
@@ -2827,6 +3193,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-09",
@@ -2842,6 +3210,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-09",
@@ -2857,6 +3227,8 @@
     "NV"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$98,600/yr",
    "season": null,
    "posted": "2026-12-09",
@@ -2872,6 +3244,8 @@
     "OK"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$98,600/yr",
    "season": null,
    "posted": "2026-12-09",
@@ -2887,6 +3261,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-09",
@@ -2916,6 +3292,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-08",
@@ -2931,6 +3309,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000/yr",
    "season": null,
    "posted": "2026-12-08",
@@ -2946,6 +3326,8 @@
     "OR"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-08",
@@ -2961,6 +3343,8 @@
     "OK"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-08",
@@ -2976,6 +3360,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-08",
@@ -2991,6 +3377,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$41,600–$62,400/yr",
    "season": null,
    "posted": "2026-12-08",
@@ -3006,6 +3394,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-08",
@@ -3021,6 +3411,8 @@
     "CT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-08",
@@ -3036,6 +3428,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-08",
@@ -3051,6 +3445,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-08",
@@ -3066,6 +3462,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-08",
@@ -3081,6 +3479,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-08",
@@ -3096,6 +3496,8 @@
     "MS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-08",
@@ -3111,6 +3513,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$34/hr",
    "season": null,
    "posted": "2026-12-08",
@@ -3122,6 +3526,8 @@
    "places": [],
    "states": [],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-08",
@@ -3137,6 +3543,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-12-08",
@@ -3152,6 +3560,8 @@
     "CT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-12-08",
@@ -3167,6 +3577,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-12-08",
@@ -3182,6 +3594,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,168.00–$95,000.00/yr",
    "season": null,
    "posted": "2026-12-07",
@@ -3212,6 +3626,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-07",
@@ -3233,6 +3649,8 @@
     "AR"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-07",
@@ -3248,6 +3666,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-07",
@@ -3263,6 +3683,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-07",
@@ -3278,6 +3700,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$35,152–$75,000/yr",
    "season": null,
    "posted": "2026-12-07",
@@ -3293,6 +3717,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25.00/hr",
    "season": null,
    "posted": "2026-12-07",
@@ -3308,6 +3734,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$57,824/yr",
    "season": null,
    "posted": "2026-12-07",
@@ -3323,6 +3751,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$35,000–$125,000/yr",
    "season": null,
    "posted": "2026-12-07",
@@ -3338,6 +3768,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-07",
@@ -3353,6 +3785,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-12-07",
@@ -3368,6 +3802,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-12-07",
@@ -3383,6 +3819,8 @@
     "UT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$65,000/yr",
    "season": null,
    "posted": "2026-12-05",
@@ -3398,6 +3836,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$65,000/yr",
    "season": null,
    "posted": "2026-12-05",
@@ -3413,6 +3853,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-12-05",
@@ -3428,6 +3870,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-04",
@@ -3443,6 +3887,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-04",
@@ -3466,6 +3912,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-04",
@@ -3481,6 +3929,8 @@
     "AR"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000/yr",
    "season": null,
    "posted": "2026-12-04",
@@ -3496,6 +3946,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-04",
@@ -3511,6 +3963,8 @@
     "WI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-04",
@@ -3526,6 +3980,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-04",
@@ -3541,6 +3997,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$60,000–$70,000/yr",
    "season": null,
    "posted": "2026-12-04",
@@ -3556,6 +4014,8 @@
     "WI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$98,800/yr",
    "season": null,
    "posted": "2026-12-04",
@@ -3571,6 +4031,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "up to $134,000/yr",
    "season": null,
    "posted": "2026-12-04",
@@ -3586,6 +4048,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-03",
@@ -3603,6 +4067,8 @@
     "RI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$58,800/yr",
    "season": null,
    "posted": "2026-12-03",
@@ -3618,6 +4084,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$19.95–$22.05/hr",
    "season": null,
    "posted": "2026-12-03",
@@ -3633,6 +4101,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-03",
@@ -3648,6 +4118,8 @@
     "MS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-03",
@@ -3663,6 +4135,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-03",
@@ -3678,6 +4152,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-03",
@@ -3693,6 +4169,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-03",
@@ -3708,6 +4186,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-03",
@@ -3723,6 +4203,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-03",
@@ -3738,6 +4220,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20.00–$23.00/hr",
    "season": null,
    "posted": "2026-12-03",
@@ -3753,6 +4237,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,400–$88,200/yr",
    "season": null,
    "posted": "2026-12-03",
@@ -3768,6 +4254,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000–$85,000/yr",
    "season": null,
    "posted": "2026-12-03",
@@ -3783,6 +4271,8 @@
     "IA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-12-03",
@@ -3798,6 +4288,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-12-03",
@@ -3813,6 +4305,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$87,188–$119,906/yr",
    "season": null,
    "posted": "2026-12-03",
@@ -3828,6 +4322,8 @@
     "WI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-02",
@@ -3843,6 +4339,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-02",
@@ -3858,6 +4356,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000–$95,000/yr",
    "season": null,
    "posted": "2026-12-02",
@@ -3881,6 +4381,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-02",
@@ -3897,6 +4399,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-02",
@@ -3912,6 +4416,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-02",
@@ -3931,6 +4437,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-02",
@@ -3954,6 +4462,8 @@
     "CT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-02",
@@ -3969,6 +4479,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-02",
@@ -3984,6 +4496,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-02",
@@ -3999,6 +4513,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-02",
@@ -4014,6 +4530,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-02",
@@ -4029,6 +4547,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-02",
@@ -4044,6 +4564,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-02",
@@ -4059,6 +4581,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-02",
@@ -4074,6 +4598,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-02",
@@ -4089,6 +4615,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$98,600/yr",
    "season": null,
    "posted": "2026-12-02",
@@ -4104,6 +4632,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$58,500/yr",
    "season": null,
    "posted": "2026-12-02",
@@ -4119,6 +4649,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-02",
@@ -4134,6 +4666,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-02",
@@ -4149,6 +4683,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-02",
@@ -4164,6 +4700,8 @@
     "KS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-01",
@@ -4179,6 +4717,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20.35–$30.53/hr",
    "season": null,
    "posted": "2026-12-01",
@@ -4194,6 +4734,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-01",
@@ -4209,6 +4751,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$19.95–$22.05/hr",
    "season": null,
    "posted": "2026-12-01",
@@ -4224,6 +4768,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-01",
@@ -4239,6 +4785,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$19.95–$22.05/hr",
    "season": null,
    "posted": "2026-12-01",
@@ -4254,6 +4802,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-01",
@@ -4269,6 +4819,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-01",
@@ -4284,6 +4836,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$89,800/yr",
    "season": null,
    "posted": "2026-12-01",
@@ -4299,6 +4853,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$52,000/yr",
    "season": null,
    "posted": "2026-12-01",
@@ -4314,6 +4870,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$52,000/yr",
    "season": null,
    "posted": "2026-12-01",
@@ -4329,6 +4887,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,745/yr",
    "season": null,
    "posted": "2026-12-01",
@@ -4344,6 +4904,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$52,000/yr",
    "season": null,
    "posted": "2026-12-01",
@@ -4359,6 +4921,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$52,000/yr",
    "season": null,
    "posted": "2026-12-01",
@@ -4374,6 +4938,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$52,000/yr",
    "season": null,
    "posted": "2026-12-01",
@@ -4389,6 +4955,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,745/yr",
    "season": null,
    "posted": "2026-12-01",
@@ -4404,6 +4972,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$15.01–$20/hr",
    "season": null,
    "posted": "2026-12-01",
@@ -4419,6 +4989,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-01",
@@ -4434,6 +5006,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-01",
@@ -4449,6 +5023,8 @@
     "WY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-12-01",
@@ -4464,6 +5040,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-12-01",
@@ -4479,6 +5057,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-30",
@@ -4500,6 +5080,8 @@
     "NM"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-30",
@@ -4515,6 +5097,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-30",
@@ -4530,6 +5114,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-30",
@@ -4545,6 +5131,8 @@
     "AL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25.00/hr",
    "season": null,
    "posted": "2026-11-30",
@@ -4560,6 +5148,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-30",
@@ -4575,6 +5165,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-30",
@@ -4588,6 +5180,8 @@
    ],
    "states": [],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-30",
@@ -4603,6 +5197,8 @@
     "WA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$91,000/yr",
    "season": null,
    "posted": "2026-11-30",
@@ -4618,6 +5214,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20.00/hr",
    "season": null,
    "posted": "2026-11-30",
@@ -4633,6 +5231,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-30",
@@ -4648,6 +5248,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-26",
@@ -4663,6 +5265,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-26",
@@ -4678,6 +5282,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$27/hr",
    "season": null,
    "posted": "2026-11-26",
@@ -4693,6 +5299,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$27/hr",
    "season": null,
    "posted": "2026-11-26",
@@ -4708,6 +5316,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-26",
@@ -4723,6 +5333,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-26",
@@ -4738,6 +5350,8 @@
     "WI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-26",
@@ -4753,6 +5367,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-26",
@@ -4768,6 +5384,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-26",
@@ -4779,6 +5397,8 @@
    "places": [],
    "states": [],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "up to $137,000/yr",
    "season": null,
    "posted": "2026-11-26",
@@ -4794,6 +5414,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "up to $137,000/yr",
    "season": null,
    "posted": "2026-11-26",
@@ -4809,6 +5431,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$52,000/yr",
    "season": null,
    "posted": "2026-11-25",
@@ -4824,6 +5448,8 @@
     "AL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-25",
@@ -4839,6 +5465,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$34,000/yr",
    "season": null,
    "posted": "2026-11-25",
@@ -4854,6 +5482,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-24",
@@ -4892,6 +5522,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-24",
@@ -4913,6 +5545,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,100/yr",
    "season": null,
    "posted": "2026-11-24",
@@ -4934,6 +5568,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,100/yr",
    "season": null,
    "posted": "2026-11-24",
@@ -4951,6 +5587,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-11-24",
@@ -4969,6 +5607,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-11-24",
@@ -5007,6 +5647,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-24",
@@ -5029,6 +5671,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-24",
@@ -5048,6 +5692,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-24",
@@ -5081,6 +5727,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-24",
@@ -5106,6 +5754,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-24",
@@ -5132,6 +5782,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-24",
@@ -5155,6 +5807,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-24",
@@ -5182,6 +5836,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$61,000/yr",
    "season": null,
    "posted": "2026-11-24",
@@ -5200,6 +5856,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$61,000/yr",
    "season": null,
    "posted": "2026-11-24",
@@ -5218,6 +5876,8 @@
     "NH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,100/yr",
    "season": null,
    "posted": "2026-11-24",
@@ -5238,6 +5898,8 @@
     "VT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,100/yr",
    "season": null,
    "posted": "2026-11-24",
@@ -5257,6 +5919,8 @@
     "NH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,100/yr",
    "season": null,
    "posted": "2026-11-24",
@@ -5277,6 +5941,8 @@
     "NH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,100/yr",
    "season": null,
    "posted": "2026-11-24",
@@ -5297,6 +5963,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-11-24",
@@ -5316,6 +5984,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-11-24",
@@ -5335,6 +6005,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-11-24",
@@ -5360,6 +6032,8 @@
     "ME"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-24",
@@ -5381,6 +6055,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-24",
@@ -5406,6 +6082,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-24",
@@ -5432,6 +6110,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-24",
@@ -5459,6 +6139,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-24",
@@ -5478,6 +6160,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$61,000/yr",
    "season": null,
    "posted": "2026-11-24",
@@ -5498,6 +6182,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$61,000/yr",
    "season": null,
    "posted": "2026-11-24",
@@ -5524,6 +6210,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-24",
@@ -5539,6 +6227,8 @@
     "DC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$38,272–$84,000/yr",
    "season": null,
    "posted": "2026-11-24",
@@ -5554,6 +6244,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20/hr",
    "season": null,
    "posted": "2026-11-24",
@@ -5569,6 +6261,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-24",
@@ -5584,6 +6278,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-24",
@@ -5599,6 +6295,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-11-24",
@@ -5614,6 +6312,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-11-24",
@@ -5635,6 +6335,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$61,000/yr",
    "season": null,
    "posted": "2026-11-23",
@@ -5660,6 +6362,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$61,000/yr",
    "season": null,
    "posted": "2026-11-23",
@@ -5675,6 +6379,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-23",
@@ -5690,6 +6396,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-23",
@@ -5705,6 +6413,8 @@
     "KS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-23",
@@ -5720,6 +6430,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-23",
@@ -5735,6 +6447,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-23",
@@ -5750,6 +6464,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-23",
@@ -5765,6 +6481,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$19.00–$22.00/hr",
    "season": null,
    "posted": "2026-11-23",
@@ -5780,6 +6498,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-23",
@@ -5795,6 +6515,8 @@
     "KS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-21",
@@ -5810,6 +6532,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-20",
@@ -5825,6 +6549,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-20",
@@ -5840,6 +6566,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-20",
@@ -5856,6 +6584,8 @@
     "NV"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-20",
@@ -5871,6 +6601,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$69,500/yr",
    "season": null,
    "posted": "2026-11-20",
@@ -5886,6 +6618,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20.35–$30.53/hr",
    "season": null,
    "posted": "2026-11-20",
@@ -5901,6 +6635,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-20",
@@ -5916,6 +6652,8 @@
     "OK"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-20",
@@ -5931,6 +6669,8 @@
     "UT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$26–$28/hr",
    "season": null,
    "posted": "2026-11-20",
@@ -5946,6 +6686,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-20",
@@ -5961,6 +6703,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-20",
@@ -5976,6 +6720,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-19",
@@ -5991,6 +6737,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-19",
@@ -6006,6 +6754,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-19",
@@ -6021,6 +6771,8 @@
     "MS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-19",
@@ -6036,6 +6788,8 @@
     "MS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-19",
@@ -6051,6 +6805,8 @@
     "DE"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-19",
@@ -6066,6 +6822,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-19",
@@ -6081,6 +6839,8 @@
     "IA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-11-19",
@@ -6096,6 +6856,8 @@
     "IA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-11-19",
@@ -6111,6 +6873,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-19",
@@ -6126,6 +6890,8 @@
     "NV"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-18",
@@ -6141,6 +6907,8 @@
     "WA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$29.05–$41.85/hr",
    "season": null,
    "posted": "2026-11-18",
@@ -6156,6 +6924,8 @@
     "ID"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-18",
@@ -6173,6 +6943,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-18",
@@ -6188,6 +6960,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-18",
@@ -6203,6 +6977,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20.35–$30.53/hr",
    "season": null,
    "posted": "2026-11-18",
@@ -6218,6 +6994,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-18",
@@ -6233,6 +7011,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-18",
@@ -6248,6 +7028,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-18",
@@ -6263,6 +7045,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-18",
@@ -6278,6 +7062,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-18",
@@ -6293,6 +7079,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$24.04/hr",
    "season": null,
    "posted": "2026-11-18",
@@ -6308,6 +7096,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$24.00/hr",
    "season": null,
    "posted": "2026-11-18",
@@ -6323,6 +7113,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$168.07/day",
    "season": null,
    "posted": "2026-11-18",
@@ -6338,6 +7130,8 @@
     "IA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$26.85–$32.21/hr",
    "season": null,
    "posted": "2026-11-17",
@@ -6353,6 +7147,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-17",
@@ -6380,6 +7176,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-17",
@@ -6395,6 +7193,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-17",
@@ -6410,6 +7210,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-17",
@@ -6425,6 +7227,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$33.42/hr",
    "season": null,
    "posted": "2026-11-17",
@@ -6440,6 +7244,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-17",
@@ -6455,6 +7261,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6470,6 +7278,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6485,6 +7295,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6500,6 +7312,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6515,6 +7329,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6530,6 +7346,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6545,6 +7363,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6560,6 +7380,8 @@
     "RI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6575,6 +7397,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6590,6 +7414,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6605,6 +7431,8 @@
     "AL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6620,6 +7448,8 @@
     "CT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6635,6 +7465,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6650,6 +7482,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6665,6 +7499,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6680,6 +7516,8 @@
     "KS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6695,6 +7533,8 @@
     "CT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6710,6 +7550,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6725,6 +7567,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6740,6 +7584,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6755,6 +7601,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6770,6 +7618,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6785,6 +7635,8 @@
     "WI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6800,6 +7652,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6815,6 +7669,8 @@
     "WI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6830,6 +7686,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6845,6 +7703,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6860,6 +7720,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6875,6 +7737,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6890,6 +7754,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6905,6 +7771,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6920,6 +7788,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6935,6 +7805,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6950,6 +7822,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6965,6 +7839,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6980,6 +7856,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -6995,6 +7873,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7010,6 +7890,8 @@
     "KY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7025,6 +7907,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7040,6 +7924,8 @@
     "NE"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7055,6 +7941,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7070,6 +7958,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7085,6 +7975,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7100,6 +7992,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7115,6 +8009,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7130,6 +8026,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7145,6 +8043,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7160,6 +8060,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7175,6 +8077,8 @@
     "ME"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7190,6 +8094,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7205,6 +8111,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7220,6 +8128,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7235,6 +8145,8 @@
     "DC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7250,6 +8162,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7265,6 +8179,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7280,6 +8196,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7295,6 +8213,8 @@
     "NV"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7310,6 +8230,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7326,6 +8248,8 @@
     "WI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7341,6 +8265,8 @@
     "IA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7356,6 +8282,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7371,6 +8299,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7386,6 +8316,8 @@
     "UT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7401,6 +8333,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7416,6 +8350,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7431,6 +8367,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7446,6 +8384,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7461,6 +8401,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7476,6 +8418,8 @@
     "OK"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7491,6 +8435,8 @@
     "KY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7506,6 +8452,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7521,6 +8469,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7536,6 +8486,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7551,6 +8503,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7566,6 +8520,8 @@
     "NH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7581,6 +8537,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7596,6 +8554,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7611,6 +8571,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7626,6 +8588,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7641,6 +8605,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7656,6 +8622,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7671,6 +8639,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7686,6 +8656,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-17",
@@ -7701,6 +8673,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-17",
@@ -7716,6 +8690,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-17",
@@ -7731,6 +8707,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-17",
@@ -7746,6 +8724,8 @@
     "KY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-17",
@@ -7761,6 +8741,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$112–$140/day",
    "season": null,
    "posted": "2026-11-17",
@@ -7776,6 +8758,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$112–$140/day",
    "season": null,
    "posted": "2026-11-17",
@@ -7787,6 +8771,8 @@
    "places": [],
    "states": [],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-17",
@@ -7798,6 +8784,8 @@
    "places": [],
    "states": [],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-17",
@@ -7809,6 +8797,8 @@
    "places": [],
    "states": [],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$65,000–$85,000/yr",
    "season": null,
    "posted": "2026-11-17",
@@ -7828,6 +8818,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-16",
@@ -7843,6 +8835,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-16",
@@ -7858,6 +8852,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$28–$30/hr",
    "season": null,
    "posted": "2026-11-16",
@@ -7873,6 +8869,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25.00/hr",
    "season": null,
    "posted": "2026-11-16",
@@ -7888,6 +8886,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$21.63/hr",
    "season": null,
    "posted": "2026-11-16",
@@ -7903,6 +8903,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$21.64/hr",
    "season": null,
    "posted": "2026-11-16",
@@ -7918,6 +8920,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$40.80/hr",
    "season": null,
    "posted": "2026-11-16",
@@ -7933,6 +8937,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$34/hr",
    "season": null,
    "posted": "2026-11-16",
@@ -7948,6 +8954,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-16",
@@ -7963,6 +8971,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-16",
@@ -7978,6 +8988,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-16",
@@ -7993,6 +9005,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-16",
@@ -8008,6 +9022,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-16",
@@ -8023,6 +9039,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-16",
@@ -8038,6 +9056,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$89,000/yr",
    "season": null,
    "posted": "2026-11-15",
@@ -8053,6 +9073,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,600–$107,400/yr",
    "season": null,
    "posted": "2026-11-15",
@@ -8068,6 +9090,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$48,188–$59,526.50/yr",
    "season": null,
    "posted": "2026-11-14",
@@ -8083,6 +9107,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,100/yr",
    "season": null,
    "posted": "2026-11-13",
@@ -8098,6 +9124,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20.35–$30.53/hr",
    "season": null,
    "posted": "2026-11-13",
@@ -8113,6 +9141,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20.35–$30.53/hr",
    "season": null,
    "posted": "2026-11-13",
@@ -8128,6 +9158,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-13",
@@ -8143,6 +9175,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-13",
@@ -8158,6 +9192,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$34/hr",
    "season": null,
    "posted": "2026-11-13",
@@ -8173,6 +9209,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$34/hr",
    "season": null,
    "posted": "2026-11-13",
@@ -8188,6 +9226,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$40.80/hr",
    "season": null,
    "posted": "2026-11-13",
@@ -8203,6 +9243,8 @@
     "AR"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-13",
@@ -8218,6 +9260,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-13",
@@ -8233,6 +9277,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-13",
@@ -8248,6 +9294,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-13",
@@ -8263,6 +9311,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-13",
@@ -8278,6 +9328,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-13",
@@ -8308,6 +9360,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-12",
@@ -8342,6 +9396,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-12",
@@ -8357,6 +9413,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-12",
@@ -8372,6 +9430,8 @@
     "OR"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$21.00/hr",
    "season": null,
    "posted": "2026-11-12",
@@ -8387,6 +9447,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-12",
@@ -8402,6 +9464,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-12",
@@ -8417,6 +9481,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-12",
@@ -8432,6 +9498,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-12",
@@ -8447,6 +9515,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-12",
@@ -8462,6 +9532,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-12",
@@ -8477,6 +9549,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-12",
@@ -8492,6 +9566,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-12",
@@ -8507,6 +9583,8 @@
     "NM"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-12",
@@ -8522,6 +9600,8 @@
     "IA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-12",
@@ -8537,6 +9617,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-12",
@@ -8552,6 +9634,8 @@
     "NM"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-12",
@@ -8567,6 +9651,8 @@
     "ND"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-12",
@@ -8582,6 +9668,8 @@
     "SD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-12",
@@ -8597,6 +9685,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20.00–$30.00/hr",
    "season": null,
    "posted": "2026-11-12",
@@ -8612,6 +9702,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-12",
@@ -8627,6 +9719,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-12",
@@ -8642,6 +9736,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-11",
@@ -8657,6 +9753,8 @@
     "WI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-11",
@@ -8672,6 +9770,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000/yr",
    "season": null,
    "posted": "2026-11-11",
@@ -8687,6 +9787,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-11",
@@ -8702,6 +9804,8 @@
     "CT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-11",
@@ -8717,6 +9821,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-11",
@@ -8732,6 +9838,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-11",
@@ -8747,6 +9855,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-11",
@@ -8762,6 +9872,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-11",
@@ -8777,6 +9889,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-11",
@@ -8792,6 +9906,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-11",
@@ -8807,6 +9923,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$34/hr",
    "season": null,
    "posted": "2026-11-11",
@@ -8822,6 +9940,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$34/hr",
    "season": null,
    "posted": "2026-11-11",
@@ -8837,6 +9957,8 @@
     "NV"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$34/hr",
    "season": null,
    "posted": "2026-11-11",
@@ -8852,6 +9974,8 @@
     "SD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-11",
@@ -8867,6 +9991,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-11",
@@ -8882,6 +10008,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-11",
@@ -8897,6 +10025,8 @@
     "UT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-11",
@@ -8912,6 +10042,8 @@
     "WA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-11",
@@ -8927,6 +10059,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-11-11",
@@ -8942,6 +10076,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-10",
@@ -8959,6 +10095,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -8974,6 +10112,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-10",
@@ -8989,6 +10129,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-10",
@@ -9004,6 +10146,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$21.63/hr",
    "season": null,
    "posted": "2026-11-10",
@@ -9019,6 +10163,8 @@
     "IA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$19.92/hr",
    "season": null,
    "posted": "2026-11-10",
@@ -9034,6 +10180,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$57,530/yr OTE",
    "season": null,
    "posted": "2026-11-10",
@@ -9049,6 +10197,8 @@
     "IA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9064,6 +10214,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$57,530/yr OTE",
    "season": null,
    "posted": "2026-11-10",
@@ -9079,6 +10231,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9094,6 +10248,8 @@
     "DE"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$57,530/yr OTE",
    "season": null,
    "posted": "2026-11-10",
@@ -9109,6 +10265,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$57,530/yr OTE",
    "season": null,
    "posted": "2026-11-10",
@@ -9124,6 +10282,8 @@
     "SD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9139,6 +10299,8 @@
     "IA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9154,6 +10316,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9169,6 +10333,8 @@
     "IA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9184,6 +10350,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$57,530/yr OTE",
    "season": null,
    "posted": "2026-11-10",
@@ -9199,6 +10367,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9214,6 +10384,8 @@
     "IA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9229,6 +10401,8 @@
     "NE"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9244,6 +10418,8 @@
     "DE"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$57,530/yr OTE",
    "season": null,
    "posted": "2026-11-10",
@@ -9259,6 +10435,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$57,530/yr OTE",
    "season": null,
    "posted": "2026-11-10",
@@ -9274,6 +10452,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9289,6 +10469,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$57,530/yr OTE",
    "season": null,
    "posted": "2026-11-10",
@@ -9304,6 +10486,8 @@
     "NE"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9319,6 +10503,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9334,6 +10520,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9349,6 +10537,8 @@
     "IA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9364,6 +10554,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$57,530/yr OTE",
    "season": null,
    "posted": "2026-11-10",
@@ -9379,6 +10571,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9394,6 +10588,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9409,6 +10605,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9424,6 +10622,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$57,530/yr OTE",
    "season": null,
    "posted": "2026-11-10",
@@ -9439,6 +10639,8 @@
     "IA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$49,202.40/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9454,6 +10656,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$57,530/yr OTE",
    "season": null,
    "posted": "2026-11-10",
@@ -9469,6 +10673,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,105/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9484,6 +10690,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$52,000/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9499,6 +10707,8 @@
     "OK"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$47,500–$55,547/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9514,6 +10724,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$23.28/hr",
    "season": null,
    "posted": "2026-11-10",
@@ -9529,6 +10741,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9544,6 +10758,8 @@
     "KS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$47,500–$55,547/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9559,6 +10775,8 @@
     "OR"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,007/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9574,6 +10792,8 @@
     "WA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9589,6 +10809,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$52,500/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9604,6 +10826,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,024/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9619,6 +10843,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$47,500–$55,547/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9634,6 +10860,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9649,6 +10877,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$52,000/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9664,6 +10894,8 @@
     "AR"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$47,500–$55,547/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9679,6 +10911,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-10",
@@ -9694,6 +10928,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-10",
@@ -9709,6 +10945,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-10",
@@ -9724,6 +10962,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-10",
@@ -9739,6 +10979,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-10",
@@ -9754,6 +10996,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-10",
@@ -9769,6 +11013,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$60,000/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9784,6 +11030,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$60,000/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9799,6 +11047,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$60,000/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9814,6 +11064,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$60,000/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9829,6 +11081,8 @@
     "KY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-10",
@@ -9844,6 +11098,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-10",
@@ -9859,6 +11115,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$60,000/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9874,6 +11132,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-10",
@@ -9889,6 +11149,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$66,400–$78,500/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9904,6 +11166,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$28.00–$40.00/hr",
    "season": null,
    "posted": "2026-11-10",
@@ -9919,6 +11183,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$28.00–$40.00/hr",
    "season": null,
    "posted": "2026-11-10",
@@ -9934,6 +11200,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$28.00–$40.00/hr",
    "season": null,
    "posted": "2026-11-10",
@@ -9949,6 +11217,8 @@
     "NV"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-10",
@@ -9964,6 +11234,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-10",
@@ -9979,6 +11251,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-10",
@@ -9994,6 +11268,8 @@
     "AL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-10",
@@ -10009,6 +11285,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-10",
@@ -10022,6 +11300,8 @@
    ],
    "states": [],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$63,448–$82,482/yr",
    "season": null,
    "posted": "2026-11-09",
@@ -10037,6 +11317,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-11-09",
@@ -10052,6 +11334,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$27.85/hr",
    "season": null,
    "posted": "2026-11-09",
@@ -10067,6 +11351,8 @@
     "MS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-09",
@@ -10082,6 +11368,8 @@
     "MT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$40,500–$72,500/yr",
    "season": null,
    "posted": "2026-11-09",
@@ -10097,6 +11385,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20.00–$22.00/hr",
    "season": null,
    "posted": "2026-11-09",
@@ -10112,6 +11402,8 @@
     "WI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-09",
@@ -10127,6 +11419,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-09",
@@ -10142,6 +11436,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-09",
@@ -10157,6 +11453,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-09",
@@ -10172,6 +11470,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-09",
@@ -10187,6 +11487,8 @@
     "IA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-09",
@@ -10202,6 +11504,8 @@
     "KY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-09",
@@ -10217,6 +11521,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-09",
@@ -10232,6 +11538,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-09",
@@ -10247,6 +11555,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-09",
@@ -10262,6 +11572,8 @@
     "NM"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-09",
@@ -10277,6 +11589,8 @@
     "OR"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-09",
@@ -10292,6 +11606,8 @@
     "WA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-09",
@@ -10307,6 +11623,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-09",
@@ -10322,6 +11640,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$45,000/yr",
    "season": null,
    "posted": "2026-11-09",
@@ -10337,6 +11657,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-11-09",
@@ -10352,6 +11674,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$51,400–$79,200/yr",
    "season": null,
    "posted": "2026-11-08",
@@ -10367,6 +11691,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$61,300–$140,900/yr OTE",
    "season": null,
    "posted": "2026-11-07",
@@ -10386,6 +11712,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10412,6 +11740,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000.00/yr",
    "season": null,
    "posted": "2026-11-07",
@@ -10440,6 +11770,8 @@
     "WI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10460,6 +11792,8 @@
     "SD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10490,6 +11824,8 @@
     "IA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10521,6 +11857,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10546,6 +11884,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10570,6 +11910,8 @@
     "MT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10604,6 +11946,8 @@
     "WI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10629,6 +11973,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10644,6 +11990,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25.00/hr",
    "season": null,
    "posted": "2026-11-07",
@@ -10659,6 +12007,8 @@
     "AL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25.00/hr",
    "season": null,
    "posted": "2026-11-07",
@@ -10674,6 +12024,8 @@
     "ME"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$27.85/hr",
    "season": null,
    "posted": "2026-11-07",
@@ -10689,6 +12041,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10704,6 +12058,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-07",
@@ -10719,6 +12075,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10734,6 +12092,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25.00/hr",
    "season": null,
    "posted": "2026-11-07",
@@ -10749,6 +12109,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10764,6 +12126,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10779,6 +12143,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10794,6 +12160,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25.00/hr",
    "season": null,
    "posted": "2026-11-07",
@@ -10809,6 +12177,8 @@
     "MS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10824,6 +12194,8 @@
     "AL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10839,6 +12211,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10854,6 +12228,8 @@
     "AL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10869,6 +12245,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10884,6 +12262,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10899,6 +12279,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10914,6 +12296,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10929,6 +12313,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$26.44/hr",
    "season": null,
    "posted": "2026-11-07",
@@ -10944,6 +12330,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$26.44/hr",
    "season": null,
    "posted": "2026-11-07",
@@ -10959,6 +12347,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10974,6 +12364,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-07",
@@ -10989,6 +12381,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$15.41–$20/hr",
    "season": null,
    "posted": "2026-11-07",
@@ -11004,6 +12398,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20/hr",
    "season": null,
    "posted": "2026-11-07",
@@ -11019,6 +12415,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$15.98–$20/hr",
    "season": null,
    "posted": "2026-11-07",
@@ -11034,6 +12432,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$7.75–$20/hr",
    "season": null,
    "posted": "2026-11-07",
@@ -11049,6 +12449,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$16.91–$20/hr",
    "season": null,
    "posted": "2026-11-07",
@@ -11064,6 +12466,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$12.78–$20/hr",
    "season": null,
    "posted": "2026-11-07",
@@ -11079,6 +12483,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$15.01–$20/hr",
    "season": null,
    "posted": "2026-11-07",
@@ -11094,6 +12500,8 @@
     "NE"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$15.01–$20/hr",
    "season": null,
    "posted": "2026-11-07",
@@ -11109,6 +12517,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$7.75–$20/hr",
    "season": null,
    "posted": "2026-11-07",
@@ -11124,6 +12534,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$15.01–$20/hr",
    "season": null,
    "posted": "2026-11-07",
@@ -11139,6 +12551,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$16.91–$20/hr",
    "season": null,
    "posted": "2026-11-07",
@@ -11155,6 +12569,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,100/yr",
    "season": null,
    "posted": "2026-11-06",
@@ -11170,6 +12586,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-11-06",
@@ -11185,6 +12603,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-06",
@@ -11200,6 +12620,8 @@
     "DC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-06",
@@ -11215,6 +12637,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-06",
@@ -11230,6 +12654,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-06",
@@ -11245,6 +12671,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-06",
@@ -11260,6 +12688,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-06",
@@ -11275,6 +12705,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-06",
@@ -11290,6 +12722,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-06",
@@ -11305,6 +12739,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-06",
@@ -11320,6 +12756,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-06",
@@ -11335,6 +12773,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-06",
@@ -11350,6 +12790,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-06",
@@ -11365,6 +12807,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-06",
@@ -11380,6 +12824,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-06",
@@ -11395,6 +12841,8 @@
     "CT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-06",
@@ -11410,6 +12858,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-06",
@@ -11425,6 +12875,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-06",
@@ -11440,6 +12892,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-05",
@@ -11455,6 +12909,8 @@
     "WI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-05",
@@ -11470,6 +12926,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000–$95,000/yr",
    "season": null,
    "posted": "2026-11-05",
@@ -11485,6 +12943,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-05",
@@ -11502,6 +12962,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-05",
@@ -11517,6 +12979,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-05",
@@ -11532,6 +12996,8 @@
     "IA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-05",
@@ -11547,6 +13013,8 @@
     "NH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-05",
@@ -11562,6 +13030,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-05",
@@ -11577,6 +13047,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000/yr",
    "season": "Summer 2027",
    "posted": "2026-11-05",
@@ -11592,6 +13064,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-05",
@@ -11607,6 +13081,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-05",
@@ -11622,6 +13098,8 @@
     "OK"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-05",
@@ -11637,6 +13115,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-05",
@@ -11652,6 +13132,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-05",
@@ -11667,6 +13149,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-05",
@@ -11682,6 +13166,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-05",
@@ -11697,6 +13183,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-05",
@@ -11712,6 +13200,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-05",
@@ -11727,6 +13217,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$32.75–$52.40/hr",
    "season": null,
    "posted": "2026-11-04",
@@ -11742,6 +13234,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$21.63–$30.96/hr",
    "season": null,
    "posted": "2026-11-04",
@@ -11757,6 +13251,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$28–$30/hr",
    "season": null,
    "posted": "2026-11-04",
@@ -11772,6 +13268,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$28–$30/hr",
    "season": null,
    "posted": "2026-11-04",
@@ -11787,6 +13285,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$28–$30/hr",
    "season": null,
    "posted": "2026-11-04",
@@ -11802,6 +13302,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$31,200–$80,500/yr",
    "season": null,
    "posted": "2026-11-04",
@@ -11817,6 +13319,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-11-04",
@@ -11832,6 +13336,8 @@
     "DE"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25.00/hr",
    "season": null,
    "posted": "2026-11-04",
@@ -11847,6 +13353,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-11-04",
@@ -11862,6 +13370,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$62,800–$83,700/yr",
    "season": null,
    "posted": "2026-11-03",
@@ -11881,6 +13391,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-11-03",
@@ -11896,6 +13408,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-03",
@@ -11911,6 +13425,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-03",
@@ -11926,6 +13442,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-03",
@@ -11941,6 +13459,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-03",
@@ -11956,6 +13476,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-03",
@@ -11971,6 +13493,8 @@
     "WI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-03",
@@ -11986,6 +13510,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-11-03",
@@ -12001,6 +13527,8 @@
     "OK"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$40,500–$72,500/yr",
    "season": null,
    "posted": "2026-11-03",
@@ -12016,6 +13544,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$21.50/hr",
    "season": null,
    "posted": "2026-11-03",
@@ -12031,6 +13561,8 @@
     "OR"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$34/hr",
    "season": null,
    "posted": "2026-11-03",
@@ -12046,6 +13578,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-11-03",
@@ -12061,6 +13595,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-02",
@@ -12076,6 +13612,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-02",
@@ -12087,6 +13625,8 @@
    "places": [],
    "states": [],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-11-02",
@@ -12102,6 +13642,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-11-02",
@@ -12117,6 +13659,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-02",
@@ -12132,6 +13676,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-02",
@@ -12147,6 +13693,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$21.63/hr",
    "season": null,
    "posted": "2026-11-02",
@@ -12162,6 +13710,8 @@
     "KS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-02",
@@ -12177,6 +13727,8 @@
     "OK"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-02",
@@ -12192,6 +13744,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-02",
@@ -12207,6 +13761,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$78,500/yr",
    "season": null,
    "posted": "2026-11-02",
@@ -12222,6 +13778,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-02",
@@ -12237,6 +13795,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-02",
@@ -12252,6 +13812,8 @@
     "NE"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-02",
@@ -12267,6 +13829,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-02",
@@ -12282,6 +13846,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-02",
@@ -12297,6 +13863,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-02",
@@ -12312,6 +13880,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-02",
@@ -12327,6 +13897,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-02",
@@ -12342,6 +13914,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$66,400–$78,500/yr",
    "season": null,
    "posted": "2026-11-02",
@@ -12357,6 +13931,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-02",
@@ -12372,6 +13948,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-02",
@@ -12383,6 +13961,8 @@
    "places": [],
    "states": [],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$66,400–$84,200/yr",
    "season": null,
    "posted": "2026-11-02",
@@ -12398,6 +13978,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-11-02",
@@ -12413,6 +13995,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "up to $134,000/yr",
    "season": null,
    "posted": "2026-11-02",
@@ -12428,6 +14012,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-11-01",
@@ -12443,6 +14029,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-11-01",
@@ -12458,6 +14046,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-11-01",
@@ -12473,6 +14063,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-11-01",
@@ -12488,6 +14080,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-11-01",
@@ -12503,6 +14097,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-11-01",
@@ -12518,6 +14114,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-11-01",
@@ -12533,6 +14131,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-11-01",
@@ -12548,6 +14148,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-11-01",
@@ -12563,6 +14165,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-11-01",
@@ -12578,6 +14182,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-11-01",
@@ -12593,6 +14199,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-11-01",
@@ -12608,6 +14216,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$32.75–$52.40/hr",
    "season": null,
    "posted": "2026-10-31",
@@ -12623,6 +14233,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-31",
@@ -12638,6 +14250,8 @@
     "WA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$28–$30/hr",
    "season": null,
    "posted": "2026-10-31",
@@ -12653,6 +14267,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$18.73–$28.10/hr",
    "season": null,
    "posted": "2026-10-31",
@@ -12668,6 +14284,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20.35–$30.53/hr",
    "season": null,
    "posted": "2026-10-31",
@@ -12683,6 +14301,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$89,800/yr",
    "season": null,
    "posted": "2026-10-31",
@@ -12698,6 +14318,8 @@
     "NV"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$89,800/yr",
    "season": null,
    "posted": "2026-10-31",
@@ -12713,6 +14335,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$85,000/yr",
    "season": null,
    "posted": "2026-10-31",
@@ -12728,6 +14352,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$77,500–$179,000/yr",
    "season": null,
    "posted": "2026-10-31",
@@ -12743,6 +14369,8 @@
     "NM"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$15–$20/hr OTE",
    "season": null,
    "posted": "2026-10-31",
@@ -12758,6 +14386,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$64,000/yr",
    "season": null,
    "posted": "2026-10-31",
@@ -12773,6 +14403,8 @@
     "WA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$60,000–$75,000/yr",
    "season": null,
    "posted": "2026-10-31",
@@ -12788,6 +14420,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$69,500/yr",
    "season": null,
    "posted": "2026-10-30",
@@ -12803,6 +14437,8 @@
     "IA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-30",
@@ -12818,6 +14454,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-30",
@@ -12833,6 +14471,8 @@
     "MS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-30",
@@ -12848,6 +14488,8 @@
     "AL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-30",
@@ -12863,6 +14505,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-30",
@@ -12878,6 +14522,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-30",
@@ -12893,6 +14539,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20.50/hr",
    "season": null,
    "posted": "2026-10-30",
@@ -12909,6 +14557,8 @@
     "WA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-29",
@@ -12924,6 +14574,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$31,200–$73,500/yr",
    "season": null,
    "posted": "2026-10-29",
@@ -12939,6 +14591,8 @@
     "NH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-29",
@@ -12954,6 +14608,8 @@
     "WV"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$21.63/hr",
    "season": null,
    "posted": "2026-10-29",
@@ -12970,6 +14626,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$58,000–$65,000/yr",
    "season": null,
    "posted": "2026-10-28",
@@ -12985,6 +14643,8 @@
     "CT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-28",
@@ -13000,6 +14660,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-28",
@@ -13015,6 +14677,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20.50/hr",
    "season": null,
    "posted": "2026-10-28",
@@ -13030,6 +14694,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$46,000–$48,000/yr",
    "season": null,
    "posted": "2026-10-28",
@@ -13045,6 +14711,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-27",
@@ -13060,6 +14728,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25.77–$51.63/hr",
    "season": null,
    "posted": "2026-10-27",
@@ -13075,6 +14745,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$24.03/hr",
    "season": null,
    "posted": "2026-10-27",
@@ -13090,6 +14762,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25.00/hr",
    "season": null,
    "posted": "2026-10-27",
@@ -13105,6 +14779,8 @@
     "AL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-26",
@@ -13120,6 +14796,8 @@
     "WI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-26",
@@ -13135,6 +14813,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$48,600–$81,000/yr",
    "season": null,
    "posted": "2026-10-23",
@@ -13152,6 +14832,8 @@
     "AR"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-23",
@@ -13167,6 +14849,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$51,000/yr",
    "season": null,
    "posted": "2026-10-23",
@@ -13182,6 +14866,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-23",
@@ -13197,6 +14883,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-23",
@@ -13212,6 +14900,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-22",
@@ -13227,6 +14917,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$169,010/yr",
    "season": null,
    "posted": "2026-10-22",
@@ -13242,6 +14934,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-22",
@@ -13257,6 +14951,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-22",
@@ -13272,6 +14968,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-22",
@@ -13287,6 +14985,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$24.00/hr",
    "season": null,
    "posted": "2026-10-22",
@@ -13302,6 +15002,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-10-22",
@@ -13317,6 +15019,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-10-22",
@@ -13332,6 +15036,8 @@
     "DC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-10-22",
@@ -13347,6 +15053,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-21",
@@ -13365,6 +15073,8 @@
     "ME"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-10-21",
@@ -13380,6 +15090,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-21",
@@ -13395,6 +15107,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-10-21",
@@ -13410,6 +15124,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000/yr",
    "season": "Summer 2027",
    "posted": "2026-10-21",
@@ -13425,6 +15141,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-21",
@@ -13440,6 +15158,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-20",
@@ -13455,6 +15175,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-20",
@@ -13470,6 +15192,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$70,304–$75,000/yr",
    "season": null,
    "posted": "2026-10-20",
@@ -13485,6 +15209,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000–$95,000/yr",
    "season": null,
    "posted": "2026-10-19",
@@ -13500,6 +15226,8 @@
     "DE"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000–$95,000/yr",
    "season": null,
    "posted": "2026-10-19",
@@ -13515,6 +15243,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000–$95,000/yr",
    "season": null,
    "posted": "2026-10-19",
@@ -13530,6 +15260,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000–$95,000/yr",
    "season": null,
    "posted": "2026-10-19",
@@ -13545,6 +15277,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000–$95,000/yr",
    "season": null,
    "posted": "2026-10-19",
@@ -13558,6 +15292,8 @@
    ],
    "states": [],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000–$95,000/yr",
    "season": null,
    "posted": "2026-10-19",
@@ -13573,6 +15309,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000–$95,000/yr",
    "season": null,
    "posted": "2026-10-19",
@@ -13588,6 +15326,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000–$95,000/yr",
    "season": null,
    "posted": "2026-10-19",
@@ -13603,6 +15343,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000–$95,000/yr",
    "season": null,
    "posted": "2026-10-19",
@@ -13618,6 +15360,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$58,000–$65,000/yr",
    "season": null,
    "posted": "2026-10-19",
@@ -13633,6 +15377,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$97,490/yr",
    "season": null,
    "posted": "2026-10-19",
@@ -13648,6 +15394,8 @@
     "MS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-19",
@@ -13663,6 +15411,8 @@
     "AL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-19",
@@ -13678,6 +15428,8 @@
     "MS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-19",
@@ -13693,6 +15445,8 @@
     "NH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$85,000/yr",
    "season": null,
    "posted": "2026-10-19",
@@ -13708,6 +15462,8 @@
     "WI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-19",
@@ -13723,6 +15479,8 @@
     "WA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-10-16",
@@ -13738,6 +15496,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$28–$30/hr",
    "season": null,
    "posted": "2026-10-15",
@@ -13753,6 +15513,8 @@
     "KS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-10-15",
@@ -13768,6 +15530,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-10-15",
@@ -13783,6 +15547,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-10-15",
@@ -13798,6 +15564,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-10-15",
@@ -13813,6 +15581,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-10-15",
@@ -13828,6 +15598,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-10-15",
@@ -13843,6 +15615,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$100,000/yr",
    "season": null,
    "posted": "2026-10-15",
@@ -13858,6 +15632,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-15",
@@ -13871,6 +15647,8 @@
    ],
    "states": [],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-15",
@@ -13886,6 +15664,8 @@
     "CT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$24–$26/hr",
    "season": null,
    "posted": "2026-10-15",
@@ -13901,6 +15681,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$24–$26/hr",
    "season": null,
    "posted": "2026-10-15",
@@ -13916,6 +15698,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-10-14",
@@ -13931,6 +15715,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-10-14",
@@ -13946,6 +15732,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-10-14",
@@ -13961,6 +15749,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-10-14",
@@ -13976,6 +15766,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-10-14",
@@ -13991,6 +15783,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-14",
@@ -14006,6 +15800,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-14",
@@ -14021,6 +15817,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-14",
@@ -14036,6 +15834,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-14",
@@ -14051,6 +15851,8 @@
     "MS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-14",
@@ -14066,6 +15868,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-13",
@@ -14081,6 +15885,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-13",
@@ -14092,6 +15898,8 @@
    "places": [],
    "states": [],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-10-13",
@@ -14107,6 +15915,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-13",
@@ -14122,6 +15932,8 @@
     "MS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-13",
@@ -14137,6 +15949,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-13",
@@ -14148,6 +15962,8 @@
    "places": [],
    "states": [],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$60,000–$69,000/yr",
    "season": null,
    "posted": "2026-10-13",
@@ -14163,6 +15979,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-10-13",
@@ -14178,6 +15996,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$23.42–$29.28/hr",
    "season": null,
    "posted": "2026-10-12",
@@ -14193,6 +16013,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr",
    "season": null,
    "posted": "2026-10-12",
@@ -14208,6 +16030,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-12",
@@ -14223,6 +16047,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-12",
@@ -14238,6 +16064,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-12",
@@ -14253,6 +16081,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-12",
@@ -14268,6 +16098,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-12",
@@ -14283,6 +16115,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-12",
@@ -14298,6 +16132,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-12",
@@ -14313,6 +16149,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-12",
@@ -14328,6 +16166,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-12",
@@ -14343,6 +16183,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-12",
@@ -14358,6 +16200,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-12",
@@ -14373,6 +16217,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$27/hr",
    "season": null,
    "posted": "2026-10-09",
@@ -14388,6 +16234,8 @@
     "VT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-10-09",
@@ -14403,6 +16251,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-10-09",
@@ -14418,6 +16268,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-09",
@@ -14433,6 +16285,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-09",
@@ -14448,6 +16302,8 @@
     "AL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-09",
@@ -14463,6 +16319,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-09",
@@ -14478,6 +16336,8 @@
     "AR"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-09",
@@ -14493,6 +16353,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$34,000/yr",
    "season": null,
    "posted": "2026-10-09",
@@ -14508,6 +16370,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-08",
@@ -14523,6 +16387,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-10-08",
@@ -14538,6 +16404,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20–$36/hr",
    "season": null,
    "posted": "2026-10-06",
@@ -14556,6 +16424,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-10-06",
@@ -14571,6 +16441,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$28–$30/hr",
    "season": null,
    "posted": "2026-10-06",
@@ -14586,6 +16458,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$72,000/yr",
    "season": null,
    "posted": "2026-10-06",
@@ -14601,6 +16475,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-06",
@@ -14616,6 +16492,8 @@
     "NH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$21.50/hr",
    "season": null,
    "posted": "2026-10-06",
@@ -14631,6 +16509,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20–$36/hr",
    "season": null,
    "posted": "2026-10-05",
@@ -14646,6 +16526,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000/yr",
    "season": null,
    "posted": "2026-10-05",
@@ -14661,6 +16543,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$89,000/yr",
    "season": null,
    "posted": "2026-10-05",
@@ -14676,6 +16560,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$23.00–$24.03/hr",
    "season": null,
    "posted": "2026-10-05",
@@ -14691,6 +16577,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-02",
@@ -14706,6 +16594,8 @@
     "AL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-02",
@@ -14721,6 +16611,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-02",
@@ -14736,6 +16628,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-02",
@@ -14751,6 +16645,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-02",
@@ -14766,6 +16662,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$16.00–$24.00/hr",
    "season": null,
    "posted": "2026-10-01",
@@ -14781,6 +16679,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-10-01",
@@ -14796,6 +16696,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-30",
@@ -14811,6 +16713,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$82,000/yr",
    "season": null,
    "posted": "2026-09-30",
@@ -14826,6 +16730,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$70,350–$154,800/yr",
    "season": null,
    "posted": "2026-09-30",
@@ -14841,6 +16747,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-29",
@@ -14856,6 +16764,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-29",
@@ -14871,6 +16781,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-29",
@@ -14886,6 +16798,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-29",
@@ -14901,6 +16815,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-29",
@@ -14916,6 +16832,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-29",
@@ -14931,6 +16849,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-29",
@@ -14946,6 +16866,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$16–$24/hr",
    "season": null,
    "posted": "2026-09-28",
@@ -14961,6 +16883,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-28",
@@ -14976,6 +16900,8 @@
     "AL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-28",
@@ -14991,6 +16917,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-25",
@@ -15006,6 +16934,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$32–$46.05/hr",
    "season": null,
    "posted": "2026-09-25",
@@ -15021,6 +16951,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$78,840/yr",
    "season": null,
    "posted": "2026-09-25",
@@ -15036,6 +16968,8 @@
     "MS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-25",
@@ -15051,6 +16985,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-25",
@@ -15066,6 +17002,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-25",
@@ -15081,6 +17019,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$16–$24/hr",
    "season": null,
    "posted": "2026-09-24",
@@ -15096,6 +17036,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-24",
@@ -15111,6 +17053,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$51,400–$79,200/yr",
    "season": null,
    "posted": "2026-09-24",
@@ -15126,6 +17070,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$16–$24/hr",
    "season": null,
    "posted": "2026-09-23",
@@ -15141,6 +17087,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$16–$24/hr",
    "season": null,
    "posted": "2026-09-23",
@@ -15156,6 +17104,8 @@
     "ND"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$21.63–$23.00/hr",
    "season": null,
    "posted": "2026-09-23",
@@ -15171,6 +17121,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25.00/hr",
    "season": null,
    "posted": "2026-09-22",
@@ -15186,6 +17138,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-22",
@@ -15201,6 +17155,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-22",
@@ -15216,6 +17172,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$7.75–$20/hr",
    "season": null,
    "posted": "2026-09-22",
@@ -15231,6 +17189,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$16–$24/hr",
    "season": null,
    "posted": "2026-09-21",
@@ -15246,6 +17206,8 @@
     "ND"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-09-21",
@@ -15261,6 +17223,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-21",
@@ -15276,6 +17240,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-21",
@@ -15291,6 +17257,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-21",
@@ -15306,6 +17274,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-21",
@@ -15321,6 +17291,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-21",
@@ -15337,6 +17309,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-18",
@@ -15354,6 +17328,8 @@
     "AL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-18",
@@ -15374,6 +17350,8 @@
     "AL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-18",
@@ -15389,6 +17367,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-18",
@@ -15404,6 +17384,8 @@
     "AL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-18",
@@ -15419,6 +17401,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$91,000/yr",
    "season": null,
    "posted": "2026-09-18",
@@ -15434,6 +17418,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-18",
@@ -15459,6 +17445,8 @@
     "UT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-17",
@@ -15481,6 +17469,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-17",
@@ -15503,6 +17493,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-17",
@@ -15527,6 +17519,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-17",
@@ -15542,6 +17536,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$91,000/yr",
    "season": null,
    "posted": "2026-09-17",
@@ -15557,6 +17553,8 @@
     "AK"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$91,000/yr",
    "season": null,
    "posted": "2026-09-17",
@@ -15572,6 +17570,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25.00/hr",
    "season": null,
    "posted": "2026-09-17",
@@ -15590,6 +17590,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-09-16",
@@ -15605,6 +17607,8 @@
     "UT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-16",
@@ -15620,6 +17624,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-16",
@@ -15635,6 +17641,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-16",
@@ -15650,6 +17658,8 @@
     "AL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-16",
@@ -15665,6 +17675,8 @@
     "AL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-16",
@@ -15680,6 +17692,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-16",
@@ -15695,6 +17709,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -15710,6 +17726,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -15725,6 +17743,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -15740,6 +17760,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -15755,6 +17777,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -15770,6 +17794,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -15785,6 +17811,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -15800,6 +17828,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -15815,6 +17845,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -15830,6 +17862,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -15845,6 +17879,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -15860,6 +17896,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -15875,6 +17913,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -15890,6 +17930,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -15905,6 +17947,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -15920,6 +17964,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -15935,6 +17981,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -15950,6 +17998,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -15965,6 +18015,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -15980,6 +18032,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -15995,6 +18049,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -16010,6 +18066,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -16025,6 +18083,8 @@
     "MS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -16040,6 +18100,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -16055,6 +18117,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-15",
@@ -16070,6 +18134,8 @@
     "VT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$21.00/hr",
    "season": null,
    "posted": "2026-09-15",
@@ -16087,6 +18153,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-09-14",
@@ -16118,6 +18186,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,100/yr",
    "season": null,
    "posted": "2026-09-14",
@@ -16139,6 +18209,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-09-14",
@@ -16168,6 +18240,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,100/yr",
    "season": null,
    "posted": "2026-09-14",
@@ -16190,6 +18264,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-09-14",
@@ -16213,6 +18289,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-09-14",
@@ -16237,6 +18315,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-09-14",
@@ -16252,6 +18332,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$70,304–$77,000/yr",
    "season": null,
    "posted": "2026-09-14",
@@ -16267,6 +18349,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-14",
@@ -16282,6 +18366,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-14",
@@ -16297,6 +18383,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-14",
@@ -16312,6 +18400,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-14",
@@ -16327,6 +18417,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-14",
@@ -16342,6 +18434,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-14",
@@ -16357,6 +18451,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-14",
@@ -16372,6 +18468,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-14",
@@ -16387,6 +18485,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-14",
@@ -16402,6 +18502,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-14",
@@ -16417,6 +18519,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-14",
@@ -16432,6 +18536,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-14",
@@ -16447,6 +18553,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-14",
@@ -16462,6 +18570,8 @@
     "LA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-14",
@@ -16477,6 +18587,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-10",
@@ -16492,6 +18604,8 @@
     "KY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-10",
@@ -16507,6 +18621,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20.00–$23.00/hr",
    "season": null,
    "posted": "2026-09-10",
@@ -16522,6 +18638,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "up to $107,000/yr",
    "season": null,
    "posted": "2026-09-10",
@@ -16537,6 +18655,8 @@
     "UT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$60,000–$65,000/yr",
    "season": null,
    "posted": "2026-09-09",
@@ -16552,6 +18672,8 @@
     "CT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-09",
@@ -16575,6 +18697,8 @@
     "KY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000.00/yr",
    "season": null,
    "posted": "2026-09-08",
@@ -16607,6 +18731,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-08",
@@ -16647,6 +18773,8 @@
     "KY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-08",
@@ -16681,6 +18809,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-08",
@@ -16715,6 +18845,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-08",
@@ -16754,6 +18886,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-08",
@@ -16769,6 +18903,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$116,480–$194,130/yr",
    "season": null,
    "posted": "2026-09-08",
@@ -16784,6 +18920,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-04",
@@ -16799,6 +18937,8 @@
     "OR"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$16.81–$20/hr",
    "season": null,
    "posted": "2026-09-04",
@@ -16814,6 +18954,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-09-04",
@@ -16829,6 +18971,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-09-04",
@@ -16844,6 +18988,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-09-04",
@@ -16859,6 +19005,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-09-04",
@@ -16874,6 +19022,8 @@
     "CT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-09-04",
@@ -16889,6 +19039,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-09-04",
@@ -16904,6 +19056,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-09-04",
@@ -16919,6 +19073,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$68,200–$87,100/yr",
    "season": null,
    "posted": "2026-09-03",
@@ -16961,6 +19117,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-02",
@@ -16976,6 +19134,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-01",
@@ -16993,6 +19153,8 @@
     "ME"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-01",
@@ -17017,6 +19179,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-01",
@@ -17044,6 +19208,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-01",
@@ -17088,6 +19254,8 @@
     "WI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-01",
@@ -17123,6 +19291,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-01",
@@ -17162,6 +19332,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-01",
@@ -17183,6 +19355,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-01",
@@ -17211,6 +19385,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-01",
@@ -17226,6 +19402,8 @@
     "NJ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$69,000/yr",
    "season": null,
    "posted": "2026-09-01",
@@ -17241,6 +19419,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$61,030–$81,376.66/yr",
    "season": null,
    "posted": "2026-09-01",
@@ -17256,6 +19436,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25.00/hr",
    "season": null,
    "posted": "2026-09-01",
@@ -17271,6 +19453,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-09-01",
@@ -17286,6 +19470,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$74,000/yr",
    "season": null,
    "posted": "2026-09-01",
@@ -17301,6 +19487,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$73,000/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17316,6 +19504,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$73,000/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17331,6 +19521,8 @@
     "OK"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$73,000/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17346,6 +19538,8 @@
     "NM"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$73,000/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17361,6 +19555,8 @@
     "MT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$73,000/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17376,6 +19572,8 @@
     "AL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$73,000/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17391,6 +19589,8 @@
     "CT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$78,840/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17406,6 +19606,8 @@
     "KY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$73,000/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17421,6 +19623,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$78,840/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17436,6 +19640,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$73,000/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17451,6 +19657,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$73,000/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17466,6 +19674,8 @@
     "UT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$73,000/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17481,6 +19691,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$73,000/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17496,6 +19708,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$73,000/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17511,6 +19725,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$73,000/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17526,6 +19742,8 @@
     "OR"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$78,840/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17541,6 +19759,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$73,000/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17556,6 +19776,8 @@
     "AR"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$73,000/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17574,6 +19796,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17594,6 +19818,8 @@
     "VT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,100/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17613,6 +19839,8 @@
     "NH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,100/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17632,6 +19860,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17651,6 +19881,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17670,6 +19902,8 @@
     "NH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,100/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17688,6 +19922,8 @@
     "NH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,100/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17703,6 +19939,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000–$60,000/yr",
    "season": null,
    "posted": "2026-08-31",
@@ -17718,6 +19956,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-08-30",
@@ -17733,6 +19973,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$70,304–$75,000/yr",
    "season": null,
    "posted": "2026-08-28",
@@ -17756,6 +19998,8 @@
     "OR"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-08-27",
@@ -17776,6 +20020,8 @@
     "ID"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-08-27",
@@ -17803,6 +20049,8 @@
     "WA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-08-27",
@@ -17823,6 +20071,8 @@
     "OR"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-08-27",
@@ -17850,6 +20100,8 @@
     "OR"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-08-27",
@@ -17874,6 +20126,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-08-26",
@@ -17898,6 +20152,8 @@
     "SC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-08-26",
@@ -17913,6 +20169,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$55,000/yr",
    "season": null,
    "posted": "2026-08-26",
@@ -17941,6 +20199,8 @@
     "NE"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-08-25",
@@ -17956,6 +20216,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-08-24",
@@ -17976,6 +20238,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-08-24",
@@ -17991,6 +20255,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-08-21",
@@ -18006,6 +20272,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$54,621–$73,400/yr",
    "season": null,
    "posted": "2026-08-21",
@@ -18021,6 +20289,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$54,621–$73,440/yr",
    "season": null,
    "posted": "2026-08-21",
@@ -18036,6 +20306,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$32.65–$48.95/hr",
    "season": null,
    "posted": "2026-08-20",
@@ -18051,6 +20323,8 @@
     "MS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$73,000/yr",
    "season": null,
    "posted": "2026-08-20",
@@ -18066,6 +20340,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20.50/hr",
    "season": null,
    "posted": "2026-08-18",
@@ -18081,6 +20357,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$70,304–$80,500/yr",
    "season": null,
    "posted": "2026-08-13",
@@ -18096,6 +20374,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-08-13",
@@ -18111,6 +20391,8 @@
     "NH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$21.00/hr",
    "season": null,
    "posted": "2026-08-13",
@@ -18126,6 +20408,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-08-12",
@@ -18141,6 +20425,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000/yr",
    "season": null,
    "posted": "2026-08-11",
@@ -18156,6 +20442,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$20.00–$22.00/hr",
    "season": null,
    "posted": "2026-07-30",
@@ -18171,6 +20459,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-07-28",
@@ -18191,6 +20481,8 @@
     "ME"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,100/yr",
    "season": null,
    "posted": "2026-07-24",
@@ -18206,6 +20498,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000–$65,000/yr",
    "season": null,
    "posted": "2026-07-24",
@@ -18221,6 +20515,8 @@
     "TN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-07-21",
@@ -18274,6 +20570,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$24.04–$26.45/hr",
    "season": null,
    "posted": "2026-07-20",
@@ -18289,6 +20587,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$31.05–$46.60/hr",
    "season": null,
    "posted": "2026-07-17",
@@ -18304,6 +20604,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-07-07",
@@ -18319,6 +20621,8 @@
     "OK"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$21.63/hr",
    "season": null,
    "posted": "2026-07-02",
@@ -18334,6 +20638,8 @@
     "UT"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-06-26",
@@ -18349,6 +20655,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$32–$46.05/hr",
    "season": null,
    "posted": "2026-06-25",
@@ -18364,6 +20672,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$22.00–$25.00/hr",
    "season": null,
    "posted": "2026-06-19",
@@ -18379,6 +20689,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25–$26/hr",
    "season": null,
    "posted": "2026-06-15",
@@ -18394,6 +20706,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-06-11",
@@ -18409,6 +20723,8 @@
     "KS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$60,000/yr",
    "season": null,
    "posted": "2026-06-10",
@@ -18430,6 +20746,8 @@
     "MD"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,100/yr",
    "season": null,
    "posted": "2026-06-09",
@@ -18445,6 +20763,8 @@
     "WI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25.00/hr",
    "season": null,
    "posted": "2026-06-04",
@@ -18460,6 +20780,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25.00/hr",
    "season": null,
    "posted": "2026-06-04",
@@ -18471,6 +20793,8 @@
    "places": [],
    "states": [],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-06-04",
@@ -18486,6 +20810,8 @@
     "GA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-06-03",
@@ -18501,6 +20827,8 @@
     "FL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25.48/hr",
    "season": null,
    "posted": "2026-06-01",
@@ -18516,6 +20844,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$52,000–$60,000/yr",
    "season": null,
    "posted": "2026-06-01",
@@ -18531,6 +20861,8 @@
     "KY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$46,000–$48,000/yr",
    "season": null,
    "posted": "2026-06-01",
@@ -18546,6 +20878,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-05-28",
@@ -18561,6 +20895,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$80,000–$90,000/yr",
    "season": null,
    "posted": "2026-05-28",
@@ -18576,6 +20912,8 @@
     "MN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000–$60,000/yr",
    "season": null,
    "posted": "2026-05-04",
@@ -18591,6 +20929,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-04-30",
@@ -18606,6 +20946,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$50,000–$60,000/yr OTE",
    "season": null,
    "posted": "2026-04-14",
@@ -18621,6 +20963,8 @@
     "OH"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-04-09",
@@ -18636,6 +20980,8 @@
     "KS"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$60,000/yr",
    "season": null,
    "posted": "2026-04-07",
@@ -18653,6 +20999,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$53,000/yr",
    "season": null,
    "posted": "2026-03-30",
@@ -18668,6 +21016,8 @@
     "ME"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-03-30",
@@ -18691,6 +21041,8 @@
     "KY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-03-23",
@@ -18706,6 +21058,8 @@
     "NC"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$61,500–$65,000/yr",
    "season": null,
    "posted": "2026-03-21",
@@ -18729,6 +21083,8 @@
     "MI"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-03-17",
@@ -18744,6 +21100,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$21.63/hr",
    "season": null,
    "posted": "2026-03-10",
@@ -18759,6 +21117,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-02-10",
@@ -18774,6 +21134,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-02-02",
@@ -18789,6 +21151,8 @@
     "MO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2026-01-26",
@@ -18804,6 +21168,8 @@
     "IA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2025-12-12",
@@ -18827,6 +21193,8 @@
     "NV"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2025-12-11",
@@ -18850,6 +21218,8 @@
     "NM"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2025-12-05",
@@ -18865,6 +21235,8 @@
     "AZ"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2025-10-31",
@@ -18880,6 +21252,8 @@
     "NY"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$52,000–$70,000/yr",
    "season": null,
    "posted": "2025-09-23",
@@ -18895,6 +21269,8 @@
     "IN"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2025-09-22",
@@ -18910,6 +21286,8 @@
     "NM"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$18.59–$27.88/hr",
    "season": null,
    "posted": "2025-09-04",
@@ -18925,6 +21303,8 @@
     "PA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2024-08-27",
@@ -18940,6 +21320,8 @@
     "IL"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$55,000/yr",
    "season": null,
    "posted": "2024-03-27",
@@ -18955,6 +21337,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2023-11-13",
@@ -18970,6 +21354,8 @@
     "MA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2022-12-16",
@@ -18985,6 +21371,8 @@
     "CO"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$42,000–$50,000/yr",
    "season": null,
    "posted": "2022-12-16",
@@ -19000,6 +21388,8 @@
     "VA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2022-12-16",
@@ -19015,6 +21405,8 @@
     "TX"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": null,
    "season": null,
    "posted": "2022-11-22",
@@ -19030,6 +21422,8 @@
     "CA"
    ],
    "cities": [],
+   "fields": [],
+   "kind": null,
    "pay": "$25,000/yr",
    "season": null,
    "posted": "2022-02-04",

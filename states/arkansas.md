@@ -7,7 +7,7 @@ description: "9 open new grad sales jobs and training programs in Arkansas, at S
 
 **9 open at 7 companies, newest first. Updated Dec 29, 2026.**
 
-Read from the companies' own careers pages. [Arkansas on SalesJobs.Now](https://salesjobs.now/programs?state=arkansas&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
+Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Arkansas on SalesJobs.Now](https://salesjobs.now/programs?state=arkansas&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
 [All new grad sales jobs and training programs](../README.md) · [Other states](../README.md#by-state)
 

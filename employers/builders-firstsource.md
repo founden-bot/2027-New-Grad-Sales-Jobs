@@ -7,7 +7,7 @@ description: "17 open new grad sales jobs and training programs at Builders Firs
 
 **17 open, newest first. Updated Dec 29, 2026.**
 
-Read from its own careers page. [Builders FirstSource on SalesJobs.Now](https://salesjobs.now/platforms/builders-firstsource?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
+Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Builders FirstSource on SalesJobs.Now](https://salesjobs.now/platforms/builders-firstsource?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
 [All new grad sales jobs and training programs](../README.md) · [Other companies](../README.md#by-company)
 
