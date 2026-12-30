@@ -28,8 +28,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | CarMax | [Sales Consultant Trainee - Full Time](https://salesjobs.now/jobs/sales-consultant-trainee-full-time-923fc09a79f5?utm_source=github&utm_medium=new-grad-sales-list) | Sacramento, CA | $16.91–$20/hr | Nov 7 |
 | CarMax | [Sales Consultant Trainee (Part Time)](https://salesjobs.now/jobs/sales-consultant-trainee-part-time-5f5322b1435f?utm_source=github&utm_medium=new-grad-sales-list) | Midlothian, VA | $12.78–$20/hr | Nov 7 |
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-18e42049c751?utm_source=github&utm_medium=new-grad-sales-list) | Pompano Beach, FL | $15.01–$20/hr | Nov 7 |
-| CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-115f9b687c44?utm_source=github&utm_medium=new-grad-sales-list) | Omaha, NE | $15.01–$20/hr | Nov 7 |
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-f7acf90c4c7f?utm_source=github&utm_medium=new-grad-sales-list) | Katy, TX | $7.75–$20/hr | Nov 7 |
+| CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-115f9b687c44?utm_source=github&utm_medium=new-grad-sales-list) | Omaha, NE | $15.01–$20/hr | Nov 7 |
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-f7390e615e0f?utm_source=github&utm_medium=new-grad-sales-list) | Hialeah, FL | $15.01–$20/hr | Nov 7 |
 | CarMax | [CA Sales Consultant Trainee](https://salesjobs.now/jobs/ca-sales-consultant-trainee-1e270265e75a?utm_source=github&utm_medium=new-grad-sales-list) | Sacramento, CA | $16.91–$20/hr | Nov 7 |
 | CarMax | [Sales consultant trainee part time](https://salesjobs.now/jobs/sales-consultant-trainee-part-time-0f290cfca3c4?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX | $7.75–$20/hr | Sep 22 |

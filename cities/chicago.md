@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Chicago (2027)"
-description: "25 open new grad sales jobs and training programs in and around Chicago, at Red Bull, Sherwin-Williams, Bank of America and others. Updated every day."
+description: "26 open new grad sales jobs and training programs in and around Chicago, at Red Bull, Sherwin-Williams, Bank of America and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Chicago (2027)
 
-**25 open at 13 companies, newest first. Updated Dec 30, 2026.**
+**26 open at 14 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Chicago on SalesJobs.Now](https://salesjobs.now/chicago-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -27,6 +27,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Chicago West Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-chicago-west-market-133386ebcd63?utm_source=github&utm_medium=new-grad-sales-list) | Oak Brook, IL | $80,000–$90,000/yr | Nov 5 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Chicago North Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-chicago-north-market-8f142e2bad8a?utm_source=github&utm_medium=new-grad-sales-list) | Northbrook, IL | $80,000–$90,000/yr | Nov 5 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Chicago Metro Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-chicago-metro-market-30582264ee44?utm_source=github&utm_medium=new-grad-sales-list) | Chicago, IL | $80,000–$90,000/yr | Nov 4 |
+| HCSC | [Early Careers New Grad - Sales/Account Associate (Chicago, Downers Grove)](https://salesjobs.now/jobs/early-careers-new-grad-sales-account-associate-chicago-downers-grove-3f3698413c0a?utm_source=github&utm_medium=new-grad-sales-list) | Chicago, IL |  | Nov 3 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-354eac21c853?utm_source=github&utm_medium=new-grad-sales-list) | Itasca, IL | $24.00/hr | Oct 22 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-c955406f4c2c?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts February | Chicago, IL | $50,000–$60,000/yr | Oct 12 |
 | Kemper | [Insurance Agent Trainee - Chicago North](https://salesjobs.now/jobs/insurance-agent-trainee-chicago-north-f269e1edd50d?utm_source=github&utm_medium=new-grad-sales-list) | Chicago, IL |  | Sep 15 |

@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in San Francisco (2027)"
-description: "19 open new grad sales jobs and training programs in and around San Francisco, at Bank of America, Mutual of Omaha Mortgage, Penske Truck Leasing and others. Updated every day."
+description: "18 open new grad sales jobs and training programs in and around San Francisco, at Bank of America, Mutual of Omaha Mortgage, Penske Truck Leasing and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in San Francisco (2027)
 
-**19 open at 12 companies, newest first. Updated Dec 30, 2026.**
+**18 open at 11 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [San Francisco on SalesJobs.Now](https://salesjobs.now/san-francisco-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -28,7 +28,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Keysight | [Inside Sales Representative, Recent Graduate](https://salesjobs.now/jobs/inside-sales-representative-recent-graduate-4b7f377a389e?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates · No visa sponsorship · Help with moving | Santa Clara, CA | $169,010/yr | Oct 22 |
 | Rexel | [2027 Sales & Operations Development Program (Starting June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-starting-june-2027-3c2c1aebff4e?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June · GPA 3.0 or higher | Santa Clara, CA | $28–$30/hr | Oct 6 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-348bd5501c26?utm_source=github&utm_medium=new-grad-sales-list) | San Francisco, CA |  | Sep 15 |
-| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-1ee2dca1109b?utm_source=github&utm_medium=new-grad-sales-list) | San Francisco, CA | $68,200–$87,100/yr | Sep 4 |
 | IXL Learning | [Associate Educational Sales Consultant, Inside Sales, New Grad](https://salesjobs.now/jobs/associate-educational-sales-consultant-inside-sales-new-grad-58fd818febea?utm_source=github&utm_medium=new-grad-sales-list)<br>New college graduates, including class of 2026 | San Mateo, CA | $25–$26/hr | Jun 15 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: East Bay Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-east-bay-market-01b9b2a09df6?utm_source=github&utm_medium=new-grad-sales-list) | Walnut Creek, CA | $80,000–$90,000/yr | May 28 |
 | Sherwin-Williams | [2026 Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/2026-management-sales-training-program-floorcovering-0a44a85345ec?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Downey, CA and 7 more places |  | Dec 11, 2025 |

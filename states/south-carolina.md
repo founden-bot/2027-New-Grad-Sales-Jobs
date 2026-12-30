@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in South Carolina (2027)"
-description: "38 open new grad sales jobs and training programs in South Carolina, at Kemper, Sherwin-Williams, Bank of America and others. Updated every day."
+description: "39 open new grad sales jobs and training programs in South Carolina, at Kemper, Sherwin-Williams, Penske Truck Leasing and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in South Carolina (2027)
 
-**38 open at 15 companies, newest first. Updated Dec 30, 2026.**
+**39 open at 15 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [South Carolina on SalesJobs.Now](https://salesjobs.now/south-carolina-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-ca27efa17102?utm_source=github&utm_medium=new-grad-sales-list) | Florence, SC |  | Dec 30 |
 | Coca-Cola Consolidated | [Trainee Route Sales 5Day NU](https://salesjobs.now/jobs/trainee-route-sales-5day-nu-5a6e95067503?utm_source=github&utm_medium=new-grad-sales-list) | Columbia, SC |  | Dec 29 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-70528cd4caa0?utm_source=github&utm_medium=new-grad-sales-list) | Charleston, SC | $22.00/hr | Dec 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-101f7cec2f31?utm_source=github&utm_medium=new-grad-sales-list) | Bennetsville, SC |  | Dec 9 |

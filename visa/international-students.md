@@ -5,7 +5,7 @@ description: "New grad sales jobs and training programs whose posting does not r
 
 # New grad sales jobs and training programs for international students (2027)
 
-**296 of the 1,200 open jobs say they sponsor no visa or take only citizens or permanent residents. They are left out here. Updated Dec 30, 2026.**
+**296 of the 1,201 open jobs say they sponsor no visa or take only citizens or permanent residents. They are left out here. Updated Dec 30, 2026.**
 
 The jobs below do not say, so ask before you spend an evening on the application. After graduating on an F-1 visa you can usually work for 12 months on OPT without the company filing anything. Tell the company when that ends, and ask your international office first.
 
@@ -17,10 +17,12 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-ca27efa17102?utm_source=github&utm_medium=new-grad-sales-list) | Florence, SC |  | Dec 30 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-89e25908cbf3?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-f2a5b1c9b90a?utm_source=github&utm_medium=new-grad-sales-list) | Evansville, IN |  | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a2d6998f950d?utm_source=github&utm_medium=new-grad-sales-list) | Sterling Heights, MI |  | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d93253e3773d?utm_source=github&utm_medium=new-grad-sales-list) | Kalamazoo, MI |  | Dec 29 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-b82747abbb4b?utm_source=github&utm_medium=new-grad-sales-list) | Channahon, IL | $25/hr | Dec 29 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-575411ec3709?utm_source=github&utm_medium=new-grad-sales-list) | Detroit, MI |  | Dec 29 |
 | Coca-Cola Consolidated | [Trainee Route Sales 5Day NU](https://salesjobs.now/jobs/trainee-route-sales-5day-nu-5a6e95067503?utm_source=github&utm_medium=new-grad-sales-list) | Columbia, SC |  | Dec 29 |
 | Coca-Cola Consolidated | [Trainee Route Sales](https://salesjobs.now/jobs/trainee-route-sales-4e7f32a9d152?utm_source=github&utm_medium=new-grad-sales-list) | Fredericksburg, VA |  | Dec 29 |
@@ -37,11 +39,9 @@ Every job here was still on its company's own careers page at our last reading, 
 | Rexel | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-35afe22af191?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC |  | Dec 23 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-58a9d6bef51c?utm_source=github&utm_medium=new-grad-sales-list) | Bensalem, PA |  | Dec 23 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-e3b12023231e?utm_source=github&utm_medium=new-grad-sales-list) | Summerville, GA |  | Dec 23 |
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-509a17028ddf?utm_source=github&utm_medium=new-grad-sales-list) | West Haven, CT | $25/hr | Dec 22 |
 | Patsnap | [Sales Development Representative (Life Science Graduates)](https://salesjobs.now/jobs/sales-development-representative-life-science-graduates-6c4fd5105d00?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent Life Sciences graduates or early-career professionals | San Diego, CA | $72,384/yr | Dec 22 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Northern NE Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-northern-ne-market-6dd799bd9462?utm_source=github&utm_medium=new-grad-sales-list) | Portland, ME | $80,000–$90,000/yr | Dec 22 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: North Virginia Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-north-virginia-market-30d490cf93c6?utm_source=github&utm_medium=new-grad-sales-list) | Vienna, VA | $80,000–$92,500/yr | Dec 22 |
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-ef44a36a7059?utm_source=github&utm_medium=new-grad-sales-list) | Obetz, OH | $25/hr | Dec 21 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-7c5a34bacad3?utm_source=github&utm_medium=new-grad-sales-list) | Baytown, TX |  | Dec 21 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-ef8fbabeb066?utm_source=github&utm_medium=new-grad-sales-list) | Toledo, OH |  | Dec 21 |
 | Zurn Elkay Water Solutions | [Sales Leadership Rotational Program - Northeast USA](https://salesjobs.now/jobs/sales-leadership-rotational-program-northeast-usa-8ebfecd22719?utm_source=github&utm_medium=new-grad-sales-list) | Field/ | $63,448–$82,482/yr | Dec 18 |
@@ -113,10 +113,10 @@ Every job here was still on its company's own careers page at our last reading, 
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-748a16457b45?utm_source=github&utm_medium=new-grad-sales-list) | Fort Wayne, IN | $20.00/hr | Nov 30 |
 | Applied Industrial Technologies | [Sales and Management Trainee - COMET](https://salesjobs.now/jobs/sales-and-management-trainee-comet-cdf8c48ae1ff?utm_source=github&utm_medium=new-grad-sales-list) | Tonawanda, NY |  | Nov 30 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-d1d233c74008?utm_source=github&utm_medium=new-grad-sales-list) | Clare, MI | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-97810ca974b1?utm_source=github&utm_medium=new-grad-sales-list) | Wadsworth, IL | $25/hr | Nov 26 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-10211cd6a0e9?utm_source=github&utm_medium=new-grad-sales-list) | Bloomington, IL | $25/hr | Nov 26 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-72e75790a5be?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL | $27/hr | Nov 26 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-87949c11a6d0?utm_source=github&utm_medium=new-grad-sales-list) | Elmhurst, IL | $27/hr | Nov 26 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-5537a41ef38b?utm_source=github&utm_medium=new-grad-sales-list) | Rockford, IL | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-a2793ce45ae6?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $25/hr | Nov 26 |
 | BBI Logistics | [Account Executive - May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-dfce5d15606d?utm_source=github&utm_medium=new-grad-sales-list)<br>May 2027 graduates |  | up to $137,000/yr | Nov 26 |
 | BBI Logistics | [Account Executive - December 2026 Grads](https://salesjobs.now/jobs/account-executive-december-2026-grads-850808ac0711?utm_source=github&utm_medium=new-grad-sales-list)<br>December 2026 graduates | Columbus, OH | up to $137,000/yr | Nov 26 |
 | 3MG Roofing & Solar | [Roofing Sales Trainee](https://salesjobs.now/jobs/roofing-sales-trainee-721f6601e4f3?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL | $34,000/yr | Nov 25 |
@@ -127,7 +127,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Shamrock Trading Corporation | [Carrier Sales Representative - December 2026 Graduates](https://salesjobs.now/jobs/carrier-sales-representative-december-2026-graduates-d7bfd3f040d7?utm_source=github&utm_medium=new-grad-sales-list)<br>December 2026 graduates | Overland Park, KS |  | Nov 21 |
 | Expeditors | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-3f2559f7c8f8?utm_source=github&utm_medium=new-grad-sales-list) | Salt Lake City, UT | $26–$28/hr | Nov 20 |
 | Builders FirstSource | [Sales Trainee Sales - Outside Sales](https://salesjobs.now/jobs/sales-trainee-sales-outside-sales-0c90662a0906?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 20 |
-| United Rentals | [Sales Development Program Sales Associate - PHVAC](https://salesjobs.now/jobs/sales-development-program-sales-associate-phvac-7526fe6d69b0?utm_source=github&utm_medium=new-grad-sales-list) | Sparks, NV |  | Nov 18 |
+| United Rentals | [Sales Development Program Sales Associate - PHVAC](https://salesjobs.now/jobs/sales-development-program-sales-associate-phvac-1ff51d20634e?utm_source=github&utm_medium=new-grad-sales-list) | Kennewick, WA | $29.05–$41.85/hr | Nov 18 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-8b20951401d1?utm_source=github&utm_medium=new-grad-sales-list) | Kansas City, MO | $24.04/hr | Nov 18 |
 | Ziegler CAT | [Sales Development Representative (Trainee)](https://salesjobs.now/jobs/sales-development-representative-trainee-b3651301d4dc?utm_source=github&utm_medium=new-grad-sales-list) | Altoona, IA | $26.85–$32.21/hr | Nov 17 |
 | Sonepar | [STEP Associate (Sales/Operations Rotational Program)- Kansas City, MO](https://salesjobs.now/jobs/step-associate-sales-operations-rotational-program-kansas-city-mo-4f032cdf9764?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June · GPA 3.0 or higher | North Kansas City, MO |  | Nov 17 |
@@ -157,15 +157,15 @@ Every job here was still on its company's own careers page at our last reading, 
 | Buckeye Corrugated (BCI) | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c7eef46c3bc7?utm_source=github&utm_medium=new-grad-sales-list) | Sioux Falls, SD |  | Nov 11 |
 | Drees Homes | [New Home Sales Trainee](https://salesjobs.now/jobs/new-home-sales-trainee-5ba60d90ff4e?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Nov 10 |
 | Drees Homes | [New Home Sales Trainee](https://salesjobs.now/jobs/new-home-sales-trainee-eaaaf63c803b?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Nov 10 |
-| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-3afa6f6f9996?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates and graduating seniors · 24 weeks | Huber Heights, OH |  | Nov 10 |
 | Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-10b1e6b9eed7?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates and graduating seniors · 24 weeks | Grandview, MO |  | Nov 10 |
 | Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-5b582e920326?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates and graduating seniors · 24 weeks | West Chester, OH |  | Nov 10 |
-| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-a17c44839ab1?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates and graduating seniors · 24 weeks | Waterford, MI |  | Nov 10 |
 | Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-ed64ca2ee876?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating seniors and recent graduates · 24 weeks | Crest Hill, IL | $60,000/yr | Nov 10 |
+| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-7ae90cfcf7ca?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating seniors and recent graduates · 24 weeks | Lakeville, MN | $60,000/yr | Nov 10 |
+| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-a352edb7ebbd?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating seniors and recent graduates · 24 weeks | Hampshire, IL | $60,000/yr | Nov 10 |
 | Convergint | [College Development Program - Sales in San Diego, CA](https://salesjobs.now/jobs/college-development-program-sales-in-san-diego-ca-fd632450572e?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $66,400–$78,500/yr | Nov 10 |
-| Bartlett Tree Experts | [Arborist Sales Trainee](https://salesjobs.now/jobs/arborist-sales-trainee-b47210bc7dd9?utm_source=github&utm_medium=new-grad-sales-list) | Riverhead, NY | $28.00–$40.00/hr | Nov 10 |
 | Bartlett Tree Experts | [Arborist Sales Trainee](https://salesjobs.now/jobs/arborist-sales-trainee-994c46658971?utm_source=github&utm_medium=new-grad-sales-list) | Westbury, NY | $28.00–$40.00/hr | Nov 10 |
 | Bartlett Tree Experts | [Arborist Sales Trainee](https://salesjobs.now/jobs/arborist-sales-trainee-47dce539d0eb?utm_source=github&utm_medium=new-grad-sales-list) | Southampton, NY | $28.00–$40.00/hr | Nov 10 |
+| Bartlett Tree Experts | [Arborist Sales Trainee](https://salesjobs.now/jobs/arborist-sales-trainee-b47210bc7dd9?utm_source=github&utm_medium=new-grad-sales-list) | Riverhead, NY | $28.00–$40.00/hr | Nov 10 |
 | Zurn Elkay Water Solutions | [Sales Leadership Rotational Program - Midsouth USA](https://salesjobs.now/jobs/sales-leadership-rotational-program-midsouth-usa-267949e2a9f3?utm_source=github&utm_medium=new-grad-sales-list) | Field/ | $63,448–$82,482/yr | Nov 9 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-556ce4cedfc9?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July | Cleveland, OH | $50,000–$60,000/yr | Nov 9 |
 | Airgas | [Outside Sales Trainee](https://salesjobs.now/jobs/outside-sales-trainee-ca0d55616def?utm_source=github&utm_medium=new-grad-sales-list) | Toledo, OH |  | Nov 9 |
@@ -184,6 +184,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Shamrock Trading Corporation | [Carrier Sales Representative - December 2026 Graduates](https://salesjobs.now/jobs/carrier-sales-representative-december-2026-graduates-0fb28afc63d1?utm_source=github&utm_medium=new-grad-sales-list)<br>December 2026 graduates | Phoenix, AZ |  | Nov 3 |
 | Shamrock Trading Corporation | [Carrier Sales Representative - December 2026 Graduates](https://salesjobs.now/jobs/carrier-sales-representative-december-2026-graduates-14772a6d41e0?utm_source=github&utm_medium=new-grad-sales-list)<br>December 2026 graduates | Franklin, TN |  | Nov 3 |
 | Shamrock Trading Corporation | [Carrier Sales Representative - December 2026 Graduates](https://salesjobs.now/jobs/carrier-sales-representative-december-2026-graduates-e1b310c57b5f?utm_source=github&utm_medium=new-grad-sales-list)<br>December 2026 graduates | Dallas, TX |  | Nov 3 |
+| HCSC | [Early Careers New Grad - Sales/Account Associate (Chicago, Downers Grove)](https://salesjobs.now/jobs/early-careers-new-grad-sales-account-associate-chicago-downers-grove-3f3698413c0a?utm_source=github&utm_medium=new-grad-sales-list) | Chicago, IL |  | Nov 3 |
 | Convergint | [2027 College Development Program - Sales in Wichita, KS](https://salesjobs.now/jobs/2027-college-development-program-sales-in-wichita-ks-e6580ca83fd0?utm_source=github&utm_medium=new-grad-sales-list) | Wichita, KS |  | Nov 2 |
 | Convergint | [2027 College Development Program - Sales in Tulsa, OK](https://salesjobs.now/jobs/2027-college-development-program-sales-in-tulsa-ok-0323d188a751?utm_source=github&utm_medium=new-grad-sales-list) | Tulsa, OK |  | Nov 2 |
 | Convergint | [2027 College Development Program - Sales in San Antonio, TX](https://salesjobs.now/jobs/2027-college-development-program-sales-in-san-antonio-tx-f5562a0b336d?utm_source=github&utm_medium=new-grad-sales-list) | San Antonio, TX |  | Nov 2 |
@@ -209,8 +210,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Airgas | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-45db41c3b368?utm_source=github&utm_medium=new-grad-sales-list) | Billerica, MA | $24–$26/hr | Oct 15 |
 | Wesco | [Inside Sales Representative (Sales Trainee)](https://salesjobs.now/jobs/inside-sales-representative-sales-trainee-0aaaa6399963?utm_source=github&utm_medium=new-grad-sales-list) | Knoxville, TN | $23.42–$29.28/hr | Oct 12 |
 | 3MG Roofing & Solar | [Roofing Sales Trainee](https://salesjobs.now/jobs/roofing-sales-trainee-d5bdbbebcd61?utm_source=github&utm_medium=new-grad-sales-list) | Savannah, GA | $34,000/yr | Oct 9 |
-| Nordson | [Sales Development Program](https://salesjobs.now/jobs/sales-development-program-1a42e056a0e9?utm_source=github&utm_medium=new-grad-sales-list)<br>GPA 3.2 or higher · Possible housing stipend | Carlsbad, CA | $72,000/yr | Oct 6 |
 | Nordson | [Sales Development Program](https://salesjobs.now/jobs/sales-development-program-3edc8cfa2531?utm_source=github&utm_medium=new-grad-sales-list)<br>GPA 3.2 or higher | Duluth, GA |  | Oct 6 |
+| Nordson | [Sales Development Program](https://salesjobs.now/jobs/sales-development-program-1a42e056a0e9?utm_source=github&utm_medium=new-grad-sales-list)<br>GPA 3.2 or higher · Possible housing stipend | Carlsbad, CA | $72,000/yr | Oct 6 |
 | Terex | [Graduate Sales Engineer](https://salesjobs.now/jobs/graduate-sales-engineer-263d77b41ce8?utm_source=github&utm_medium=new-grad-sales-list) | Durand, MI |  | Oct 2 |
 | Terminix | [Residential Sales Trainee](https://salesjobs.now/jobs/residential-sales-trainee-6f32d1bcf9eb?utm_source=github&utm_medium=new-grad-sales-list) | Lafayette, LA |  | Sep 29 |
 | Sysco | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-18f918e7f9ca?utm_source=github&utm_medium=new-grad-sales-list) | Greco, MO |  | Sep 29 |

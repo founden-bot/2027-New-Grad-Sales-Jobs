@@ -1,11 +1,11 @@
 ---
 title: "Food and beverage sales jobs for new graduates and training programs (2027)"
-description: "94 open food and beverage sales jobs for new graduates and training programs, at Red Bull, US Foods, Sysco and others. Updated every day."
+description: "93 open food and beverage sales jobs for new graduates and training programs, at Red Bull, US Foods, Sysco and others. Updated every day."
 ---
 
 # Food and beverage sales jobs for new graduates and training programs (2027)
 
-**94 open at 5 companies, newest first. Updated Dec 30, 2026.**
+**93 open at 5 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -82,7 +82,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c773dfa908ee?utm_source=github&utm_medium=new-grad-sales-list) | Pueblo, CO |  | Nov 12 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-7bceb3cd3766?utm_source=github&utm_medium=new-grad-sales-list) | Bensalem Township, PA |  | Nov 11 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c53d577bd336?utm_source=github&utm_medium=new-grad-sales-list) | Wallingford, CT |  | Nov 11 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-216a681df1b5?utm_source=github&utm_medium=new-grad-sales-list) | Bensalem Township, PA |  | Nov 11 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a9958ba9e73d?utm_source=github&utm_medium=new-grad-sales-list) | Bridgewater, MA |  | Nov 11 |
 | US Foods | [Sales Pathway Program 2027 - Norfolk/Chesapeake, Virginia](https://salesjobs.now/jobs/sales-pathway-program-2027-norfolk-chesapeake-virginia-864c294e8155?utm_source=github&utm_medium=new-grad-sales-list) | Zebulon, NC | $55,000–$95,000/yr | Nov 5 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c512b441ae6c?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Nov 3 |

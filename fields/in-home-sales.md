@@ -1,11 +1,11 @@
 ---
 title: "In-home sales jobs for new graduates and training programs (2027)"
-description: "34 open in-home sales jobs for new graduates and training programs, at 3 Day Blinds, Bone Dry Roofing, Allied Roofing Partners. Updated every day."
+description: "33 open in-home sales jobs for new graduates and training programs, at 3 Day Blinds, Bone Dry Roofing, Allied Roofing Partners. Updated every day."
 ---
 
 # In-home sales jobs for new graduates and training programs (2027)
 
-**34 open at 3 companies, newest first. Updated Dec 30, 2026.**
+**33 open at 3 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -30,16 +30,15 @@ Every job here was still on its company's own careers page at our last reading, 
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-cc5c94a0ff6b?utm_source=github&utm_medium=new-grad-sales-list) | San Bernardino, CA | $68,200–$87,100/yr | Nov 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ca1569b1b94f?utm_source=github&utm_medium=new-grad-sales-list) | Buford, GA | $68,200–$87,100/yr | Nov 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a5876c3da5ab?utm_source=github&utm_medium=new-grad-sales-list) | Huntington, NY | $68,200–$87,100/yr | Nov 1 |
-| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ce4acfe428d3?utm_source=github&utm_medium=new-grad-sales-list) | Cherry Hill, NJ | $68,200–$87,100/yr | Nov 1 |
-| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d706dc7e1b9f?utm_source=github&utm_medium=new-grad-sales-list) | Marietta, GA | $68,200–$87,100/yr | Nov 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-515bc2c4cff5?utm_source=github&utm_medium=new-grad-sales-list) | Conyers, GA | $68,200–$87,100/yr | Nov 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-f4c01e8f10f3?utm_source=github&utm_medium=new-grad-sales-list) | Fort Lee, NJ | $68,200–$87,100/yr | Nov 1 |
+| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ce4acfe428d3?utm_source=github&utm_medium=new-grad-sales-list) | Cherry Hill, NJ | $68,200–$87,100/yr | Nov 1 |
+| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d706dc7e1b9f?utm_source=github&utm_medium=new-grad-sales-list) | Marietta, GA | $68,200–$87,100/yr | Nov 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-bcd73beefd94?utm_source=github&utm_medium=new-grad-sales-list) | Clinton, MD | $68,200–$87,100/yr | Oct 22 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-fb902e0d8670?utm_source=github&utm_medium=new-grad-sales-list) | Pleasant View, TN | $68,200–$87,100/yr | Oct 22 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d3280bd7de8a?utm_source=github&utm_medium=new-grad-sales-list) | Washington, DC | $68,200–$87,100/yr | Oct 22 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-88fa4e63e0d5?utm_source=github&utm_medium=new-grad-sales-list) | Long Beach, CA | $68,200–$87,100/yr | Oct 13 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-5947ce6ed0cd?utm_source=github&utm_medium=new-grad-sales-list) | Riverside, CA | $68,200–$87,100/yr | Sep 4 |
-| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-1ee2dca1109b?utm_source=github&utm_medium=new-grad-sales-list) | San Francisco, CA | $68,200–$87,100/yr | Sep 4 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-b244dd11c19b?utm_source=github&utm_medium=new-grad-sales-list) | Santa Monica, CA | $68,200–$87,100/yr | Sep 4 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-7c5e2f11de1d?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $68,200–$87,100/yr | Sep 4 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-1b30b6736abd?utm_source=github&utm_medium=new-grad-sales-list) | Norwalk, CT | $68,200–$87,100/yr | Sep 4 |

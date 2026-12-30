@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in California (2027)"
-description: "90 open new grad sales jobs and training programs in California, at Bank of America, Mutual of Omaha Mortgage, 3 Day Blinds and others. Updated every day."
+description: "89 open new grad sales jobs and training programs in California, at Bank of America, Mutual of Omaha Mortgage, Penske Truck Leasing and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in California (2027)
 
-**90 open at 29 companies, newest first. Updated Dec 30, 2026.**
+**89 open at 29 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [California on SalesJobs.Now](https://salesjobs.now/california-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -40,13 +40,13 @@ Every job here was still on its company's own careers page at our last reading, 
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-588dbd6437ba?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders | San Leandro, CA | $33.42/hr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-f13e340726a9?utm_source=github&utm_medium=new-grad-sales-list) | South San Francisco, CA | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-b0178570a2f9?utm_source=github&utm_medium=new-grad-sales-list) | Ontario, CA | $100,000/yr | Nov 17 |
-| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-16f6c42b9054?utm_source=github&utm_medium=new-grad-sales-list) | San Jose, CA | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-499772415de1?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-c3bf403590f3?utm_source=github&utm_medium=new-grad-sales-list) | Los Angeles, CA | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-b52efbfbdda8?utm_source=github&utm_medium=new-grad-sales-list) | Riverside, CA | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-fd95198162b0?utm_source=github&utm_medium=new-grad-sales-list) | Palm Springs, CA | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-0db071b2b23d?utm_source=github&utm_medium=new-grad-sales-list) | San Bernardino, CA | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-6473929392b6?utm_source=github&utm_medium=new-grad-sales-list) | California | $100,000/yr | Nov 17 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-16f6c42b9054?utm_source=github&utm_medium=new-grad-sales-list) | San Jose, CA | $100,000/yr | Nov 17 |
 | Rexel | [2027 Sales & Operations Development Program (Starting June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-starting-june-2027-df703278daf4?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June · GPA 3.0 or higher | Fresno, CA | $28–$30/hr | Nov 16 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: West LA Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-west-la-market-71aa0c96adf6?utm_source=github&utm_medium=new-grad-sales-list) | Los Angeles, CA | $80,000–$90,000/yr | Nov 16 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: San Diego & Associates Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-san-diego-associates-e9f1ddd0ab4e?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $80,000–$90,000/yr | Nov 16 |
@@ -89,7 +89,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-348bd5501c26?utm_source=github&utm_medium=new-grad-sales-list) | San Francisco, CA |  | Sep 15 |
 | Raymond James | [Financial Advisor Trainee (Modesto, CA)](https://salesjobs.now/jobs/financial-advisor-trainee-modesto-ca-bab83815e467?utm_source=github&utm_medium=new-grad-sales-list) | Modesto, CA | $70,304–$77,000/yr | Sep 14 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-5947ce6ed0cd?utm_source=github&utm_medium=new-grad-sales-list) | Riverside, CA | $68,200–$87,100/yr | Sep 4 |
-| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-1ee2dca1109b?utm_source=github&utm_medium=new-grad-sales-list) | San Francisco, CA | $68,200–$87,100/yr | Sep 4 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-b244dd11c19b?utm_source=github&utm_medium=new-grad-sales-list) | Santa Monica, CA | $68,200–$87,100/yr | Sep 4 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-7c5e2f11de1d?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $68,200–$87,100/yr | Sep 4 |
 | Rexel | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-b5693f0e11bc?utm_source=github&utm_medium=new-grad-sales-list) | Anaheim, CA | $55,000–$60,000/yr | Aug 31 |

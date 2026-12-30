@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Pennsylvania (2027)"
-description: "56 open new grad sales jobs and training programs in Pennsylvania, at Enterprise Mobility, Penske Truck Leasing, Red Bull and others. Updated every day."
+description: "55 open new grad sales jobs and training programs in Pennsylvania, at Enterprise Mobility, Penske Truck Leasing, Red Bull and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Pennsylvania (2027)
 
-**56 open at 17 companies, newest first. Updated Dec 30, 2026.**
+**55 open at 17 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Pennsylvania on SalesJobs.Now](https://salesjobs.now/pennsylvania-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -15,8 +15,8 @@ Every job here was still on its company's own careers page at our last reading, 
 |---|---|---|---|---|
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-e7aca70cb0ff?utm_source=github&utm_medium=new-grad-sales-list) | Altoona, PA |  | Dec 28 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-58a9d6bef51c?utm_source=github&utm_medium=new-grad-sales-list) | Bensalem, PA |  | Dec 23 |
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-2f060b995e9b?utm_source=github&utm_medium=new-grad-sales-list) | Lancaster, PA |  | Dec 18 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-acb218d35c5e?utm_source=github&utm_medium=new-grad-sales-list) | Erie, PA | $25/hr | Dec 18 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-2f060b995e9b?utm_source=github&utm_medium=new-grad-sales-list) | Lancaster, PA |  | Dec 18 |
 | Axalta | [Refinish Business Development - Rotational Program](https://salesjobs.now/jobs/refinish-business-development-rotational-program-c039c9ab52bb?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates and early-career professionals · No visa sponsorship | Greater Philadelphia, PA |  | Dec 17 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-b3da8483f858?utm_source=github&utm_medium=new-grad-sales-list) | Harrisburg, PA |  | Dec 14 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-a6fb4cedac75?utm_source=github&utm_medium=new-grad-sales-list) | Zelienople, PA | $25/hr | Dec 8 |
@@ -48,7 +48,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ba7f582069d8?utm_source=github&utm_medium=new-grad-sales-list) | Erie, PA | $100,000/yr | Nov 17 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-536c768198d1?utm_source=github&utm_medium=new-grad-sales-list) | Scranton, PA |  | Nov 13 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-7bceb3cd3766?utm_source=github&utm_medium=new-grad-sales-list) | Bensalem Township, PA |  | Nov 11 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-216a681df1b5?utm_source=github&utm_medium=new-grad-sales-list) | Bensalem Township, PA |  | Nov 11 |
 | Enterprise Mobility | [Sales Management Trainee - West Chester / Chester County, PA](https://salesjobs.now/jobs/sales-management-trainee-west-chester-chester-county-pa-aa5586406234?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Pennsylvania | $57,530/yr OTE | Nov 10 |
 | Enterprise Mobility | [Sales Management Trainee - Valley Forge / Paoli](https://salesjobs.now/jobs/sales-management-trainee-valley-forge-paoli-57f3486620bd?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Pennsylvania | $57,530/yr OTE | Nov 10 |
 | Enterprise Mobility | [Sales Management Trainee - Philadelphia](https://salesjobs.now/jobs/sales-management-trainee-philadelphia-bdbc765858ad?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Pennsylvania | $57,530/yr OTE | Nov 10 |
