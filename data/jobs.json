@@ -1,8 +1,30 @@
 {
  "source": "SalesJobs.Now (https://salesjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "jobs": [
+  {
+   "company": "Red Bull",
+   "title": "Sales Trainee",
+   "places": [
+    "Dallas, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "cities": [
+    "Dallas-Fort Worth"
+   ],
+   "fields": [
+    "food and beverage sales",
+    "CPG sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/jobs/sales-trainee-89e25908cbf3?utm_source=github&utm_medium=new-grad-sales-list"
+  },
   {
    "company": "Red Bull",
    "title": "Sales Trainee",
@@ -66,26 +88,108 @@
    "url": "https://salesjobs.now/jobs/sales-trainee-d93253e3773d?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
-   "company": "Red Bull",
-   "title": "Sales Trainee",
+   "company": "Kemper",
+   "title": "Insurance Agent Trainee",
    "places": [
-    "Dallas, TX"
+    "Detroit, MI"
    ],
    "states": [
-    "TX"
+    "MI"
    ],
    "cities": [
-    "Dallas-Fort Worth"
+    "Detroit"
    ],
    "fields": [
-    "food and beverage sales",
+    "insurance sales",
+    "financial services sales"
+   ],
+   "kind": "retail-sales",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/jobs/insurance-agent-trainee-575411ec3709?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Coca-Cola Consolidated",
+   "title": "Trainee Route Sales 5Day NU",
+   "places": [
+    "Columbia, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "cities": [
+    "Columbia"
+   ],
+   "fields": [
     "CPG sales"
    ],
    "kind": "account-executive",
    "pay": null,
    "season": null,
    "posted": "2026-12-29",
-   "url": "https://salesjobs.now/jobs/sales-trainee-89e25908cbf3?utm_source=github&utm_medium=new-grad-sales-list"
+   "url": "https://salesjobs.now/jobs/trainee-route-sales-5day-nu-5a6e95067503?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Coca-Cola Consolidated",
+   "title": "Trainee Route Sales",
+   "places": [
+    "Fredericksburg, VA"
+   ],
+   "states": [
+    "VA"
+   ],
+   "cities": [],
+   "fields": [
+    "CPG sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/jobs/trainee-route-sales-4e7f32a9d152?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: Volunteer State. Market",
+   "places": [
+    "Brentwood, TN"
+   ],
+   "states": [
+    "TN"
+   ],
+   "cities": [
+    "Nashville"
+   ],
+   "fields": [
+    "tech sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-volunteer-state-market-7363703ce8b2?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Bank of America",
+   "title": "Merrill Advisor Development Program - Financial Advisor: St. Louis Market",
+   "places": [
+    "Frontenac, MO"
+   ],
+   "states": [
+    "MO"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$80,000–$92,500/yr",
+   "season": null,
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-st-louis-market-84af4dd10f39?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Red Bull",
@@ -229,7 +333,7 @@
     "logistics sales",
     "industrial and distribution sales"
    ],
-   "kind": "account-executive",
+   "kind": "sales-leadership",
    "pay": "$25/hr",
    "season": null,
    "posted": "2026-12-28",
@@ -255,32 +359,11 @@
     "logistics sales",
     "industrial and distribution sales"
    ],
-   "kind": "account-executive",
+   "kind": "sales-leadership",
    "pay": "$26.80/hr",
    "season": null,
    "posted": "2026-12-28",
    "url": "https://salesjobs.now/jobs/sales-and-operations-management-trainee-b3345b984827?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Graybar",
-   "title": "Sales Trainee",
-   "places": [
-    "Louisville, KY"
-   ],
-   "states": [
-    "KY"
-   ],
-   "cities": [
-    "Louisville"
-   ],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": "$21.62/hr",
-   "season": null,
-   "posted": "2026-12-28",
-   "url": "https://salesjobs.now/jobs/sales-trainee-615120f518f7?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "CarMax",
@@ -12337,37 +12420,6 @@
    "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-los-angeles-market-2e5743cc8f03?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
-   "company": "Johnson Controls",
-   "title": "BEST Technical Sales Trainee - Security - Johnstown, PA",
-   "places": [
-    "Johnstown, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "cities": [],
-   "fields": [
-    "construction sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": "$89,000/yr",
-   "season": null,
-   "posted": "2026-11-15",
-   "url": "https://salesjobs.now/jobs/best-technical-sales-trainee-security-johnstown-pa-3ec7b33255ff?utm_source=github&utm_medium=new-grad-sales-list",
-   "facts": [
-    "Graduating December 2026 or May/June 2027",
-    "US citizens and permanent residents only"
-   ],
-   "terms": {
-    "who": "Graduating December 2026 or May/June 2027",
-    "visa": "resident",
-    "years": [
-     "senior"
-    ]
-   }
-  },
-  {
    "company": "Hewlett Packard Enterprise",
    "title": "Customer Technical Solution Consultant Graduate",
    "places": [
@@ -13562,28 +13614,6 @@
    "season": null,
    "posted": "2026-11-11",
    "url": "https://salesjobs.now/jobs/sales-trainee-c7eef46c3bc7?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Bank of America",
-   "title": "Merrill Advisor Development Program - Financial Advisor: Volunteer State Market",
-   "places": [
-    "Nashville, TN"
-   ],
-   "states": [
-    "TN"
-   ],
-   "cities": [
-    "Nashville"
-   ],
-   "fields": [
-    "tech sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-11",
-   "url": "https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-volunteer-state-market-453ef8a39d17?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Bank of America",
@@ -15585,26 +15615,6 @@
    "terms": {
     "start": "2027-07"
    }
-  },
-  {
-   "company": "Penske Truck Leasing",
-   "title": "Sales and Operations Management Trainee",
-   "places": [
-    "Medford, MA"
-   ],
-   "states": [
-    "MA"
-   ],
-   "cities": [],
-   "fields": [
-    "logistics sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-leadership",
-   "pay": "$27.85/hr",
-   "season": null,
-   "posted": "2026-11-09",
-   "url": "https://salesjobs.now/jobs/sales-and-operations-management-trainee-4156a7436887?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Penske Truck Leasing",
@@ -23118,28 +23128,6 @@
    "season": null,
    "posted": "2026-09-28",
    "url": "https://salesjobs.now/jobs/insurance-agent-trainee-40cd71582f01?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "United Rentals",
-   "title": "Sales Development Program Sales Associate - Fluid Solutions",
-   "places": [
-    "Indianapolis, IN"
-   ],
-   "states": [
-    "IN"
-   ],
-   "cities": [
-    "Indianapolis"
-   ],
-   "fields": [
-    "construction sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-09-25",
-   "url": "https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-4a7f94242dcc?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "United Rentals",

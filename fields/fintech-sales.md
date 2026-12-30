@@ -1,11 +1,11 @@
 ---
 title: "Fintech sales jobs for new graduates and training programs (2027)"
-description: "206 open fintech sales jobs for new graduates and training programs, at Bank of America, Mutual of Omaha Mortgage, Raymond James and others. Updated every day."
+description: "207 open fintech sales jobs for new graduates and training programs, at Bank of America, Mutual of Omaha Mortgage, Raymond James and others. Updated every day."
 ---
 
 # Fintech sales jobs for new graduates and training programs (2027)
 
-**206 open at 7 companies, newest first. Updated Dec 29, 2026.**
+**207 open at 7 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,6 +13,8 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Volunteer State. Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-volunteer-state-market-7363703ce8b2?utm_source=github&utm_medium=new-grad-sales-list) | Brentwood, TN |  | Dec 29 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: St. Louis Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-st-louis-market-84af4dd10f39?utm_source=github&utm_medium=new-grad-sales-list) | Frontenac, MO | $80,000–$92,500/yr | Dec 29 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Palm Beach Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-palm-beach-market-57702b4fa2f5?utm_source=github&utm_medium=new-grad-sales-list) | Palm Beach, FL |  | Dec 28 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Northern NE Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-northern-ne-market-6dd799bd9462?utm_source=github&utm_medium=new-grad-sales-list) | Portland, ME | $80,000–$90,000/yr | Dec 22 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: North Virginia Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-north-virginia-market-30d490cf93c6?utm_source=github&utm_medium=new-grad-sales-list) | Vienna, VA | $80,000–$92,500/yr | Dec 22 |
@@ -148,7 +150,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Dallas Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-dallas-market-515327eb3e5a?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Nov 13 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Central Florida](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-central-florida-0412b66d52f6?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL |  | Nov 13 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Houston Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-houston-market-613a70fe094d?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 12 |
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Volunteer State Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-volunteer-state-market-453ef8a39d17?utm_source=github&utm_medium=new-grad-sales-list) | Nashville, TN |  | Nov 11 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Houston Galleria Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-houston-galleria-market-8314cb80e354?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 11 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor - Utah Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-utah-market-cddb5e0e8972?utm_source=github&utm_medium=new-grad-sales-list) | Salt Lake City, UT |  | Nov 11 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor - Mountain West Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-mountain-west-market-0f428a4e75df?utm_source=github&utm_medium=new-grad-sales-list) | Spokane, WA | $80,000–$90,000/yr | Nov 11 |

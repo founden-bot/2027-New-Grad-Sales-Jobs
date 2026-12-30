@@ -1,11 +1,11 @@
 ---
 title: "United Rentals: new grad sales jobs and training programs (2027)"
-description: "22 open new grad sales jobs and training programs at United Rentals. Updated every day."
+description: "21 open new grad sales jobs and training programs at United Rentals. Updated every day."
 ---
 
 # United Rentals: new grad sales jobs and training programs (2027)
 
-**22 open, newest first. Updated Dec 29, 2026.**
+**21 open, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [United Rentals on SalesJobs.Now](https://salesjobs.now/platforms/united-rentals?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -28,7 +28,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | United Rentals | [Sales Development Program Sales Associate](https://salesjobs.now/jobs/sales-development-program-sales-associate-84ec3efa557a?utm_source=github&utm_medium=new-grad-sales-list) | Miami, FL |  | Oct 21 |
 | United Rentals | [Sales Development Program Sales Associate - Trench Safety](https://salesjobs.now/jobs/sales-development-program-sales-associate-trench-safety-a284e66845a3?utm_source=github&utm_medium=new-grad-sales-list) | Phoenix, AZ |  | Oct 20 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-c8f311e61d95?utm_source=github&utm_medium=new-grad-sales-list) | Lincoln Park, MI |  | Sep 28 |
-| United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-4a7f94242dcc?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Sep 25 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-b29823af0755?utm_source=github&utm_medium=new-grad-sales-list) | South Roxana, IL | $32–$46.05/hr | Sep 25 |
 | United Rentals | [Sales Development Program Sales Associate - Trench Safety](https://salesjobs.now/jobs/sales-development-program-sales-associate-trench-safety-c09285164ef0?utm_source=github&utm_medium=new-grad-sales-list) | Hyattsville, MD | $32.65–$48.95/hr | Aug 20 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-b7f740d25b8a?utm_source=github&utm_medium=new-grad-sales-list) | Branch LAX South Gate, CA | $31.05–$46.60/hr | Jul 17 |

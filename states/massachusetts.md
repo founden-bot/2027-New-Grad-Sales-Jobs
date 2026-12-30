@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Massachusetts (2027)"
-description: "27 open new grad sales jobs and training programs in Massachusetts, at Red Bull, Ryder, Sherwin-Williams and others. Updated every day."
+description: "26 open new grad sales jobs and training programs in Massachusetts, at Red Bull, Ryder, Sherwin-Williams and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Massachusetts (2027)
 
-**27 open at 14 companies, newest first. Updated Dec 29, 2026.**
+**26 open at 13 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Massachusetts on SalesJobs.Now](https://salesjobs.now/massachusetts-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -28,7 +28,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Ryder | [Vehicles Sales Management Trainee - Used Truck Center](https://salesjobs.now/jobs/vehicles-sales-management-trainee-used-truck-center-8b3f8309bfa8?utm_source=github&utm_medium=new-grad-sales-list) | Salisbury, MA | $25/hr | Nov 16 |
 | Daikin Applied | [Ignite Sales Development Program - Boston, MA July 2027](https://salesjobs.now/jobs/ignite-sales-development-program-boston-ma-july-2027-22e51f3a28cb?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July · No visa sponsorship | Boston, MA | $40.80/hr | Nov 13 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a9958ba9e73d?utm_source=github&utm_medium=new-grad-sales-list) | Bridgewater, MA |  | Nov 11 |
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-4156a7436887?utm_source=github&utm_medium=new-grad-sales-list) | Medford, MA | $27.85/hr | Nov 9 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-75938a970baf?utm_source=github&utm_medium=new-grad-sales-list) | South Boston, MA |  | Nov 5 |
 | Rexel | [2027 Sales & Operations Development Program (Starting June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-starting-june-2027-f3919fce6c93?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June · GPA 3.0 or higher | Fall River, MA | $28–$30/hr | Nov 4 |
 | Rexel | [2027 Sales & Operations Development Program (Starting June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-starting-june-2027-9f673c17d588?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June · GPA 3.0 or higher | Fall River, MA | $28–$30/hr | Nov 4 |

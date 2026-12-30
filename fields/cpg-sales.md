@@ -1,11 +1,11 @@
 ---
 title: "CPG sales jobs for new graduates and training programs (2027)"
-description: "103 open CPG sales jobs for new graduates and training programs, at Red Bull, US Foods, Coca-Cola Consolidated and others. Updated every day."
+description: "105 open CPG sales jobs for new graduates and training programs, at Red Bull, US Foods, Coca-Cola Consolidated and others. Updated every day."
 ---
 
 # CPG sales jobs for new graduates and training programs (2027)
 
-**103 open at 7 companies, newest first. Updated Dec 29, 2026.**
+**105 open at 7 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,10 +13,12 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-89e25908cbf3?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-f2a5b1c9b90a?utm_source=github&utm_medium=new-grad-sales-list) | Evansville, IN |  | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a2d6998f950d?utm_source=github&utm_medium=new-grad-sales-list) | Sterling Heights, MI |  | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d93253e3773d?utm_source=github&utm_medium=new-grad-sales-list) | Kalamazoo, MI |  | Dec 29 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-89e25908cbf3?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 29 |
+| Coca-Cola Consolidated | [Trainee Route Sales 5Day NU](https://salesjobs.now/jobs/trainee-route-sales-5day-nu-5a6e95067503?utm_source=github&utm_medium=new-grad-sales-list) | Columbia, SC |  | Dec 29 |
+| Coca-Cola Consolidated | [Trainee Route Sales](https://salesjobs.now/jobs/trainee-route-sales-4e7f32a9d152?utm_source=github&utm_medium=new-grad-sales-list) | Fredericksburg, VA |  | Dec 29 |
 | Red Bull | [Sales Trainee - Brooklyn, NY](https://salesjobs.now/jobs/sales-trainee-brooklyn-ny-4bfd58adc8e3?utm_source=github&utm_medium=new-grad-sales-list) | New York, NY | $20.35–$30.53/hr | Dec 28 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-aa00dcc4803d?utm_source=github&utm_medium=new-grad-sales-list) | Arlington Heights, IL |  | Dec 28 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-e7aca70cb0ff?utm_source=github&utm_medium=new-grad-sales-list) | Altoona, PA |  | Dec 28 |

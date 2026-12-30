@@ -1,11 +1,11 @@
 ---
 title: "Sales development (SDR and BDR) jobs for new graduates and training programs (2027)"
-description: "101 open sales development (SDR and BDR) jobs for new graduates and training programs, at United Rentals, Daikin Applied, JX Enterprises and others. Updated every day."
+description: "100 open sales development (SDR and BDR) jobs for new graduates and training programs, at United Rentals, Daikin Applied, JX Enterprises and others. Updated every day."
 ---
 
 # Sales development (SDR and BDR) jobs for new graduates and training programs (2027)
 
-**101 open at 41 companies, newest first. Updated Dec 29, 2026.**
+**100 open at 41 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -87,7 +87,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Nordson | [Sales Development Program](https://salesjobs.now/jobs/sales-development-program-8238c61c27f7?utm_source=github&utm_medium=new-grad-sales-list)<br>GPA 3.2 or higher | Wixom, MI |  | Sep 29 |
 | UnitedHealth Group | [Sales Development Program - Minnetonka, MN](https://salesjobs.now/jobs/sales-development-program-minnetonka-mn-cb721a6a5a4a?utm_source=github&utm_medium=new-grad-sales-list)<br>Final-year students or graduates within 24 months · No visa sponsorship | Minnetonka, MN | $16–$24/hr | Sep 28 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-c8f311e61d95?utm_source=github&utm_medium=new-grad-sales-list) | Lincoln Park, MI |  | Sep 28 |
-| United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-4a7f94242dcc?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Sep 25 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-b29823af0755?utm_source=github&utm_medium=new-grad-sales-list) | South Roxana, IL | $32–$46.05/hr | Sep 25 |
 | UnitedHealth Group | [Sales Development Program - Denver, CO](https://salesjobs.now/jobs/sales-development-program-denver-co-9096aaa4550a?utm_source=github&utm_medium=new-grad-sales-list)<br>Final-year students or graduates within 24 months · No visa sponsorship | Englewood, CO | $16–$24/hr | Sep 24 |
 | UnitedHealth Group | [Sales Development Program - Miami, FL](https://salesjobs.now/jobs/sales-development-program-miami-fl-04e68bb1b07c?utm_source=github&utm_medium=new-grad-sales-list)<br>Final-year students or graduates within 24 months · No visa sponsorship | Miami, FL | $16–$24/hr | Sep 23 |

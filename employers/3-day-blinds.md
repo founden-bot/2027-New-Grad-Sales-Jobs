@@ -5,7 +5,7 @@ description: "31 open new grad sales jobs and training programs at 3 Day Blinds.
 
 # 3 Day Blinds: new grad sales jobs and training programs (2027)
 
-**31 open, newest first. Updated Dec 29, 2026.**
+**31 open, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [3 Day Blinds on SalesJobs.Now](https://salesjobs.now/platforms/3-day-blinds?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 

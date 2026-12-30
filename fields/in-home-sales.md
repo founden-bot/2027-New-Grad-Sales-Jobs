@@ -5,7 +5,7 @@ description: "34 open in-home sales jobs for new graduates and training programs
 
 # In-home sales jobs for new graduates and training programs (2027)
 
-**34 open at 3 companies, newest first. Updated Dec 29, 2026.**
+**34 open at 3 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 

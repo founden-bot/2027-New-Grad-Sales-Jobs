@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Virginia (2027)"
-description: "38 open new grad sales jobs and training programs in Virginia, at Sherwin-Williams, Kemper, Ryder and others. Updated every day."
+description: "39 open new grad sales jobs and training programs in Virginia, at Sherwin-Williams, Kemper, Ryder and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Virginia (2027)
 
-**38 open at 19 companies, newest first. Updated Dec 29, 2026.**
+**39 open at 19 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Virginia on SalesJobs.Now](https://salesjobs.now/virginia-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Coca-Cola Consolidated | [Trainee Route Sales](https://salesjobs.now/jobs/trainee-route-sales-4e7f32a9d152?utm_source=github&utm_medium=new-grad-sales-list) | Fredericksburg, VA |  | Dec 29 |
 | Rexel | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-da156801b8e6?utm_source=github&utm_medium=new-grad-sales-list) | Richmond, VA |  | Dec 23 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: North Virginia Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-north-virginia-market-30d490cf93c6?utm_source=github&utm_medium=new-grad-sales-list) | Vienna, VA | $80,000–$92,500/yr | Dec 22 |
 | Coca-Cola Consolidated | [Trainee Route Sales](https://salesjobs.now/jobs/trainee-route-sales-56ea38e69877?utm_source=github&utm_medium=new-grad-sales-list) | Staunton, VA |  | Dec 17 |

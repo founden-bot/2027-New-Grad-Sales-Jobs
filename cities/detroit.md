@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Detroit (2027)"
-description: "16 open new grad sales jobs and training programs in and around Detroit, at Bank of America, RR Donnelley, Red Bull and others. Updated every day."
+description: "17 open new grad sales jobs and training programs in and around Detroit, at Bank of America, RR Donnelley, Red Bull and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Detroit (2027)
 
-**16 open at 8 companies, newest first. Updated Dec 29, 2026.**
+**17 open at 9 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Detroit on SalesJobs.Now](https://salesjobs.now/detroit-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -14,6 +14,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a2d6998f950d?utm_source=github&utm_medium=new-grad-sales-list) | Sterling Heights, MI |  | Dec 29 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-575411ec3709?utm_source=github&utm_medium=new-grad-sales-list) | Detroit, MI |  | Dec 29 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-2ee614087e82?utm_source=github&utm_medium=new-grad-sales-list) | Detroit, MI | $68,200–$87,100/yr | Dec 28 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-e483664834d2?utm_source=github&utm_medium=new-grad-sales-list) | Taylor, MI |  | Dec 21 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d05e1bbfc700?utm_source=github&utm_medium=new-grad-sales-list) | Sterling Heights, MI |  | Dec 16 |

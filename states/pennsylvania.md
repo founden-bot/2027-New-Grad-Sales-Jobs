@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Pennsylvania (2027)"
-description: "57 open new grad sales jobs and training programs in Pennsylvania, at Enterprise Mobility, Penske Truck Leasing, Red Bull and others. Updated every day."
+description: "56 open new grad sales jobs and training programs in Pennsylvania, at Enterprise Mobility, Penske Truck Leasing, Red Bull and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Pennsylvania (2027)
 
-**57 open at 17 companies, newest first. Updated Dec 29, 2026.**
+**56 open at 17 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Pennsylvania on SalesJobs.Now](https://salesjobs.now/pennsylvania-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -46,7 +46,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Penske Truck Leasing | [Remarketing Sales and Management Trainee](https://salesjobs.now/jobs/remarketing-sales-and-management-trainee-8e9dca86ab34?utm_source=github&utm_medium=new-grad-sales-list) | Reading, PA |  | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-33f479672c44?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ba7f582069d8?utm_source=github&utm_medium=new-grad-sales-list) | Erie, PA | $100,000/yr | Nov 17 |
-| Johnson Controls | [BEST Technical Sales Trainee - Security - Johnstown, PA](https://salesjobs.now/jobs/best-technical-sales-trainee-security-johnstown-pa-3ec7b33255ff?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating December 2026 or May/June 2027 · US citizens and permanent residents only | Johnstown, PA | $89,000/yr | Nov 15 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-536c768198d1?utm_source=github&utm_medium=new-grad-sales-list) | Scranton, PA |  | Nov 13 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-7bceb3cd3766?utm_source=github&utm_medium=new-grad-sales-list) | Bensalem Township, PA |  | Nov 11 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-216a681df1b5?utm_source=github&utm_medium=new-grad-sales-list) | Bensalem Township, PA |  | Nov 11 |

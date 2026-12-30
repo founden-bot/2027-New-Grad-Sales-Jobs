@@ -1,11 +1,11 @@
 ---
 title: "Graybar: new grad sales jobs and training programs (2027)"
-description: "38 open new grad sales jobs and training programs at Graybar. Updated every day."
+description: "37 open new grad sales jobs and training programs at Graybar. Updated every day."
 ---
 
 # Graybar: new grad sales jobs and training programs (2027)
 
-**38 open, newest first. Updated Dec 29, 2026.**
+**37 open, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Graybar on SalesJobs.Now](https://salesjobs.now/platforms/graybar?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -13,7 +13,6 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-615120f518f7?utm_source=github&utm_medium=new-grad-sales-list) | Louisville, KY | $21.62/hr | Dec 28 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-70528cd4caa0?utm_source=github&utm_medium=new-grad-sales-list) | Charleston, SC | $22.00/hr | Dec 14 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-9b2bd4595863?utm_source=github&utm_medium=new-grad-sales-list) | Jefferson City, MO | $20.00–$23.00/hr | Dec 3 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-748a16457b45?utm_source=github&utm_medium=new-grad-sales-list) | Fort Wayne, IN | $20.00/hr | Nov 30 |

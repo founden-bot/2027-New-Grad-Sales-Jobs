@@ -5,7 +5,7 @@ description: "78 open new grad sales jobs and training programs at Red Bull. Upd
 
 # Red Bull: new grad sales jobs and training programs (2027)
 
-**78 open, newest first. Updated Dec 29, 2026.**
+**78 open, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Red Bull on SalesJobs.Now](https://salesjobs.now/platforms/red-bull?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -13,10 +13,10 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-89e25908cbf3?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-f2a5b1c9b90a?utm_source=github&utm_medium=new-grad-sales-list) | Evansville, IN |  | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a2d6998f950d?utm_source=github&utm_medium=new-grad-sales-list) | Sterling Heights, MI |  | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d93253e3773d?utm_source=github&utm_medium=new-grad-sales-list) | Kalamazoo, MI |  | Dec 29 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-89e25908cbf3?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 29 |
 | Red Bull | [Sales Trainee - Brooklyn, NY](https://salesjobs.now/jobs/sales-trainee-brooklyn-ny-4bfd58adc8e3?utm_source=github&utm_medium=new-grad-sales-list) | New York, NY | $20.35–$30.53/hr | Dec 28 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-aa00dcc4803d?utm_source=github&utm_medium=new-grad-sales-list) | Arlington Heights, IL |  | Dec 28 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-e7aca70cb0ff?utm_source=github&utm_medium=new-grad-sales-list) | Altoona, PA |  | Dec 28 |

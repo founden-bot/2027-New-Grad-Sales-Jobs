@@ -1,11 +1,11 @@
 ---
 title: "Johnson Controls: new grad sales jobs and training programs (2027)"
-description: "20 open new grad sales jobs and training programs at Johnson Controls. Updated every day."
+description: "19 open new grad sales jobs and training programs at Johnson Controls. Updated every day."
 ---
 
 # Johnson Controls: new grad sales jobs and training programs (2027)
 
-**20 open, newest first. Updated Dec 29, 2026.**
+**19 open, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Johnson Controls on SalesJobs.Now](https://salesjobs.now/platforms/johnson-controls?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -24,7 +24,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Johnson Controls | [BEST Technical Sales Trainee - HVAC Controls- Beaumont, TX](https://salesjobs.now/jobs/best-technical-sales-trainee-hvac-controls-beaumont-tx-ca069d28c45e?utm_source=github&utm_medium=new-grad-sales-list)<br>Engineering graduates, December 2026 or May/June 2027 · US citizens and permanent residents only | Beaumont, TX | $98,600/yr | Dec 2 |
 | Johnson Controls | [BEST Technical Sales Trainee - Fire - Allentown, PA](https://salesjobs.now/jobs/best-technical-sales-trainee-fire-allentown-pa-74990de4da58?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's graduates finishing December 2026 · US citizens and permanent residents only | Allentown, PA | $89,800/yr | Dec 1 |
 | Johnson Controls | [BEST Technical Sales Trainee - Security - Seattle, WA](https://salesjobs.now/jobs/best-technical-sales-trainee-security-seattle-wa-de4a77b6516a?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating December 2026 or May/June 2027 · US citizens and permanent residents only | Seattle, WA | $91,000/yr | Nov 30 |
-| Johnson Controls | [BEST Technical Sales Trainee - Security - Johnstown, PA](https://salesjobs.now/jobs/best-technical-sales-trainee-security-johnstown-pa-3ec7b33255ff?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating December 2026 or May/June 2027 · US citizens and permanent residents only | Johnstown, PA | $89,000/yr | Nov 15 |
 | Johnson Controls | [BEST Technical Sales Trainee - Fire - San Francisco, CA](https://salesjobs.now/jobs/best-technical-sales-trainee-fire-san-francisco-ca-a253d1db6e2c?utm_source=github&utm_medium=new-grad-sales-list)<br>Seniors graduating December 2026 to June 2027 · 26 weeks · US citizens and permanent residents only | San Francisco, CA | $89,800/yr | Oct 31 |
 | Johnson Controls | [BEST Technical Sales Trainee - Fire - Las Vegas, NV](https://salesjobs.now/jobs/best-technical-sales-trainee-fire-las-vegas-nv-acff5495279e?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating December 2026 or May/June 2027 · US citizens and permanent residents only | Las Vegas, NV | $89,800/yr | Oct 31 |
 | Johnson Controls | [BEST Technical Sales Trainee - Equipment - Greenville, SC](https://salesjobs.now/jobs/best-technical-sales-trainee-equipment-greenville-sc-f08c1c58f019?utm_source=github&utm_medium=new-grad-sales-list)<br>Engineering graduates, December 2026 or May/June 2027 · June to November · US citizens and permanent residents only · Lodging provided during Florida training | Greenville, SC | $85,000/yr | Oct 31 |

@@ -5,7 +5,7 @@ description: "New grad sales jobs and training programs whose posting does not r
 
 # New grad sales jobs and training programs for international students (2027)
 
-**297 of the 1,200 open jobs say they sponsor no visa or take only citizens or permanent residents. They are left out here. Updated Dec 29, 2026.**
+**296 of the 1,200 open jobs say they sponsor no visa or take only citizens or permanent residents. They are left out here. Updated Dec 30, 2026.**
 
 The jobs below do not say, so ask before you spend an evening on the application. After graduating on an F-1 visa you can usually work for 12 months on OPT without the company filing anything. Tell the company when that ends, and ask your international office first.
 
@@ -17,14 +17,18 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-89e25908cbf3?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-f2a5b1c9b90a?utm_source=github&utm_medium=new-grad-sales-list) | Evansville, IN |  | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a2d6998f950d?utm_source=github&utm_medium=new-grad-sales-list) | Sterling Heights, MI |  | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d93253e3773d?utm_source=github&utm_medium=new-grad-sales-list) | Kalamazoo, MI |  | Dec 29 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-89e25908cbf3?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 29 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-575411ec3709?utm_source=github&utm_medium=new-grad-sales-list) | Detroit, MI |  | Dec 29 |
+| Coca-Cola Consolidated | [Trainee Route Sales 5Day NU](https://salesjobs.now/jobs/trainee-route-sales-5day-nu-5a6e95067503?utm_source=github&utm_medium=new-grad-sales-list) | Columbia, SC |  | Dec 29 |
+| Coca-Cola Consolidated | [Trainee Route Sales](https://salesjobs.now/jobs/trainee-route-sales-4e7f32a9d152?utm_source=github&utm_medium=new-grad-sales-list) | Fredericksburg, VA |  | Dec 29 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Volunteer State. Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-volunteer-state-market-7363703ce8b2?utm_source=github&utm_medium=new-grad-sales-list) | Brentwood, TN |  | Dec 29 |
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: St. Louis Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-st-louis-market-84af4dd10f39?utm_source=github&utm_medium=new-grad-sales-list) | Frontenac, MO | $80,000–$92,500/yr | Dec 29 |
 | Red Bull | [Sales Trainee - Brooklyn, NY](https://salesjobs.now/jobs/sales-trainee-brooklyn-ny-4bfd58adc8e3?utm_source=github&utm_medium=new-grad-sales-list) | New York, NY | $20.35–$30.53/hr | Dec 28 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-49ebae2ddded?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders | Franklin Park, IL | $25/hr | Dec 28 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-b3345b984827?utm_source=github&utm_medium=new-grad-sales-list) | Fontana, CA | $26.80/hr | Dec 28 |
-| Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-615120f518f7?utm_source=github&utm_medium=new-grad-sales-list) | Louisville, KY | $21.62/hr | Dec 28 |
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-222e6c63a445?utm_source=github&utm_medium=new-grad-sales-list) | Ft Myers, FL | $20/hr | Dec 28 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Palm Beach Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-palm-beach-market-57702b4fa2f5?utm_source=github&utm_medium=new-grad-sales-list) | Palm Beach, FL |  | Dec 28 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-2ee614087e82?utm_source=github&utm_medium=new-grad-sales-list) | Detroit, MI | $68,200–$87,100/yr | Dec 28 |
@@ -37,8 +41,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Patsnap | [Sales Development Representative (Life Science Graduates)](https://salesjobs.now/jobs/sales-development-representative-life-science-graduates-6c4fd5105d00?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent Life Sciences graduates or early-career professionals | San Diego, CA | $72,384/yr | Dec 22 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Northern NE Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-northern-ne-market-6dd799bd9462?utm_source=github&utm_medium=new-grad-sales-list) | Portland, ME | $80,000–$90,000/yr | Dec 22 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: North Virginia Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-north-virginia-market-30d490cf93c6?utm_source=github&utm_medium=new-grad-sales-list) | Vienna, VA | $80,000–$92,500/yr | Dec 22 |
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Delaware South Jersey Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-delaware-south-jersey-d772be330706?utm_source=github&utm_medium=new-grad-sales-list) | Mount Laurel, NJ | $80,000–$92,500/yr | Dec 22 |
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Charlotte & Associates Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-charlotte-associates-00432298a064?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC |  | Dec 22 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-ef44a36a7059?utm_source=github&utm_medium=new-grad-sales-list) | Obetz, OH | $25/hr | Dec 21 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-7c5a34bacad3?utm_source=github&utm_medium=new-grad-sales-list) | Baytown, TX |  | Dec 21 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-ef8fbabeb066?utm_source=github&utm_medium=new-grad-sales-list) | Toledo, OH |  | Dec 21 |
@@ -68,7 +70,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Drees Homes | [New Home Sales Trainee](https://salesjobs.now/jobs/new-home-sales-trainee-da5ccfd3b2cc?utm_source=github&utm_medium=new-grad-sales-list) | Brentwood, TN |  | Dec 12 |
 | Rexel | [2027 Sales & Operations Development Program (Starting June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-starting-june-2027-58454c6011cd?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June · GPA 3.0 or higher | Denver, CO | $26.44–$30/hr | Dec 11 |
 | Redox | [Graduate Level Sales Representative (Chemicals) - Dallas, Texas](https://salesjobs.now/jobs/graduate-level-sales-representative-chemicals-dallas-texas-a2d26cf8bdbd?utm_source=github&utm_medium=new-grad-sales-list)<br>Science or business graduates, or service experience | Plano, TX | $46,000–$60,000/yr | Dec 11 |
-| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-b185d35aa5ee?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC |  | Dec 11 |
 | Coca-Cola Consolidated | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-7d7b2e8c3c15?utm_source=github&utm_medium=new-grad-sales-list) | Greensboro, NC | $203/day | Dec 11 |
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-ff93645f1d97?utm_source=github&utm_medium=new-grad-sales-list) | Urbandale, IA | $8.76–$20/hr | Dec 11 |
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-943fb31f3480?utm_source=github&utm_medium=new-grad-sales-list) | Torrance, CA | $17.82–$20/hr | Dec 11 |
@@ -80,7 +81,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Phoenix Contact | [Technical Sales Trainee (Sales Engineer Training Program)](https://salesjobs.now/jobs/technical-sales-trainee-sales-engineer-training-program-f31ba68ae2f3?utm_source=github&utm_medium=new-grad-sales-list)<br>Apply by January 15 | Baton Rouge, LA |  | Dec 9 |
 | Phoenix Contact | [Technical Sales Trainee (Sales Engineer Training Program)](https://salesjobs.now/jobs/technical-sales-trainee-sales-engineer-training-program-d59c64c88c07?utm_source=github&utm_medium=new-grad-sales-list)<br>Apply by January 15 | Boston, MA |  | Dec 9 |
 | Phoenix Contact | [Technical Sales Trainee (Sales Engineer Training Program)](https://salesjobs.now/jobs/technical-sales-trainee-sales-engineer-training-program-46fb9e18e4d2?utm_source=github&utm_medium=new-grad-sales-list)<br>Apply by January 15 | Salt Lake City, UT |  | Dec 9 |
-| Coca-Cola Consolidated | [Trainee Route Sales](https://salesjobs.now/jobs/trainee-route-sales-454fecf9595b?utm_source=github&utm_medium=new-grad-sales-list) | Hagerstown, MD |  | Dec 9 |
 | Rexel | [2027 Sales & Operations Development Program (Starting June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-starting-june-2027-735bea3e4c90?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June · GPA 3.0 or higher | Portland, OR |  | Dec 8 |
 | Raymond James | [Financial Advisor Trainee-Cary, NC](https://salesjobs.now/jobs/financial-advisor-trainee-cary-nc-bb306058e2a9?utm_source=github&utm_medium=new-grad-sales-list) | Cary, NC |  | Dec 8 |
 | Tencent | [Tencent Cloud Sales Trainee](https://salesjobs.now/jobs/tencent-cloud-sales-trainee-c9e0d1aecfb2?utm_source=github&utm_medium=new-grad-sales-list)<br>Final-year undergraduates or graduate students · 52 weeks · Possible relocation package, case by case | California-Los Angeles, CA | $80,168.00–$95,000.00/yr | Dec 7 |
@@ -128,7 +128,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Expeditors | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-3f2559f7c8f8?utm_source=github&utm_medium=new-grad-sales-list) | Salt Lake City, UT | $26–$28/hr | Nov 20 |
 | Builders FirstSource | [Sales Trainee Sales - Outside Sales](https://salesjobs.now/jobs/sales-trainee-sales-outside-sales-0c90662a0906?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 20 |
 | United Rentals | [Sales Development Program Sales Associate - PHVAC](https://salesjobs.now/jobs/sales-development-program-sales-associate-phvac-7526fe6d69b0?utm_source=github&utm_medium=new-grad-sales-list) | Sparks, NV |  | Nov 18 |
-| Coca-Cola Consolidated | [Trainee Driver Route Sales](https://salesjobs.now/jobs/trainee-driver-route-sales-ead2ba25f449?utm_source=github&utm_medium=new-grad-sales-list) | Johnson City, TN | $168.07/day | Nov 18 |
+| Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-8b20951401d1?utm_source=github&utm_medium=new-grad-sales-list) | Kansas City, MO | $24.04/hr | Nov 18 |
 | Ziegler CAT | [Sales Development Representative (Trainee)](https://salesjobs.now/jobs/sales-development-representative-trainee-b3651301d4dc?utm_source=github&utm_medium=new-grad-sales-list) | Altoona, IA | $26.85–$32.21/hr | Nov 17 |
 | Sonepar | [STEP Associate (Sales/Operations Rotational Program)- Kansas City, MO](https://salesjobs.now/jobs/step-associate-sales-operations-rotational-program-kansas-city-mo-4f032cdf9764?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June · GPA 3.0 or higher | North Kansas City, MO |  | Nov 17 |
 | Shaw Industries | [Commercial Sales Trainee - Philadelphia, PA](https://salesjobs.now/jobs/commercial-sales-trainee-philadelphia-pa-b78cba7dbfb0?utm_source=github&utm_medium=new-grad-sales-list)<br>10 weeks · Housing options during training | Philadelphia, PA |  | Nov 17 |

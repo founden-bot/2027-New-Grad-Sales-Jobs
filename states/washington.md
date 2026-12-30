@@ -5,7 +5,7 @@ description: "13 open new grad sales jobs and training programs in Washington, a
 
 # New grad sales jobs and training programs in Washington (2027)
 
-**13 open at 8 companies, newest first. Updated Dec 29, 2026.**
+**13 open at 8 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Washington on SalesJobs.Now](https://salesjobs.now/washington-state-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

@@ -1,11 +1,11 @@
 ---
 title: "Logistics sales jobs for new graduates and training programs (2027)"
-description: "132 open logistics sales jobs for new graduates and training programs, at Penske Truck Leasing, Ryder, Dayton Freight and others. Updated every day."
+description: "131 open logistics sales jobs for new graduates and training programs, at Penske Truck Leasing, Ryder, Dayton Freight and others. Updated every day."
 ---
 
 # Logistics sales jobs for new graduates and training programs (2027)
 
-**132 open at 8 companies, newest first. Updated Dec 29, 2026.**
+**131 open at 8 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -100,7 +100,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-c1bcda21ad6f?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates and graduating seniors · 24 weeks | Roseville, MN |  | Nov 10 |
 | Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-ca2b789a57d6?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating seniors and recent graduates · 24 weeks | Rockford, IL | $60,000/yr | Nov 10 |
 | Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-eb2b8a637680?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates and graduating seniors · 24 weeks | Greenwood, IN |  | Nov 10 |
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-4156a7436887?utm_source=github&utm_medium=new-grad-sales-list) | Medford, MA | $27.85/hr | Nov 9 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-11124bfc1e03?utm_source=github&utm_medium=new-grad-sales-list) | Gulfport, MS |  | Nov 9 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-e1a0190041cb?utm_source=github&utm_medium=new-grad-sales-list) | Daytona Beach, FL | $25.00/hr | Nov 7 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-52305517df9a?utm_source=github&utm_medium=new-grad-sales-list) | Dothan, AL | $25.00/hr | Nov 7 |

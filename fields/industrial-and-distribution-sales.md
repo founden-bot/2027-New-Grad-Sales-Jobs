@@ -1,11 +1,11 @@
 ---
 title: "Industrial and distribution sales jobs for new graduates and training programs (2027)"
-description: "534 open industrial and distribution sales jobs for new graduates and training programs, at Sherwin-Williams, Penske Truck Leasing, Graybar and others. Updated every day."
+description: "530 open industrial and distribution sales jobs for new graduates and training programs, at Sherwin-Williams, Penske Truck Leasing, Graybar and others. Updated every day."
 ---
 
 # Industrial and distribution sales jobs for new graduates and training programs (2027)
 
-**534 open at 58 companies, newest first. Updated Dec 29, 2026.**
+**530 open at 58 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -15,7 +15,6 @@ Every job here was still on its company's own careers page at our last reading, 
 |---|---|---|---|---|
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-49ebae2ddded?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders | Franklin Park, IL | $25/hr | Dec 28 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-b3345b984827?utm_source=github&utm_medium=new-grad-sales-list) | Fontana, CA | $26.80/hr | Dec 28 |
-| Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-615120f518f7?utm_source=github&utm_medium=new-grad-sales-list) | Louisville, KY | $21.62/hr | Dec 28 |
 | Rexel | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-da156801b8e6?utm_source=github&utm_medium=new-grad-sales-list) | Richmond, VA |  | Dec 23 |
 | Rexel | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-35afe22af191?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC |  | Dec 23 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-58a9d6bef51c?utm_source=github&utm_medium=new-grad-sales-list) | Bensalem, PA |  | Dec 23 |
@@ -233,7 +232,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Graybar | [Sales Trainee - Broadband Utility](https://salesjobs.now/jobs/sales-trainee-broadband-utility-0e19e47d3db5?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO | $21.64/hr | Nov 16 |
 | Daikin Applied | [Ignite Sales Development Program - New York, NY - July 2027](https://salesjobs.now/jobs/ignite-sales-development-program-new-york-ny-july-2027-f66f81c1d5ec?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree, or HVAC certification plus experience · Starts July · No visa sponsorship | Long Island City, NY | $40.80/hr | Nov 16 |
 | Daikin Applied | [Ignite Sales Development Program - Dallas, TX - July 2027](https://salesjobs.now/jobs/ignite-sales-development-program-dallas-tx-july-2027-c511f87f3440?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July · No visa sponsorship | Dallas, TX | $34/hr | Nov 16 |
-| Johnson Controls | [BEST Technical Sales Trainee - Security - Johnstown, PA](https://salesjobs.now/jobs/best-technical-sales-trainee-security-johnstown-pa-3ec7b33255ff?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating December 2026 or May/June 2027 · US citizens and permanent residents only | Johnstown, PA | $89,000/yr | Nov 15 |
 | McWane | [Kennedy Valve-Inside Sales Coordinator Trainee](https://salesjobs.now/jobs/kennedy-valve-inside-sales-coordinator-trainee-7327be508445?utm_source=github&utm_medium=new-grad-sales-list) | Elmira, NY | $48,188–$59,526.50/yr | Nov 14 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-06286d0befff?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree by program start · No visa sponsorship | Lake Worth, FL | $55,100/yr | Nov 13 |
 | Daikin Applied | [Ignite Sales Development Program - Minnesota - July 2027](https://salesjobs.now/jobs/ignite-sales-development-program-minnesota-july-2027-3655346bfc4a?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July · No visa sponsorship | Duluth, MN | $34/hr | Nov 13 |
@@ -285,7 +283,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-eb2b8a637680?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates and graduating seniors · 24 weeks | Greenwood, IN |  | Nov 10 |
 | Convergint | [College Development Program - Sales in San Diego, CA](https://salesjobs.now/jobs/college-development-program-sales-in-san-diego-ca-fd632450572e?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $66,400–$78,500/yr | Nov 10 |
 | Zurn Elkay Water Solutions | [Sales Leadership Rotational Program - Midsouth USA](https://salesjobs.now/jobs/sales-leadership-rotational-program-midsouth-usa-267949e2a9f3?utm_source=github&utm_medium=new-grad-sales-list) | Field/ | $63,448–$82,482/yr | Nov 9 |
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-4156a7436887?utm_source=github&utm_medium=new-grad-sales-list) | Medford, MA | $27.85/hr | Nov 9 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-11124bfc1e03?utm_source=github&utm_medium=new-grad-sales-list) | Gulfport, MS |  | Nov 9 |
 | Graybar | [Sales Trainee - Electrical](https://salesjobs.now/jobs/sales-trainee-electrical-98e4c9ec026c?utm_source=github&utm_medium=new-grad-sales-list) | Rochester, NY | $20.00–$22.00/hr | Nov 9 |
 | Airgas | [Outside Sales Trainee](https://salesjobs.now/jobs/outside-sales-trainee-ca0d55616def?utm_source=github&utm_medium=new-grad-sales-list) | Toledo, OH |  | Nov 9 |
@@ -416,7 +413,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Nordson | [Sales Development Program](https://salesjobs.now/jobs/sales-development-program-07c7249a6a6b?utm_source=github&utm_medium=new-grad-sales-list)<br>GPA 3.2 or higher | Clinton, SC |  | Sep 29 |
 | Nordson | [Sales Development Program](https://salesjobs.now/jobs/sales-development-program-8238c61c27f7?utm_source=github&utm_medium=new-grad-sales-list)<br>GPA 3.2 or higher | Wixom, MI |  | Sep 29 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-c8f311e61d95?utm_source=github&utm_medium=new-grad-sales-list) | Lincoln Park, MI |  | Sep 28 |
-| United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-4a7f94242dcc?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Sep 25 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-b29823af0755?utm_source=github&utm_medium=new-grad-sales-list) | South Roxana, IL | $32–$46.05/hr | Sep 25 |
 | Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-001441eb3335?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates · No visa sponsorship · Housing and moving paid during training | King Of Prussia, PA | $78,840/yr | Sep 25 |
 | Oshkosh Corporation | [Sales Trainee - Access Equipment - Texas](https://salesjobs.now/jobs/sales-trainee-access-equipment-texas-9f0c9534b905?utm_source=github&utm_medium=new-grad-sales-list) | Texas | $51,400–$79,200/yr | Sep 24 |

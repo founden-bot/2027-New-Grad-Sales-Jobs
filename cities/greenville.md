@@ -5,7 +5,7 @@ description: "6 open new grad sales jobs and training programs in and around Gre
 
 # New grad sales jobs and training programs in Greenville (2027)
 
-**6 open at 5 companies, newest first. Updated Dec 29, 2026.**
+**6 open at 5 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Greenville on SalesJobs.Now](https://salesjobs.now/greenville-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

@@ -1,11 +1,11 @@
 ---
 title: "Construction sales jobs for new graduates and training programs (2027)"
-description: "74 open construction sales jobs for new graduates and training programs, at United Rentals, Johnson Controls, Builders FirstSource and others. Updated every day."
+description: "72 open construction sales jobs for new graduates and training programs, at United Rentals, Johnson Controls, Builders FirstSource and others. Updated every day."
 ---
 
 # Construction sales jobs for new graduates and training programs (2027)
 
-**74 open at 11 companies, newest first. Updated Dec 29, 2026.**
+**72 open at 11 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -37,7 +37,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | United Rentals | [Sales Development Program Sales Associate - PHVAC](https://salesjobs.now/jobs/sales-development-program-sales-associate-phvac-1ff51d20634e?utm_source=github&utm_medium=new-grad-sales-list) | Kennewick, WA | $29.05–$41.85/hr | Nov 18 |
 | United Rentals | [Sales Development Program Sales Associate - PHVAC](https://salesjobs.now/jobs/sales-development-program-sales-associate-phvac-4fbdee3f086e?utm_source=github&utm_medium=new-grad-sales-list) | Boise, ID |  | Nov 18 |
 | Mohawk Industries | [Sales Academy 2027 - Sales Development Program](https://salesjobs.now/jobs/sales-academy-2027-sales-development-program-362752e0c093?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent college graduates · GPA 2.5 or higher · Housing paid for, moving help | Calhoun, GA |  | Nov 17 |
-| Johnson Controls | [BEST Technical Sales Trainee - Security - Johnstown, PA](https://salesjobs.now/jobs/best-technical-sales-trainee-security-johnstown-pa-3ec7b33255ff?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating December 2026 or May/June 2027 · US citizens and permanent residents only | Johnstown, PA | $89,000/yr | Nov 15 |
 | McWane | [Kennedy Valve-Inside Sales Coordinator Trainee](https://salesjobs.now/jobs/kennedy-valve-inside-sales-coordinator-trainee-7327be508445?utm_source=github&utm_medium=new-grad-sales-list) | Elmira, NY | $48,188–$59,526.50/yr | Nov 14 |
 | Builders FirstSource | [Sales Trainee Sales - Outside Sales](https://salesjobs.now/jobs/sales-trainee-sales-outside-sales-1524c28caf33?utm_source=github&utm_medium=new-grad-sales-list) | Perris, CA |  | Nov 12 |
 | Builders FirstSource | [Sales Trainee Sales - Outside Sales](https://salesjobs.now/jobs/sales-trainee-sales-outside-sales-96acef44fa2e?utm_source=github&utm_medium=new-grad-sales-list) | Waldorf, MD |  | Nov 12 |
@@ -73,7 +72,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | 3MG Roofing & Solar | [Roofing Sales Trainee](https://salesjobs.now/jobs/roofing-sales-trainee-d5bdbbebcd61?utm_source=github&utm_medium=new-grad-sales-list) | Savannah, GA | $34,000/yr | Oct 9 |
 | Johnson Controls | [BEST Technical Sales Trainee - Fire - Tucson, AZ](https://salesjobs.now/jobs/best-technical-sales-trainee-fire-tucson-az-284448e92996?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating December 2026 or May/June 2027 · US citizens and permanent residents only | Tucson, AZ | $89,000/yr | Oct 5 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-c8f311e61d95?utm_source=github&utm_medium=new-grad-sales-list) | Lincoln Park, MI |  | Sep 28 |
-| United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-4a7f94242dcc?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Sep 25 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-b29823af0755?utm_source=github&utm_medium=new-grad-sales-list) | South Roxana, IL | $32–$46.05/hr | Sep 25 |
 | Johnson Controls | [BEST Technical Sales Trainee - Fire - Denver, CO](https://salesjobs.now/jobs/best-technical-sales-trainee-fire-denver-co-96b05043b336?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating December 2026 · US citizens and permanent residents only | Denver, CO | $91,000/yr | Sep 18 |
 | Johnson Controls | [BEST Technical Sales Trainee - Security - Burbank, CA](https://salesjobs.now/jobs/best-technical-sales-trainee-security-burbank-ca-8a665a347f52?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating December 2026 or May/June 2027 · US citizens and permanent residents only | Burbank, CA | $91,000/yr | Sep 17 |

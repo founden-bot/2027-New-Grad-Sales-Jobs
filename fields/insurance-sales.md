@@ -1,11 +1,11 @@
 ---
 title: "Insurance sales jobs for new graduates and training programs (2027)"
-description: "164 open insurance sales jobs for new graduates and training programs, at Kemper, Farmers Insurance District 40, HCSC and others. Updated every day."
+description: "165 open insurance sales jobs for new graduates and training programs, at Kemper, Farmers Insurance District 40, HCSC and others. Updated every day."
 ---
 
 # Insurance sales jobs for new graduates and training programs (2027)
 
-**164 open at 9 companies, newest first. Updated Dec 29, 2026.**
+**165 open at 9 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-575411ec3709?utm_source=github&utm_medium=new-grad-sales-list) | Detroit, MI |  | Dec 29 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-e3b12023231e?utm_source=github&utm_medium=new-grad-sales-list) | Summerville, GA |  | Dec 23 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-7c5a34bacad3?utm_source=github&utm_medium=new-grad-sales-list) | Baytown, TX |  | Dec 21 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-ef8fbabeb066?utm_source=github&utm_medium=new-grad-sales-list) | Toledo, OH |  | Dec 21 |

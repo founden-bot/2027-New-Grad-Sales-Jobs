@@ -5,7 +5,7 @@ description: "55 open new grad sales jobs and training programs at Enterprise Mo
 
 # Enterprise Mobility: new grad sales jobs and training programs (2027)
 
-**55 open, newest first. Updated Dec 29, 2026.**
+**55 open, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Enterprise Mobility on SalesJobs.Now](https://salesjobs.now/platforms/enterprise-mobility?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 

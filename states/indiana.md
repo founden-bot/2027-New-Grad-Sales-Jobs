@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Indiana (2027)"
-description: "32 open new grad sales jobs and training programs in Indiana, at Sherwin-Williams, Mutual of Omaha Mortgage, Kemper and others. Updated every day."
+description: "31 open new grad sales jobs and training programs in Indiana, at Sherwin-Williams, Mutual of Omaha Mortgage, Kemper and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Indiana (2027)
 
-**32 open at 16 companies, newest first. Updated Dec 29, 2026.**
+**31 open at 15 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Indiana on SalesJobs.Now](https://salesjobs.now/indiana-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -34,7 +34,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Indiana Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-indiana-market-a98bc0ac8ded?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Nov 5 |
 | Clean Harbors | [Class B Sales Route Driver Trainee](https://salesjobs.now/jobs/class-b-sales-route-driver-trainee-42a26f6c727d?utm_source=github&utm_medium=new-grad-sales-list) | Greenwood, IN |  | Nov 2 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-41ae5c329d18?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders | Fort Wayne, IN | $25/hr | Oct 9 |
-| United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-4a7f94242dcc?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Sep 25 |
 | Kemper | [Insurance Agent Trainee - Chicago South](https://salesjobs.now/jobs/insurance-agent-trainee-chicago-south-1cf5fdfff708?utm_source=github&utm_medium=new-grad-sales-list) | East Chicago, IN |  | Sep 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-6e80ff7acb16?utm_source=github&utm_medium=new-grad-sales-list) | Fort Wayne, IN |  | Sep 14 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - Tri State](https://salesjobs.now/jobs/2027-management-sales-training-program-tri-state-83b216c85623?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Evansville, IN and 6 more places | $53,000.00/yr | Sep 8 |
