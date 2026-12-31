@@ -5,7 +5,7 @@ description: "99 open sales development (SDR and BDR) jobs for new graduates and
 
 # Sales development (SDR and BDR) jobs for new graduates and training programs (2027)
 
-**99 open at 40 companies, newest first. Updated Dec 30, 2026.**
+**99 open at 40 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -26,14 +26,14 @@ Every job here was still on its company's own careers page at our last reading, 
 | United Rentals | [Equipment Associate- Inside Sales Development Program](https://salesjobs.now/jobs/equipment-associate-inside-sales-development-program-004329b12234?utm_source=github&utm_medium=new-grad-sales-list) | Branch HEJ La Vergne, TN |  | Dec 2 |
 | East Penn Manufacturing | [Sales Development Program (Entry Level)](https://salesjobs.now/jobs/sales-development-program-entry-level-7f96ff5257bb?utm_source=github&utm_medium=new-grad-sales-list) | Lyon Station, PA | $58,500/yr | Dec 2 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-d1d233c74008?utm_source=github&utm_medium=new-grad-sales-list) | Clare, MI | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-5537a41ef38b?utm_source=github&utm_medium=new-grad-sales-list) | Rockford, IL | $25/hr | Nov 26 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-97810ca974b1?utm_source=github&utm_medium=new-grad-sales-list) | Wadsworth, IL | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-ddb05bcda29e?utm_source=github&utm_medium=new-grad-sales-list) | De Pere, WI | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list) | Wyoming, MI | $25/hr | Nov 26 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-10211cd6a0e9?utm_source=github&utm_medium=new-grad-sales-list) | Bloomington, IL | $25/hr | Nov 26 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-72e75790a5be?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL | $27/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-87949c11a6d0?utm_source=github&utm_medium=new-grad-sales-list) | Elmhurst, IL | $27/hr | Nov 26 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-a2793ce45ae6?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $25/hr | Nov 26 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-5537a41ef38b?utm_source=github&utm_medium=new-grad-sales-list) | Rockford, IL | $25/hr | Nov 25 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-ddb05bcda29e?utm_source=github&utm_medium=new-grad-sales-list) | De Pere, WI | $25/hr | Nov 25 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list) | Wyoming, MI | $25/hr | Nov 25 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-87949c11a6d0?utm_source=github&utm_medium=new-grad-sales-list) | Elmhurst, IL | $27/hr | Nov 25 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-72e75790a5be?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL | $27/hr | Nov 25 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-50703f049248?utm_source=github&utm_medium=new-grad-sales-list) | Branch SAO San Antonio, TX |  | Nov 24 |
 | Salesforce | [Business Development Associate, Early Career](https://salesjobs.now/jobs/business-development-associate-early-career-4353178bc800?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts February 1 · No visa sponsorship | Chicago, IL | $69,500/yr | Nov 20 |
 | Great American Insurance Group | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-21a873856ee2?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Richfield, OH |  | Nov 19 |

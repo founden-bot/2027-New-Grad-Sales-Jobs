@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Florida (2027)"
-description: "69 open new grad sales jobs and training programs in Florida, at Sherwin-Williams, Kemper, Mutual of Omaha Mortgage and others. Updated every day."
+description: "70 open new grad sales jobs and training programs in Florida, at Sherwin-Williams, Kemper, Mutual of Omaha Mortgage and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Florida (2027)
 
-**69 open at 20 companies, newest first. Updated Dec 30, 2026.**
+**70 open at 20 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Florida on SalesJobs.Now](https://salesjobs.now/florida-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-24ad025f5de9?utm_source=github&utm_medium=new-grad-sales-list) | Pensacola, FL | $25.00/hr | Dec 30 |
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-222e6c63a445?utm_source=github&utm_medium=new-grad-sales-list) | Ft Myers, FL | $20/hr | Dec 28 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Palm Beach Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-palm-beach-market-57702b4fa2f5?utm_source=github&utm_medium=new-grad-sales-list) | Palm Beach, FL |  | Dec 28 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-8e43bee67f45?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree by program start · No visa sponsorship | Melbourne, FL | $53,000/yr | Dec 21 |
@@ -77,8 +78,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-4cffc7e34f46?utm_source=github&utm_medium=new-grad-sales-list) | Tampa, FL |  | Sep 16 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-984f5267785b?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-446ea9c8a7e6?utm_source=github&utm_medium=new-grad-sales-list) | Jacksonville, FL |  | Sep 15 |
-| BBI Logistics | [Account Executive-- May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list)<br>May 2027 graduates | Tampa, FL | up to $107,000/yr | Sep 10 |
 | Sherwin-Williams | [2026 Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/2026-management-sales-training-program-floorcovering-a444b391f8a6?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Tampa, FL and 8 more places |  | Aug 26 |
+| BBI Logistics | [Account Executive-- May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list)<br>May 2027 graduates | Tampa, FL | up to $107,000/yr | Aug 24 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-947b4c28cd87?utm_source=github&utm_medium=new-grad-sales-list) | Tallahassee, FL | $20.50/hr | Aug 18 |
 | Wesco | [2027 Sales & Operations Development Program (Begins June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-begins-june-2027-b57389e688e9?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June, 52 weeks | Pittsburgh, PA and 24 more places | $24.04–$26.45/hr | Jul 20 |
 | Graybar | [Sales Trainee – Comm Data](https://salesjobs.now/jobs/sales-trainee-comm-data-1d8bf1f03222?utm_source=github&utm_medium=new-grad-sales-list) | Miami, FL | $25.48/hr | Jun 1 |

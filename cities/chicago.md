@@ -5,7 +5,7 @@ description: "26 open new grad sales jobs and training programs in and around Ch
 
 # New grad sales jobs and training programs in Chicago (2027)
 
-**26 open at 14 companies, newest first. Updated Dec 30, 2026.**
+**26 open at 14 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Chicago on SalesJobs.Now](https://salesjobs.now/chicago-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -19,7 +19,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-8ada14b98090?utm_source=github&utm_medium=new-grad-sales-list) | Arlington Heights, IL |  | Dec 11 |
 | Salesforce | [Sales Development Representative, Nonprofit (Early Career)](https://salesjobs.now/jobs/sales-development-representative-nonprofit-early-career-826dbb93d1ff?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts February 1 · No visa sponsorship | Chicago, IL | $56,850–$76,125/yr | Dec 9 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-75fe1d9d6fd4?utm_source=github&utm_medium=new-grad-sales-list) | Arlington Heights, IL |  | Dec 1 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-72e75790a5be?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL | $27/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-72e75790a5be?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL | $27/hr | Nov 25 |
 | Salesforce | [Business Development Associate, Early Career](https://salesjobs.now/jobs/business-development-associate-early-career-4353178bc800?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts February 1 · No visa sponsorship | Chicago, IL | $69,500/yr | Nov 20 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-2be40ed37a6e?utm_source=github&utm_medium=new-grad-sales-list) | Arlington Heights, IL |  | Nov 18 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-dae2c0e9b1e5?utm_source=github&utm_medium=new-grad-sales-list) | Arlington Heights, IL |  | Nov 17 |

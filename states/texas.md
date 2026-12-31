@@ -5,7 +5,7 @@ description: "103 open new grad sales jobs and training programs in Texas, at Ke
 
 # New grad sales jobs and training programs in Texas (2027)
 
-**103 open at 37 companies, newest first. Updated Dec 30, 2026.**
+**103 open at 37 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Texas on SalesJobs.Now](https://salesjobs.now/texas-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-00dd0db372fd?utm_source=github&utm_medium=new-grad-sales-list) | Fort Worth, TX |  | Dec 30 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-89e25908cbf3?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-cda0d3b754aa?utm_source=github&utm_medium=new-grad-sales-list) | San Antonio, TX |  | Dec 28 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-653109166c83?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 23 |
@@ -37,7 +38,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Drees Homes | [New Home Sales Trainee](https://salesjobs.now/jobs/new-home-sales-trainee-8f280d607bd9?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 7 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6134f58f0e0f?utm_source=github&utm_medium=new-grad-sales-list) | Missouri City, TX | $68,200–$87,100/yr | Dec 7 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-425b1528cf5a?utm_source=github&utm_medium=new-grad-sales-list) | Hockley, TX | $68,200–$87,100/yr | Dec 7 |
-| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-49f643d7c29e?utm_source=github&utm_medium=new-grad-sales-list) | Friendswood, TX | $68,200–$87,100/yr | Dec 5 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-2d6f7e169a38?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 4 |
 | United Rentals | [Sales Development Program Sales Assocate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-assocate-fluid-solutions-1a24cb341782?utm_source=github&utm_medium=new-grad-sales-list) | Texas |  | Dec 3 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-25457264bb49?utm_source=github&utm_medium=new-grad-sales-list) | Carthage, TX |  | Dec 3 |

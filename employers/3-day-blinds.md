@@ -1,11 +1,11 @@
 ---
 title: "3 Day Blinds: new grad sales jobs and training programs (2027)"
-description: "30 open new grad sales jobs and training programs at 3 Day Blinds. Updated every day."
+description: "29 open new grad sales jobs and training programs at 3 Day Blinds. Updated every day."
 ---
 
 # 3 Day Blinds: new grad sales jobs and training programs (2027)
 
-**30 open, newest first. Updated Dec 30, 2026.**
+**29 open, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [3 Day Blinds on SalesJobs.Now](https://salesjobs.now/platforms/3-day-blinds?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -16,7 +16,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-2ee614087e82?utm_source=github&utm_medium=new-grad-sales-list) | Detroit, MI | $68,200–$87,100/yr | Dec 28 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6134f58f0e0f?utm_source=github&utm_medium=new-grad-sales-list) | Missouri City, TX | $68,200–$87,100/yr | Dec 7 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-425b1528cf5a?utm_source=github&utm_medium=new-grad-sales-list) | Hockley, TX | $68,200–$87,100/yr | Dec 7 |
-| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-49f643d7c29e?utm_source=github&utm_medium=new-grad-sales-list) | Friendswood, TX | $68,200–$87,100/yr | Dec 5 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-e1d2e4a6498d?utm_source=github&utm_medium=new-grad-sales-list) | York, PA | $68,200–$87,100/yr | Dec 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-0f5ee4a90ff5?utm_source=github&utm_medium=new-grad-sales-list) | Monroe Township, NJ | $68,200–$87,100/yr | Nov 24 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-bef68bd5245b?utm_source=github&utm_medium=new-grad-sales-list) | Princeton, NJ | $68,200–$87,100/yr | Nov 24 |

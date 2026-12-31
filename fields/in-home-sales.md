@@ -1,11 +1,11 @@
 ---
 title: "In-home sales jobs for new graduates and training programs (2027)"
-description: "33 open in-home sales jobs for new graduates and training programs, at 3 Day Blinds, Bone Dry Roofing, Allied Roofing Partners. Updated every day."
+description: "32 open in-home sales jobs for new graduates and training programs, at 3 Day Blinds, Bone Dry Roofing, Allied Roofing Partners. Updated every day."
 ---
 
 # In-home sales jobs for new graduates and training programs (2027)
 
-**33 open at 3 companies, newest first. Updated Dec 30, 2026.**
+**32 open at 3 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -17,7 +17,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Bone Dry Roofing | [Roofing Sales Trainee / Paid Career Development Program](https://salesjobs.now/jobs/roofing-sales-trainee-paid-career-development-program-020ed60279cb?utm_source=github&utm_medium=new-grad-sales-list)<br>High school graduates; no degree needed · Starts February 15, 3 weeks · Lodging during training travel | Indianapolis, IN |  | Dec 15 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6134f58f0e0f?utm_source=github&utm_medium=new-grad-sales-list) | Missouri City, TX | $68,200–$87,100/yr | Dec 7 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-425b1528cf5a?utm_source=github&utm_medium=new-grad-sales-list) | Hockley, TX | $68,200–$87,100/yr | Dec 7 |
-| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-49f643d7c29e?utm_source=github&utm_medium=new-grad-sales-list) | Friendswood, TX | $68,200–$87,100/yr | Dec 5 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-e1d2e4a6498d?utm_source=github&utm_medium=new-grad-sales-list) | York, PA | $68,200–$87,100/yr | Dec 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-0f5ee4a90ff5?utm_source=github&utm_medium=new-grad-sales-list) | Monroe Township, NJ | $68,200–$87,100/yr | Nov 24 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-bef68bd5245b?utm_source=github&utm_medium=new-grad-sales-list) | Princeton, NJ | $68,200–$87,100/yr | Nov 24 |

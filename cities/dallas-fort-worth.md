@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Dallas-Fort Worth (2027)"
-description: "26 open new grad sales jobs and training programs in and around Dallas-Fort Worth, at Red Bull, Bank of America, Kemper and others. Updated every day."
+description: "27 open new grad sales jobs and training programs in and around Dallas-Fort Worth, at Red Bull, Bank of America, Kemper and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Dallas-Fort Worth (2027)
 
-**26 open at 18 companies, newest first. Updated Dec 30, 2026.**
+**27 open at 18 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Dallas-Fort Worth on SalesJobs.Now](https://salesjobs.now/dallas-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-00dd0db372fd?utm_source=github&utm_medium=new-grad-sales-list) | Fort Worth, TX |  | Dec 30 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-89e25908cbf3?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-653109166c83?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 23 |
 | Applied Industrial Technologies | [Sales and Management Trainee - COMET](https://salesjobs.now/jobs/sales-and-management-trainee-comet-f0a0841078b9?utm_source=github&utm_medium=new-grad-sales-list) | Fort Worth, TX |  | Dec 18 |

@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in New York (2027)"
-description: "56 open new grad sales jobs and training programs in New York, at Sherwin-Williams, Red Bull, Bank of America and others. Updated every day."
+description: "55 open new grad sales jobs and training programs in New York, at Sherwin-Williams, Red Bull, Bank of America and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in New York (2027)
 
-**56 open at 20 companies, newest first. Updated Dec 30, 2026.**
+**55 open at 20 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [New York on SalesJobs.Now](https://salesjobs.now/new-york-state-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -51,7 +51,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-bb3c7ff745f4?utm_source=github&utm_medium=new-grad-sales-list) | Albany, NY |  | Nov 2 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a5876c3da5ab?utm_source=github&utm_medium=new-grad-sales-list) | Huntington, NY | $68,200–$87,100/yr | Nov 1 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-9629a5f36d71?utm_source=github&utm_medium=new-grad-sales-list) | Deer Park, NY | $32.75–$52.40/hr | Oct 31 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a5013e736917?utm_source=github&utm_medium=new-grad-sales-list) | Middletown, NY | $18.73–$28.10/hr | Oct 31 |
 | Red Bull | [On-Premise Sales Trainee - Brooklyn, NY](https://salesjobs.now/jobs/on-premise-sales-trainee-brooklyn-ny-17cb1f1a78e7?utm_source=github&utm_medium=new-grad-sales-list) | New York, NY | $20.35–$30.53/hr | Oct 31 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-2ee873373ee3?utm_source=github&utm_medium=new-grad-sales-list) | Garden City, NY | $25.00/hr | Oct 27 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-1861dee09d87?utm_source=github&utm_medium=new-grad-sales-list) | Rochester, NY | $51,000/yr | Oct 23 |

@@ -1,11 +1,11 @@
 ---
 title: "Industrial and distribution sales jobs for new graduates and training programs (2027)"
-description: "532 open industrial and distribution sales jobs for new graduates and training programs, at Sherwin-Williams, Penske Truck Leasing, Graybar and others. Updated every day."
+description: "534 open industrial and distribution sales jobs for new graduates and training programs, at Sherwin-Williams, Penske Truck Leasing, Graybar and others. Updated every day."
 ---
 
 # Industrial and distribution sales jobs for new graduates and training programs (2027)
 
-**532 open at 58 companies, newest first. Updated Dec 30, 2026.**
+**534 open at 58 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,6 +13,9 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-24ad025f5de9?utm_source=github&utm_medium=new-grad-sales-list) | Pensacola, FL | $25.00/hr | Dec 30 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-5132b7215d80?utm_source=github&utm_medium=new-grad-sales-list) | Greensboro, NC |  | Dec 30 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-d8ecccad05f7?utm_source=github&utm_medium=new-grad-sales-list) | Fayetteville, NC |  | Dec 30 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-ca27efa17102?utm_source=github&utm_medium=new-grad-sales-list) | Florence, SC |  | Dec 30 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-b82747abbb4b?utm_source=github&utm_medium=new-grad-sales-list) | Channahon, IL | $25/hr | Dec 29 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-49ebae2ddded?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders | Franklin Park, IL | $25/hr | Dec 28 |
@@ -156,17 +159,17 @@ Every job here was still on its company's own careers page at our last reading, 
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-748a16457b45?utm_source=github&utm_medium=new-grad-sales-list) | Fort Wayne, IN | $20.00/hr | Nov 30 |
 | Applied Industrial Technologies | [Sales and Management Trainee - COMET](https://salesjobs.now/jobs/sales-and-management-trainee-comet-cdf8c48ae1ff?utm_source=github&utm_medium=new-grad-sales-list) | Tonawanda, NY |  | Nov 30 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-d1d233c74008?utm_source=github&utm_medium=new-grad-sales-list) | Clare, MI | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-5537a41ef38b?utm_source=github&utm_medium=new-grad-sales-list) | Rockford, IL | $25/hr | Nov 26 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-97810ca974b1?utm_source=github&utm_medium=new-grad-sales-list) | Wadsworth, IL | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-ddb05bcda29e?utm_source=github&utm_medium=new-grad-sales-list) | De Pere, WI | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list) | Wyoming, MI | $25/hr | Nov 26 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-10211cd6a0e9?utm_source=github&utm_medium=new-grad-sales-list) | Bloomington, IL | $25/hr | Nov 26 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-72e75790a5be?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL | $27/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-87949c11a6d0?utm_source=github&utm_medium=new-grad-sales-list) | Elmhurst, IL | $27/hr | Nov 26 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-a2793ce45ae6?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $25/hr | Nov 26 |
 | BBI Logistics | [Account Executive - May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-dfce5d15606d?utm_source=github&utm_medium=new-grad-sales-list)<br>May 2027 graduates |  | up to $137,000/yr | Nov 26 |
 | BBI Logistics | [Account Executive - December 2026 Grads](https://salesjobs.now/jobs/account-executive-december-2026-grads-850808ac0711?utm_source=github&utm_medium=new-grad-sales-list)<br>December 2026 graduates | Columbus, OH | up to $137,000/yr | Nov 26 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-d7f6e40e70d2?utm_source=github&utm_medium=new-grad-sales-list) | Manassas, VA | $52,000/yr | Nov 25 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-5537a41ef38b?utm_source=github&utm_medium=new-grad-sales-list) | Rockford, IL | $25/hr | Nov 25 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-ddb05bcda29e?utm_source=github&utm_medium=new-grad-sales-list) | De Pere, WI | $25/hr | Nov 25 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list) | Wyoming, MI | $25/hr | Nov 25 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-87949c11a6d0?utm_source=github&utm_medium=new-grad-sales-list) | Elmhurst, IL | $27/hr | Nov 25 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-72e75790a5be?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL | $27/hr | Nov 25 |
 | 3MG Roofing & Solar | [Roofing Sales Trainee](https://salesjobs.now/jobs/roofing-sales-trainee-721f6601e4f3?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL | $34,000/yr | Nov 25 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-50703f049248?utm_source=github&utm_medium=new-grad-sales-list) | Branch SAO San Antonio, TX |  | Nov 24 |
 | Sherwin-Williams | [Management & Sales Training Program 2027 (Columbus)](https://salesjobs.now/jobs/management-sales-training-program-2027-columbus-cd77529b73a5?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Columbus, OH and 23 more places |  | Nov 24 |
@@ -420,7 +423,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Oshkosh Corporation | [Sales Trainee - Access Equipment - Texas](https://salesjobs.now/jobs/sales-trainee-access-equipment-texas-9f0c9534b905?utm_source=github&utm_medium=new-grad-sales-list) | Texas | $51,400–$79,200/yr | Sep 24 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-8e08b7a1ddfc?utm_source=github&utm_medium=new-grad-sales-list) | Bismarck, ND | $21.63–$23.00/hr | Sep 23 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-e2d987549eab?utm_source=github&utm_medium=new-grad-sales-list) | Goodyear, AZ | $25.00/hr | Sep 22 |
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-1104874463a9?utm_source=github&utm_medium=new-grad-sales-list) | West Fargo, ND | $25/hr | Sep 21 |
 | Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-6c0e60612e2c?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders by program start · No visa sponsorship | Birmingham, AL and 2 more places |  | Sep 18 |
 | Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-386be3f2076e?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders by program start · No visa sponsorship | Pensacola, FL and 1 more place |  | Sep 18 |
 | Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-90daeb7aea53?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders by program start · No visa sponsorship | Huntsville, AL and 5 more places |  | Sep 18 |
@@ -445,7 +447,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Sherwin-Williams | [2027 Management & Sales Training Program- Charleston SC](https://salesjobs.now/jobs/2027-management-sales-training-program-charleston-sc-6664d29e6ae4?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Charleston, SC and 9 more places | $53,000/yr | Sep 14 |
 | Shaw Industries | [Commercial Sales Trainee 2027](https://salesjobs.now/jobs/commercial-sales-trainee-2027-8ece528b233e?utm_source=github&utm_medium=new-grad-sales-list)<br>10 weeks · Corporate housing available during training | Cartersville, GA |  | Sep 10 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d89b0ad9ac27?utm_source=github&utm_medium=new-grad-sales-list) | Albany, NY | $20.00–$23.00/hr | Sep 10 |
-| BBI Logistics | [Account Executive-- May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list)<br>May 2027 graduates | Tampa, FL | up to $107,000/yr | Sep 10 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - Tri State](https://salesjobs.now/jobs/2027-management-sales-training-program-tri-state-83b216c85623?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Evansville, IN and 6 more places | $53,000.00/yr | Sep 8 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Western Michigan)](https://salesjobs.now/jobs/2027-management-sales-training-program-western-michigan-430a33fe1d1d?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree by program start · No visa sponsorship | Grand Rapids, MI and 17 more places |  | Sep 8 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Milwaukee)](https://salesjobs.now/jobs/2027-management-sales-training-program-milwaukee-e2e6b1d8a7fe?utm_source=github&utm_medium=new-grad-sales-list)<br>8 weeks · No visa sponsorship | Milwaukee, WI and 24 more places |  | Sep 8 |
@@ -503,6 +504,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | 84 Lumber | [Contractor Sales Trainee](https://salesjobs.now/jobs/contractor-sales-trainee-a57d388a8651?utm_source=github&utm_medium=new-grad-sales-list) | Savannah, GA | $50,000–$55,000/yr | Aug 26 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Wyoming)](https://salesjobs.now/jobs/2027-management-sales-training-program-wyoming-e119ca46454d?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Casper, WY and 11 more places |  | Aug 25 |
 | Sherwin-Williams | [Management & Sales Training Program](https://salesjobs.now/jobs/management-sales-training-program-dc466a80ee88?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Rochester, NY and 5 more places | $53,000/yr | Aug 24 |
+| BBI Logistics | [Account Executive-- May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list)<br>May 2027 graduates | Tampa, FL | up to $107,000/yr | Aug 24 |
 | United Rentals | [Sales Development Program Sales Associate - Trench Safety](https://salesjobs.now/jobs/sales-development-program-sales-associate-trench-safety-c09285164ef0?utm_source=github&utm_medium=new-grad-sales-list) | Hyattsville, MD | $32.65–$48.95/hr | Aug 20 |
 | Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-f86f026b50df?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent engineering bachelor's graduates · 14 weeks · No visa sponsorship · Lodging and relocation during training | Ridgeland, MS | $73,000/yr | Aug 20 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-947b4c28cd87?utm_source=github&utm_medium=new-grad-sales-list) | Tallahassee, FL | $20.50/hr | Aug 18 |

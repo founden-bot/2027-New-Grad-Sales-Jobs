@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Missouri (2027)"
-description: "29 open new grad sales jobs and training programs in Missouri, at Graybar, Kemper, Bank of America and others. Updated every day."
+description: "30 open new grad sales jobs and training programs in Missouri, at Graybar, Kemper, Red Bull and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Missouri (2027)
 
-**29 open at 14 companies, newest first. Updated Dec 30, 2026.**
+**30 open at 14 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Missouri on SalesJobs.Now](https://salesjobs.now/missouri-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-3bf58e118183?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO |  | Dec 30 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: St. Louis Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-st-louis-market-84af4dd10f39?utm_source=github&utm_medium=new-grad-sales-list) | Frontenac, MO | $80,000–$92,500/yr | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-492536a32e6d?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO |  | Dec 9 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-1bbbb7307059?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO |  | Dec 9 |

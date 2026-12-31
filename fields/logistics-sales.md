@@ -1,11 +1,11 @@
 ---
 title: "Logistics sales jobs for new graduates and training programs (2027)"
-description: "133 open logistics sales jobs for new graduates and training programs, at Penske Truck Leasing, Ryder, Dayton Freight and others. Updated every day."
+description: "135 open logistics sales jobs for new graduates and training programs, at Penske Truck Leasing, Ryder, Dayton Freight and others. Updated every day."
 ---
 
 # Logistics sales jobs for new graduates and training programs (2027)
 
-**133 open at 8 companies, newest first. Updated Dec 30, 2026.**
+**135 open at 8 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,6 +13,9 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-24ad025f5de9?utm_source=github&utm_medium=new-grad-sales-list) | Pensacola, FL | $25.00/hr | Dec 30 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-5132b7215d80?utm_source=github&utm_medium=new-grad-sales-list) | Greensboro, NC |  | Dec 30 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-d8ecccad05f7?utm_source=github&utm_medium=new-grad-sales-list) | Fayetteville, NC |  | Dec 30 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-ca27efa17102?utm_source=github&utm_medium=new-grad-sales-list) | Florence, SC |  | Dec 30 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-b82747abbb4b?utm_source=github&utm_medium=new-grad-sales-list) | Channahon, IL | $25/hr | Dec 29 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-49ebae2ddded?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders | Franklin Park, IL | $25/hr | Dec 28 |
@@ -138,8 +141,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-7529ac5cfff0?utm_source=github&utm_medium=new-grad-sales-list) | Dayton, OH | $25/hr | Oct 8 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-5bdafed8f4ee?utm_source=github&utm_medium=new-grad-sales-list) | Pompano Beach, FL | $50,000/yr | Oct 5 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-e2d987549eab?utm_source=github&utm_medium=new-grad-sales-list) | Goodyear, AZ | $25.00/hr | Sep 22 |
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-1104874463a9?utm_source=github&utm_medium=new-grad-sales-list) | West Fargo, ND | $25/hr | Sep 21 |
-| BBI Logistics | [Account Executive-- May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list)<br>May 2027 graduates | Tampa, FL | up to $107,000/yr | Sep 10 |
+| BBI Logistics | [Account Executive-- May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list)<br>May 2027 graduates | Tampa, FL | up to $107,000/yr | Aug 24 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-27632298d50f?utm_source=github&utm_medium=new-grad-sales-list) | Norton, MA |  | Jun 11 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-701f2ef6baca?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, OH | $53,000/yr | Apr 9 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-0b2cd41ce53e?utm_source=github&utm_medium=new-grad-sales-list) | Portland, ME |  | Mar 30 |

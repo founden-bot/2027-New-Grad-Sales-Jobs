@@ -1,8 +1,136 @@
 {
  "source": "SalesJobs.Now (https://salesjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "jobs": [
+  {
+   "company": "Red Bull",
+   "title": "Sales Trainee",
+   "places": [
+    "Fort Worth, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "cities": [
+    "Dallas-Fort Worth"
+   ],
+   "fields": [
+    "food and beverage sales",
+    "CPG sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-30",
+   "url": "https://salesjobs.now/jobs/sales-trainee-00dd0db372fd?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Red Bull",
+   "title": "Sales Trainee",
+   "places": [
+    "St. Louis, MO"
+   ],
+   "states": [
+    "MO"
+   ],
+   "cities": [
+    "St. Louis"
+   ],
+   "fields": [
+    "food and beverage sales",
+    "CPG sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-30",
+   "url": "https://salesjobs.now/jobs/sales-trainee-3bf58e118183?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Red Bull",
+   "title": "Sales Trainee",
+   "places": [
+    "Sierra Vista, AZ"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "cities": [],
+   "fields": [
+    "food and beverage sales",
+    "CPG sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-30",
+   "url": "https://salesjobs.now/jobs/sales-trainee-6f5cb2eb2fd8?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Penske Truck Leasing",
+   "title": "Sales and Operations Management Trainee",
+   "places": [
+    "Pensacola, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "cities": [
+    "Pensacola"
+   ],
+   "fields": [
+    "logistics sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": "$25.00/hr",
+   "season": null,
+   "posted": "2026-12-30",
+   "url": "https://salesjobs.now/jobs/sales-and-operations-management-trainee-24ad025f5de9?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Penske Truck Leasing",
+   "title": "Sales and Operations Management Trainee",
+   "places": [
+    "Greensboro, NC"
+   ],
+   "states": [
+    "NC"
+   ],
+   "cities": [
+    "Greensboro"
+   ],
+   "fields": [
+    "logistics sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-30",
+   "url": "https://salesjobs.now/jobs/sales-and-operations-management-trainee-5132b7215d80?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Penske Truck Leasing",
+   "title": "Sales and Operations Management Trainee",
+   "places": [
+    "Fayetteville, NC"
+   ],
+   "states": [
+    "NC"
+   ],
+   "cities": [],
+   "fields": [
+    "logistics sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-30",
+   "url": "https://salesjobs.now/jobs/sales-and-operations-management-trainee-d8ecccad05f7?utm_source=github&utm_medium=new-grad-sales-list"
+  },
   {
    "company": "Penske Truck Leasing",
    "title": "Sales and Operations Management Trainee",
@@ -500,6 +628,26 @@
    }
   },
   {
+   "company": "Red Bull",
+   "title": "Sales Trainee",
+   "places": [
+    "Sierra Vista, AZ"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "cities": [],
+   "fields": [
+    "food and beverage sales",
+    "CPG sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-24",
+   "url": "https://salesjobs.now/jobs/sales-trainee-ec56b69a0dd0?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
    "company": "Rexel",
    "title": "Sales Trainee",
    "places": [
@@ -562,26 +710,6 @@
    "season": null,
    "posted": "2026-12-23",
    "url": "https://salesjobs.now/jobs/sales-trainee-653109166c83?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Red Bull",
-   "title": "Sales Trainee",
-   "places": [
-    "Sierra Vista, AZ"
-   ],
-   "states": [
-    "AZ"
-   ],
-   "cities": [],
-   "fields": [
-    "food and beverage sales",
-    "CPG sales"
-   ],
-   "kind": "account-executive",
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-23",
-   "url": "https://salesjobs.now/jobs/sales-trainee-ec56b69a0dd0?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Penske Truck Leasing",
@@ -1411,28 +1539,6 @@
    "season": null,
    "posted": "2026-12-18",
    "url": "https://salesjobs.now/jobs/vehicle-sales-management-trainee-used-truck-center-4d56b89dcc2b?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Red Bull",
-   "title": "Sales Trainee",
-   "places": [
-    "Los Angeles, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "cities": [
-    "Los Angeles"
-   ],
-   "fields": [
-    "food and beverage sales",
-    "CPG sales"
-   ],
-   "kind": "account-executive",
-   "pay": "$21.62–$23.96/hr",
-   "season": null,
-   "posted": "2026-12-18",
-   "url": "https://salesjobs.now/jobs/sales-trainee-3786b4eb6da3?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Red Bull",
@@ -4170,26 +4276,6 @@
    "company": "Red Bull",
    "title": "Sales Trainee",
    "places": [
-    "Irwindale, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "cities": [],
-   "fields": [
-    "food and beverage sales",
-    "CPG sales"
-   ],
-   "kind": "account-executive",
-   "pay": "$21.62–$23.96/hr",
-   "season": null,
-   "posted": "2026-12-09",
-   "url": "https://salesjobs.now/jobs/sales-trainee-89db4e8da086?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Red Bull",
-   "title": "Sales Trainee",
-   "places": [
     "St. Louis, MO"
    ],
    "states": [
@@ -5447,25 +5533,6 @@
     "gpa": 3,
     "start": "2027-06"
    }
-  },
-  {
-   "company": "3 Day Blinds",
-   "title": "Sales Trainee",
-   "places": [
-    "Friendswood, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "cities": [],
-   "fields": [
-    "in-home sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$68,200–$87,100/yr",
-   "season": null,
-   "posted": "2026-12-05",
-   "url": "https://salesjobs.now/jobs/sales-trainee-49f643d7c29e?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Sherwin-Williams",
@@ -7361,6 +7428,25 @@
    "company": "JX Enterprises",
    "title": "Business Development Trainee",
    "places": [
+    "Rockford, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "cities": [],
+   "fields": [
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-development",
+   "pay": "$25/hr",
+   "season": null,
+   "posted": "2026-11-26",
+   "url": "https://salesjobs.now/jobs/business-development-trainee-5537a41ef38b?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "JX Enterprises",
+   "title": "Business Development Trainee",
+   "places": [
     "Wadsworth, IL"
    ],
    "states": [
@@ -7375,6 +7461,46 @@
    "season": null,
    "posted": "2026-11-26",
    "url": "https://salesjobs.now/jobs/business-development-trainee-97810ca974b1?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "JX Enterprises",
+   "title": "Business Development Trainee",
+   "places": [
+    "De Pere, WI"
+   ],
+   "states": [
+    "WI"
+   ],
+   "cities": [],
+   "fields": [
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-development",
+   "pay": "$25/hr",
+   "season": null,
+   "posted": "2026-11-26",
+   "url": "https://salesjobs.now/jobs/business-development-trainee-ddb05bcda29e?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "JX Enterprises",
+   "title": "Business Development Trainee",
+   "places": [
+    "Wyoming, MI"
+   ],
+   "states": [
+    "MI"
+   ],
+   "cities": [
+    "Grand Rapids"
+   ],
+   "fields": [
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-development",
+   "pay": "$25/hr",
+   "season": null,
+   "posted": "2026-11-26",
+   "url": "https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "JX Enterprises",
@@ -7399,14 +7525,12 @@
    "company": "JX Enterprises",
    "title": "Business Development Trainee",
    "places": [
-    "Bolingbrook, IL"
+    "Elmhurst, IL"
    ],
    "states": [
     "IL"
    ],
-   "cities": [
-    "Chicago"
-   ],
+   "cities": [],
    "fields": [
     "industrial and distribution sales"
    ],
@@ -7414,7 +7538,7 @@
    "pay": "$27/hr",
    "season": null,
    "posted": "2026-11-26",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-72e75790a5be?utm_source=github&utm_medium=new-grad-sales-list"
+   "url": "https://salesjobs.now/jobs/business-development-trainee-87949c11a6d0?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "JX Enterprises",
@@ -7539,71 +7663,14 @@
    "company": "JX Enterprises",
    "title": "Business Development Trainee",
    "places": [
-    "Rockford, IL"
+    "Bolingbrook, IL"
    ],
    "states": [
     "IL"
-   ],
-   "cities": [],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": "$25/hr",
-   "season": null,
-   "posted": "2026-11-25",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-5537a41ef38b?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "JX Enterprises",
-   "title": "Business Development Trainee",
-   "places": [
-    "De Pere, WI"
-   ],
-   "states": [
-    "WI"
-   ],
-   "cities": [],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": "$25/hr",
-   "season": null,
-   "posted": "2026-11-25",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-ddb05bcda29e?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "JX Enterprises",
-   "title": "Business Development Trainee",
-   "places": [
-    "Wyoming, MI"
-   ],
-   "states": [
-    "MI"
    ],
    "cities": [
-    "Grand Rapids"
+    "Chicago"
    ],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": "$25/hr",
-   "season": null,
-   "posted": "2026-11-25",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "JX Enterprises",
-   "title": "Business Development Trainee",
-   "places": [
-    "Elmhurst, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "cities": [],
    "fields": [
     "industrial and distribution sales"
    ],
@@ -7611,7 +7678,7 @@
    "pay": "$27/hr",
    "season": null,
    "posted": "2026-11-25",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-87949c11a6d0?utm_source=github&utm_medium=new-grad-sales-list"
+   "url": "https://salesjobs.now/jobs/business-development-trainee-72e75790a5be?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "3MG Roofing & Solar",
@@ -12916,26 +12983,6 @@
    }
   },
   {
-   "company": "Red Bull",
-   "title": "Sales Trainee",
-   "places": [
-    "Pueblo, CO"
-   ],
-   "states": [
-    "CO"
-   ],
-   "cities": [],
-   "fields": [
-    "food and beverage sales",
-    "CPG sales"
-   ],
-   "kind": "account-executive",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-12",
-   "url": "https://salesjobs.now/jobs/sales-trainee-c773dfa908ee?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
    "company": "Graybar",
    "title": "Sales Trainee",
    "places": [
@@ -13420,26 +13467,6 @@
    "season": null,
    "posted": "2026-11-11",
    "url": "https://salesjobs.now/jobs/sales-trainee-c53d577bd336?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Red Bull",
-   "title": "Sales Trainee",
-   "places": [
-    "Bridgewater, MA"
-   ],
-   "states": [
-    "MA"
-   ],
-   "cities": [],
-   "fields": [
-    "food and beverage sales",
-    "CPG sales"
-   ],
-   "kind": "account-executive",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-11",
-   "url": "https://salesjobs.now/jobs/sales-trainee-a9958ba9e73d?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Penske Truck Leasing",
@@ -19525,26 +19552,6 @@
   },
   {
    "company": "Red Bull",
-   "title": "Sales Trainee",
-   "places": [
-    "Middletown, NY"
-   ],
-   "states": [
-    "NY"
-   ],
-   "cities": [],
-   "fields": [
-    "food and beverage sales",
-    "CPG sales"
-   ],
-   "kind": "account-executive",
-   "pay": "$18.73–$28.10/hr",
-   "season": null,
-   "posted": "2026-10-31",
-   "url": "https://salesjobs.now/jobs/sales-trainee-a5013e736917?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Red Bull",
    "title": "On-Premise Sales Trainee - Brooklyn, NY",
    "places": [
     "New York, NY"
@@ -23554,26 +23561,6 @@
    }
   },
   {
-   "company": "Penske Truck Leasing",
-   "title": "Sales and Operations Management Trainee",
-   "places": [
-    "West Fargo, ND"
-   ],
-   "states": [
-    "ND"
-   ],
-   "cities": [],
-   "fields": [
-    "logistics sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": "$25/hr",
-   "season": null,
-   "posted": "2026-09-21",
-   "url": "https://salesjobs.now/jobs/sales-and-operations-management-trainee-1104874463a9?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
    "company": "Kemper",
    "title": "Insurance Agent Trainee",
    "places": [
@@ -25430,37 +25417,6 @@
    "season": null,
    "posted": "2026-09-10",
    "url": "https://salesjobs.now/jobs/sales-trainee-d89b0ad9ac27?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "BBI Logistics",
-   "title": "Account Executive-- May 2027 Grads",
-   "places": [
-    "Tampa, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "cities": [
-    "Tampa"
-   ],
-   "fields": [
-    "logistics sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": "up to $107,000/yr",
-   "season": null,
-   "posted": "2026-09-10",
-   "url": "https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list",
-   "facts": [
-    "May 2027 graduates"
-   ],
-   "terms": {
-    "who": "May 2027 graduates",
-    "years": [
-     "senior"
-    ]
-   }
   },
   {
    "company": "Verkada",
@@ -27771,6 +27727,37 @@
    ],
    "terms": {
     "visa": "no"
+   }
+  },
+  {
+   "company": "BBI Logistics",
+   "title": "Account Executive-- May 2027 Grads",
+   "places": [
+    "Tampa, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "cities": [
+    "Tampa"
+   ],
+   "fields": [
+    "logistics sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": "up to $107,000/yr",
+   "season": null,
+   "posted": "2026-08-24",
+   "url": "https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list",
+   "facts": [
+    "May 2027 graduates"
+   ],
+   "terms": {
+    "who": "May 2027 graduates",
+    "years": [
+     "senior"
+    ]
    }
   },
   {

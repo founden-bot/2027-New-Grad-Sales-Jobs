@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Colorado (2027)"
-description: "23 open new grad sales jobs and training programs in Colorado, at Red Bull, Sherwin-Williams, Bank of America and others. Updated every day."
+description: "22 open new grad sales jobs and training programs in Colorado, at Red Bull, Sherwin-Williams, Bank of America and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Colorado (2027)
 
-**23 open at 14 companies, newest first. Updated Dec 30, 2026.**
+**22 open at 14 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Colorado on SalesJobs.Now](https://salesjobs.now/colorado-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -22,7 +22,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6d2494d6a1a7?utm_source=github&utm_medium=new-grad-sales-list) | Denver, CO | $19.95–$22.05/hr | Dec 3 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-93dfa61b13bd?utm_source=github&utm_medium=new-grad-sales-list) | Parker, CO | $19.95–$22.05/hr | Dec 1 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-7e4a0e99fbc1?utm_source=github&utm_medium=new-grad-sales-list) | Loveland, CO | $19.95–$22.05/hr | Dec 1 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c773dfa908ee?utm_source=github&utm_medium=new-grad-sales-list) | Pueblo, CO |  | Nov 12 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Mountain Plains Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-mountain-plains-market-d498dc881839?utm_source=github&utm_medium=new-grad-sales-list) | Boulder, CO | $80,000–$90,000/yr | Nov 9 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Greater Denver Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-greater-denver-market-c1bca8238f6c?utm_source=github&utm_medium=new-grad-sales-list) | Greenwood Village, CO | $80,000–$90,000/yr | Nov 9 |
 | CarMax | [Sales Consultant Trainee- Full Time](https://salesjobs.now/jobs/sales-consultant-trainee-full-time-451f00aad7b0?utm_source=github&utm_medium=new-grad-sales-list) | Littleton, CO | $20/hr | Nov 7 |

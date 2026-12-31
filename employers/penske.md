@@ -1,11 +1,11 @@
 ---
 title: "Penske Truck Leasing: new grad sales jobs and training programs (2027)"
-description: "84 open new grad sales jobs and training programs at Penske Truck Leasing. Updated every day."
+description: "86 open new grad sales jobs and training programs at Penske Truck Leasing. Updated every day."
 ---
 
 # Penske Truck Leasing: new grad sales jobs and training programs (2027)
 
-**84 open, newest first. Updated Dec 30, 2026.**
+**86 open, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Penske Truck Leasing on SalesJobs.Now](https://salesjobs.now/platforms/penske?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -13,6 +13,9 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-24ad025f5de9?utm_source=github&utm_medium=new-grad-sales-list) | Pensacola, FL | $25.00/hr | Dec 30 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-5132b7215d80?utm_source=github&utm_medium=new-grad-sales-list) | Greensboro, NC |  | Dec 30 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-d8ecccad05f7?utm_source=github&utm_medium=new-grad-sales-list) | Fayetteville, NC |  | Dec 30 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-ca27efa17102?utm_source=github&utm_medium=new-grad-sales-list) | Florence, SC |  | Dec 30 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-b82747abbb4b?utm_source=github&utm_medium=new-grad-sales-list) | Channahon, IL | $25/hr | Dec 29 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-49ebae2ddded?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders | Franklin Park, IL | $25/hr | Dec 28 |
@@ -95,5 +98,4 @@ Every job here was still on its company's own careers page at our last reading, 
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-41ae5c329d18?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders | Fort Wayne, IN | $25/hr | Oct 9 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-7529ac5cfff0?utm_source=github&utm_medium=new-grad-sales-list) | Dayton, OH | $25/hr | Oct 8 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-e2d987549eab?utm_source=github&utm_medium=new-grad-sales-list) | Goodyear, AZ | $25.00/hr | Sep 22 |
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-1104874463a9?utm_source=github&utm_medium=new-grad-sales-list) | West Fargo, ND | $25/hr | Sep 21 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee - Nationwide](https://salesjobs.now/jobs/sales-and-operations-management-trainee-nationwide-81b073c60f4e?utm_source=github&utm_medium=new-grad-sales-list) | Reading, PA |  | Aug 27, 2024 |

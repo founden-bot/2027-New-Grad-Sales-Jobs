@@ -5,7 +5,7 @@ description: "New grad sales jobs and training programs whose posting does not r
 
 # New grad sales jobs and training programs for international students (2027)
 
-**296 of the 1,201 open jobs say they sponsor no visa or take only citizens or permanent residents. They are left out here. Updated Dec 30, 2026.**
+**296 of the 1,200 open jobs say they sponsor no visa or take only citizens or permanent residents. They are left out here. Updated Dec 31, 2026.**
 
 The jobs below do not say, so ask before you spend an evening on the application. After graduating on an F-1 visa you can usually work for 12 months on OPT without the company filing anything. Tell the company when that ends, and ask your international office first.
 
@@ -17,27 +17,27 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-00dd0db372fd?utm_source=github&utm_medium=new-grad-sales-list) | Fort Worth, TX |  | Dec 30 |
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-3bf58e118183?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO |  | Dec 30 |
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6f5cb2eb2fd8?utm_source=github&utm_medium=new-grad-sales-list) | Sierra Vista, AZ |  | Dec 30 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-24ad025f5de9?utm_source=github&utm_medium=new-grad-sales-list) | Pensacola, FL | $25.00/hr | Dec 30 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-5132b7215d80?utm_source=github&utm_medium=new-grad-sales-list) | Greensboro, NC |  | Dec 30 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-d8ecccad05f7?utm_source=github&utm_medium=new-grad-sales-list) | Fayetteville, NC |  | Dec 30 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-ca27efa17102?utm_source=github&utm_medium=new-grad-sales-list) | Florence, SC |  | Dec 30 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-89e25908cbf3?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-f2a5b1c9b90a?utm_source=github&utm_medium=new-grad-sales-list) | Evansville, IN |  | Dec 29 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a2d6998f950d?utm_source=github&utm_medium=new-grad-sales-list) | Sterling Heights, MI |  | Dec 29 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d93253e3773d?utm_source=github&utm_medium=new-grad-sales-list) | Kalamazoo, MI |  | Dec 29 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-b82747abbb4b?utm_source=github&utm_medium=new-grad-sales-list) | Channahon, IL | $25/hr | Dec 29 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-575411ec3709?utm_source=github&utm_medium=new-grad-sales-list) | Detroit, MI |  | Dec 29 |
 | Coca-Cola Consolidated | [Trainee Route Sales 5Day NU](https://salesjobs.now/jobs/trainee-route-sales-5day-nu-5a6e95067503?utm_source=github&utm_medium=new-grad-sales-list) | Columbia, SC |  | Dec 29 |
 | Coca-Cola Consolidated | [Trainee Route Sales](https://salesjobs.now/jobs/trainee-route-sales-4e7f32a9d152?utm_source=github&utm_medium=new-grad-sales-list) | Fredericksburg, VA |  | Dec 29 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Volunteer State. Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-volunteer-state-market-7363703ce8b2?utm_source=github&utm_medium=new-grad-sales-list) | Brentwood, TN |  | Dec 29 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: St. Louis Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-st-louis-market-84af4dd10f39?utm_source=github&utm_medium=new-grad-sales-list) | Frontenac, MO | $80,000–$92,500/yr | Dec 29 |
-| Red Bull | [Sales Trainee - Brooklyn, NY](https://salesjobs.now/jobs/sales-trainee-brooklyn-ny-4bfd58adc8e3?utm_source=github&utm_medium=new-grad-sales-list) | New York, NY | $20.35–$30.53/hr | Dec 28 |
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-49ebae2ddded?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders | Franklin Park, IL | $25/hr | Dec 28 |
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-b3345b984827?utm_source=github&utm_medium=new-grad-sales-list) | Fontana, CA | $26.80/hr | Dec 28 |
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-222e6c63a445?utm_source=github&utm_medium=new-grad-sales-list) | Ft Myers, FL | $20/hr | Dec 28 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Palm Beach Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-palm-beach-market-57702b4fa2f5?utm_source=github&utm_medium=new-grad-sales-list) | Palm Beach, FL |  | Dec 28 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-2ee614087e82?utm_source=github&utm_medium=new-grad-sales-list) | Detroit, MI | $68,200–$87,100/yr | Dec 28 |
 | Tencent | [Tencent Cloud Sales Trainee](https://salesjobs.now/jobs/tencent-cloud-sales-trainee-2c9b943bedd0?utm_source=github&utm_medium=new-grad-sales-list)<br>Final-year undergraduates or graduate students · Possible moving package | California-Palo Alto, CA | $79,800.00–$97,700.00/yr | Dec 24 |
 | Rexel | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-da156801b8e6?utm_source=github&utm_medium=new-grad-sales-list) | Richmond, VA |  | Dec 23 |
 | Rexel | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-35afe22af191?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC |  | Dec 23 |
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-58a9d6bef51c?utm_source=github&utm_medium=new-grad-sales-list) | Bensalem, PA |  | Dec 23 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-e3b12023231e?utm_source=github&utm_medium=new-grad-sales-list) | Summerville, GA |  | Dec 23 |
 | Patsnap | [Sales Development Representative (Life Science Graduates)](https://salesjobs.now/jobs/sales-development-representative-life-science-graduates-6c4fd5105d00?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent Life Sciences graduates or early-career professionals | San Diego, CA | $72,384/yr | Dec 22 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Northern NE Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-northern-ne-market-6dd799bd9462?utm_source=github&utm_medium=new-grad-sales-list) | Portland, ME | $80,000–$90,000/yr | Dec 22 |
@@ -91,7 +91,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-425b1528cf5a?utm_source=github&utm_medium=new-grad-sales-list) | Hockley, TX | $68,200–$87,100/yr | Dec 7 |
 | Sonepar | [Sales Trainee Program Associate - Salt Lake City, UT](https://salesjobs.now/jobs/sales-trainee-program-associate-salt-lake-city-ut-b54d1711a4ec?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June, 52 weeks · GPA 3.0 or higher | Salt Lake City, UT | $65,000/yr | Dec 5 |
 | Sonepar | [Sales Trainee Program Associate - Mesa, AZ](https://salesjobs.now/jobs/sales-trainee-program-associate-mesa-az-ff36da35c3a0?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June · GPA 3.0 or higher | Mesa, AZ | $65,000/yr | Dec 5 |
-| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-49f643d7c29e?utm_source=github&utm_medium=new-grad-sales-list) | Friendswood, TX | $68,200–$87,100/yr | Dec 5 |
 | Osaic | [New Grad - Business Development Representative](https://salesjobs.now/jobs/new-grad-business-development-representative-c2d5bf231672?utm_source=github&utm_medium=new-grad-sales-list) | Scottsdale, AZ | $60,000–$70,000/yr | Dec 4 |
 | BBI Logistics | [Account Executive-- December 2026 Grads](https://salesjobs.now/jobs/account-executive-december-2026-grads-c8a440da4a2e?utm_source=github&utm_medium=new-grad-sales-list)<br>December 2026 graduates | Tampa, FL | up to $134,000/yr | Dec 4 |
 | United Rentals | [Sales Development Program Sales Assocate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-assocate-fluid-solutions-1a24cb341782?utm_source=github&utm_medium=new-grad-sales-list) | Texas |  | Dec 3 |
@@ -113,15 +112,16 @@ Every job here was still on its company's own careers page at our last reading, 
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-748a16457b45?utm_source=github&utm_medium=new-grad-sales-list) | Fort Wayne, IN | $20.00/hr | Nov 30 |
 | Applied Industrial Technologies | [Sales and Management Trainee - COMET](https://salesjobs.now/jobs/sales-and-management-trainee-comet-cdf8c48ae1ff?utm_source=github&utm_medium=new-grad-sales-list) | Tonawanda, NY |  | Nov 30 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-d1d233c74008?utm_source=github&utm_medium=new-grad-sales-list) | Clare, MI | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-5537a41ef38b?utm_source=github&utm_medium=new-grad-sales-list) | Rockford, IL | $25/hr | Nov 26 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-97810ca974b1?utm_source=github&utm_medium=new-grad-sales-list) | Wadsworth, IL | $25/hr | Nov 26 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-10211cd6a0e9?utm_source=github&utm_medium=new-grad-sales-list) | Bloomington, IL | $25/hr | Nov 26 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-72e75790a5be?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL | $27/hr | Nov 26 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-a2793ce45ae6?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-ddb05bcda29e?utm_source=github&utm_medium=new-grad-sales-list) | De Pere, WI | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list) | Wyoming, MI | $25/hr | Nov 26 |
 | BBI Logistics | [Account Executive - May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-dfce5d15606d?utm_source=github&utm_medium=new-grad-sales-list)<br>May 2027 graduates |  | up to $137,000/yr | Nov 26 |
 | BBI Logistics | [Account Executive - December 2026 Grads](https://salesjobs.now/jobs/account-executive-december-2026-grads-850808ac0711?utm_source=github&utm_medium=new-grad-sales-list)<br>December 2026 graduates | Columbus, OH | up to $137,000/yr | Nov 26 |
 | 3MG Roofing & Solar | [Roofing Sales Trainee](https://salesjobs.now/jobs/roofing-sales-trainee-721f6601e4f3?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL | $34,000/yr | Nov 25 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-50703f049248?utm_source=github&utm_medium=new-grad-sales-list) | Branch SAO San Antonio, TX |  | Nov 24 |
 | CarMax | [Floor Sales Consultant Trainee](https://salesjobs.now/jobs/floor-sales-consultant-trainee-895e9e2d49b7?utm_source=github&utm_medium=new-grad-sales-list) | Hialeah, FL | $20/hr | Nov 24 |
+| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-0f5ee4a90ff5?utm_source=github&utm_medium=new-grad-sales-list) | Monroe Township, NJ | $68,200–$87,100/yr | Nov 24 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c835a996a498?utm_source=github&utm_medium=new-grad-sales-list) | South Bend, IN | $19.00–$22.00/hr | Nov 23 |
 | Allied Roofing Partners | [Roofing Outside Sales Trainee](https://salesjobs.now/jobs/roofing-outside-sales-trainee-2f7fa47b0b31?utm_source=github&utm_medium=new-grad-sales-list) | Santa Rosa, CA |  | Nov 23 |
 | Shamrock Trading Corporation | [Carrier Sales Representative - December 2026 Graduates](https://salesjobs.now/jobs/carrier-sales-representative-december-2026-graduates-d7bfd3f040d7?utm_source=github&utm_medium=new-grad-sales-list)<br>December 2026 graduates | Overland Park, KS |  | Nov 21 |
@@ -222,13 +222,13 @@ Every job here was still on its company's own careers page at our last reading, 
 | Buckeye Corrugated (BCI) | [Sales Business Trainee](https://salesjobs.now/jobs/sales-business-trainee-50d16efba513?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Sep 18 |
 | Genuine Parts Company | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-0eaa562a2387?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Sep 16 |
 | Shaw Industries | [Commercial Sales Trainee 2027](https://salesjobs.now/jobs/commercial-sales-trainee-2027-8ece528b233e?utm_source=github&utm_medium=new-grad-sales-list)<br>10 weeks · Corporate housing available during training | Cartersville, GA |  | Sep 10 |
-| BBI Logistics | [Account Executive-- May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list)<br>May 2027 graduates | Tampa, FL | up to $107,000/yr | Sep 10 |
 | Veritiv | [Sales Trainee, Packaging](https://salesjobs.now/jobs/sales-trainee-packaging-6ffb20885bce?utm_source=github&utm_medium=new-grad-sales-list) | Virginia |  | Sep 4 |
 | The Home Depot | [Outside Sales Representative Trainee - Atlanta, GA](https://salesjobs.now/jobs/outside-sales-representative-trainee-atlanta-ga-ec76c3ae1d36?utm_source=github&utm_medium=new-grad-sales-list) | Georgia |  | Sep 1 |
 | Heidelberg Materials | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-fae3ea06780d?utm_source=github&utm_medium=new-grad-sales-list) | Pavilion, NY | $61,030–$81,376.66/yr | Sep 1 |
 | Ciena | [Technical Sales Development Program](https://salesjobs.now/jobs/technical-sales-development-program-34fe808debce?utm_source=github&utm_medium=new-grad-sales-list) | Atlanta, GA | $74,000/yr | Sep 1 |
 | UFP Industries | [Sales Trainee - Site Built (Construction)](https://salesjobs.now/jobs/sales-trainee-site-built-construction-3eacb51a32e2?utm_source=github&utm_medium=new-grad-sales-list) | New Waverly, TX |  | Aug 30 |
 | 84 Lumber | [Contractor Sales Trainee](https://salesjobs.now/jobs/contractor-sales-trainee-a57d388a8651?utm_source=github&utm_medium=new-grad-sales-list) | Savannah, GA | $50,000–$55,000/yr | Aug 26 |
+| BBI Logistics | [Account Executive-- May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list)<br>May 2027 graduates | Tampa, FL | up to $107,000/yr | Aug 24 |
 | Samsara | [(New Grad) Account Development Representative II - Phoenix](https://salesjobs.now/jobs/new-grad-account-development-representative-ii-phoenix-1d5a5ce9b279?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's students or grads within a year | Phoenix, AZ | $54,621–$73,400/yr | Aug 21 |
 | Samsara | [(New Grad) Account Development Representative II - Atlanta](https://salesjobs.now/jobs/new-grad-account-development-representative-ii-atlanta-002250817efa?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's students or graduates within 1 year | Atlanta, GA | $54,621–$73,440/yr | Aug 21 |
 | McWane | [Tyler Union - Sales Trainee (Southwest Region)](https://salesjobs.now/jobs/tyler-union-sales-trainee-southwest-region-6682d354d162?utm_source=github&utm_medium=new-grad-sales-list) | Riverside, CA |  | Aug 13 |

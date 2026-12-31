@@ -1,11 +1,11 @@
 ---
 title: "Red Bull: new grad sales jobs and training programs (2027)"
-description: "77 open new grad sales jobs and training programs at Red Bull. Updated every day."
+description: "75 open new grad sales jobs and training programs at Red Bull. Updated every day."
 ---
 
 # Red Bull: new grad sales jobs and training programs (2027)
 
-**77 open, newest first. Updated Dec 30, 2026.**
+**75 open, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Red Bull on SalesJobs.Now](https://salesjobs.now/platforms/red-bull?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -13,6 +13,9 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-00dd0db372fd?utm_source=github&utm_medium=new-grad-sales-list) | Fort Worth, TX |  | Dec 30 |
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-3bf58e118183?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO |  | Dec 30 |
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6f5cb2eb2fd8?utm_source=github&utm_medium=new-grad-sales-list) | Sierra Vista, AZ |  | Dec 30 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-89e25908cbf3?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-f2a5b1c9b90a?utm_source=github&utm_medium=new-grad-sales-list) | Evansville, IN |  | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a2d6998f950d?utm_source=github&utm_medium=new-grad-sales-list) | Sterling Heights, MI |  | Dec 29 |
@@ -23,8 +26,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-cda0d3b754aa?utm_source=github&utm_medium=new-grad-sales-list) | San Antonio, TX |  | Dec 28 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a7243597955d?utm_source=github&utm_medium=new-grad-sales-list) | Fort Mohave, AZ |  | Dec 28 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-59fbbd08bdbe?utm_source=github&utm_medium=new-grad-sales-list) | Little Rock, AR |  | Dec 28 |
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ec56b69a0dd0?utm_source=github&utm_medium=new-grad-sales-list) | Sierra Vista, AZ |  | Dec 24 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-653109166c83?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 23 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ec56b69a0dd0?utm_source=github&utm_medium=new-grad-sales-list) | Sierra Vista, AZ |  | Dec 23 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-4f2209b8b027?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Dec 22 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-e51ff1629efd?utm_source=github&utm_medium=new-grad-sales-list) | Waite Park, MN | $25/hr | Dec 22 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-227d4b3f4884?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Dec 22 |
@@ -34,7 +37,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-e483664834d2?utm_source=github&utm_medium=new-grad-sales-list) | Taylor, MI |  | Dec 21 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-1f841a3a9a2e?utm_source=github&utm_medium=new-grad-sales-list) | Portage, MI |  | Dec 21 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-7afab3c6fc93?utm_source=github&utm_medium=new-grad-sales-list) | Traverse City, MI |  | Dec 21 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-3786b4eb6da3?utm_source=github&utm_medium=new-grad-sales-list) | Los Angeles, CA | $21.62–$23.96/hr | Dec 18 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6f2f0abfe74a?utm_source=github&utm_medium=new-grad-sales-list) | Maple Grove, MN | $25/hr | Dec 18 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6a2efcec849b?utm_source=github&utm_medium=new-grad-sales-list) | Chicopee, MA | $17.84–$26.76/hr | Dec 17 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-e9979b1e2aad?utm_source=github&utm_medium=new-grad-sales-list) | Bridgewater, MA |  | Dec 16 |
@@ -48,7 +50,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-2e38698a125e?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Dec 11 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-8ada14b98090?utm_source=github&utm_medium=new-grad-sales-list) | Arlington Heights, IL |  | Dec 11 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-2d3718636701?utm_source=github&utm_medium=new-grad-sales-list) | Dover, NH |  | Dec 10 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-89db4e8da086?utm_source=github&utm_medium=new-grad-sales-list) | Irwindale, CA | $21.62–$23.96/hr | Dec 9 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-492536a32e6d?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO |  | Dec 9 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-04d0fdce4987?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Dec 9 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-1bbbb7307059?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO |  | Dec 9 |
@@ -76,13 +77,10 @@ Every job here was still on its company's own careers page at our last reading, 
 | Red Bull | [Sales Trainee - Bronx, NY](https://salesjobs.now/jobs/sales-trainee-bronx-ny-209f2a872a01?utm_source=github&utm_medium=new-grad-sales-list) | New York, NY | $20.35–$30.53/hr | Nov 13 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-0de16987949a?utm_source=github&utm_medium=new-grad-sales-list) | Carlstadt, NJ | $20.35–$30.53/hr | Nov 13 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-536c768198d1?utm_source=github&utm_medium=new-grad-sales-list) | Scranton, PA |  | Nov 13 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c773dfa908ee?utm_source=github&utm_medium=new-grad-sales-list) | Pueblo, CO |  | Nov 12 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-7bceb3cd3766?utm_source=github&utm_medium=new-grad-sales-list) | Bensalem Township, PA |  | Nov 11 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c53d577bd336?utm_source=github&utm_medium=new-grad-sales-list) | Wallingford, CT |  | Nov 11 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a9958ba9e73d?utm_source=github&utm_medium=new-grad-sales-list) | Bridgewater, MA |  | Nov 11 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c512b441ae6c?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Nov 3 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-bb3c7ff745f4?utm_source=github&utm_medium=new-grad-sales-list) | Albany, NY |  | Nov 2 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a5013e736917?utm_source=github&utm_medium=new-grad-sales-list) | Middletown, NY | $18.73–$28.10/hr | Oct 31 |
 | Red Bull | [On-Premise Sales Trainee - Brooklyn, NY](https://salesjobs.now/jobs/on-premise-sales-trainee-brooklyn-ny-17cb1f1a78e7?utm_source=github&utm_medium=new-grad-sales-list) | New York, NY | $20.35–$30.53/hr | Oct 31 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-b5f1395fefb2?utm_source=github&utm_medium=new-grad-sales-list) | Wallingford, CT |  | Oct 28 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-8e523e29eeb2?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, OH |  | Oct 20 |

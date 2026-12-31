@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Arizona (2027)"
-description: "28 open new grad sales jobs and training programs in Arizona, at Bank of America, Sherwin-Williams, Johnson Controls and others. Updated every day."
+description: "29 open new grad sales jobs and training programs in Arizona, at Bank of America, Red Bull, Sherwin-Williams and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Arizona (2027)
 
-**28 open at 20 companies, newest first. Updated Dec 30, 2026.**
+**29 open at 20 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Arizona on SalesJobs.Now](https://salesjobs.now/arizona-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,8 +13,9 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6f5cb2eb2fd8?utm_source=github&utm_medium=new-grad-sales-list) | Sierra Vista, AZ |  | Dec 30 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a7243597955d?utm_source=github&utm_medium=new-grad-sales-list) | Fort Mohave, AZ |  | Dec 28 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ec56b69a0dd0?utm_source=github&utm_medium=new-grad-sales-list) | Sierra Vista, AZ |  | Dec 23 |
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ec56b69a0dd0?utm_source=github&utm_medium=new-grad-sales-list) | Sierra Vista, AZ |  | Dec 24 |
 | Johnson Controls | [BEST Technical Sales Trainee - HVAC Controls](https://salesjobs.now/jobs/best-technical-sales-trainee-hvac-controls-7a81b9f4a29c?utm_source=github&utm_medium=new-grad-sales-list)<br>Engineering graduates, December 2026 or May/June 2027 · US citizens and permanent residents only | Tempe, AZ | $98,600/yr | Dec 18 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Tucson Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-tucson-market-0dc5009bf6df?utm_source=github&utm_medium=new-grad-sales-list) | Tucson, AZ |  | Dec 18 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - Southern Arizona](https://salesjobs.now/jobs/2027-management-sales-training-program-southern-arizona-2a9b2c2ae37c?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Tucson, AZ and 6 more places |  | Dec 10 |

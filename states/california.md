@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in California (2027)"
-description: "89 open new grad sales jobs and training programs in California, at Bank of America, Mutual of Omaha Mortgage, Penske Truck Leasing and others. Updated every day."
+description: "87 open new grad sales jobs and training programs in California, at Bank of America, Mutual of Omaha Mortgage, Penske Truck Leasing and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in California (2027)
 
-**89 open at 29 companies, newest first. Updated Dec 30, 2026.**
+**87 open at 28 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [California on SalesJobs.Now](https://salesjobs.now/california-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -16,7 +16,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-b3345b984827?utm_source=github&utm_medium=new-grad-sales-list) | Fontana, CA | $26.80/hr | Dec 28 |
 | Tencent | [Tencent Cloud Sales Trainee](https://salesjobs.now/jobs/tencent-cloud-sales-trainee-2c9b943bedd0?utm_source=github&utm_medium=new-grad-sales-list)<br>Final-year undergraduates or graduate students · Possible moving package | California-Palo Alto, CA | $79,800.00–$97,700.00/yr | Dec 24 |
 | Patsnap | [Sales Development Representative (Life Science Graduates)](https://salesjobs.now/jobs/sales-development-representative-life-science-graduates-6c4fd5105d00?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent Life Sciences graduates or early-career professionals | San Diego, CA | $72,384/yr | Dec 22 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-3786b4eb6da3?utm_source=github&utm_medium=new-grad-sales-list) | Los Angeles, CA | $21.62–$23.96/hr | Dec 18 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-8dd87e0d4319?utm_source=github&utm_medium=new-grad-sales-list) | Laguna Hills, CA | $50,000–$60,000/yr | Dec 18 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-a2b492f4d8d5?utm_source=github&utm_medium=new-grad-sales-list) | Concord, CA | $33.42/hr | Dec 18 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Oxnard)](https://salesjobs.now/jobs/2027-management-sales-training-program-oxnard-8375c40ef213?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree by program start · No visa sponsorship | Oxnard, CA and 3 more places |  | Dec 16 |
@@ -27,7 +26,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Veritiv | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-01225b81124e?utm_source=github&utm_medium=new-grad-sales-list) | Fresno, CA | $63,000–$70,700/yr | Dec 14 |
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-943fb31f3480?utm_source=github&utm_medium=new-grad-sales-list) | Torrance, CA | $17.82–$20/hr | Dec 11 |
 | Johnson Controls | [BEST Technical Sales Trainee - HVAC Controls- Huntington Beach, CA](https://salesjobs.now/jobs/best-technical-sales-trainee-hvac-controls-huntington-beach-ca-eb535abe0608?utm_source=github&utm_medium=new-grad-sales-list)<br>Engineering grads, December 2026 to June 2027 · US citizens and permanent residents only | Huntington Beach, CA | $103,000/yr | Dec 10 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-89db4e8da086?utm_source=github&utm_medium=new-grad-sales-list) | Irwindale, CA | $21.62–$23.96/hr | Dec 9 |
 | Tencent | [Tencent Cloud Sales Trainee](https://salesjobs.now/jobs/tencent-cloud-sales-trainee-c9e0d1aecfb2?utm_source=github&utm_medium=new-grad-sales-list)<br>Final-year undergraduates or graduate students · 52 weeks · Possible relocation package, case by case | California-Los Angeles, CA | $80,168.00–$95,000.00/yr | Dec 7 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - Los Angeles District](https://salesjobs.now/jobs/2027-management-sales-training-program-los-angeles-district-715d947837bc?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Los Angeles, CA and 15 more places |  | Dec 7 |
 | Raymond James | [Financial Advisor Trainee (San Diego, CA)](https://salesjobs.now/jobs/financial-advisor-trainee-san-diego-ca-953f2d6f6030?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $35,152–$75,000/yr | Dec 7 |

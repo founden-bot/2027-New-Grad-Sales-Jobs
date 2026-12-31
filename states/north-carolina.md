@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in North Carolina (2027)"
-description: "43 open new grad sales jobs and training programs in North Carolina, at Kemper, Mutual of Omaha Mortgage, Sherwin-Williams and others. Updated every day."
+description: "45 open new grad sales jobs and training programs in North Carolina, at Kemper, Mutual of Omaha Mortgage, Penske Truck Leasing and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in North Carolina (2027)
 
-**43 open at 23 companies, newest first. Updated Dec 30, 2026.**
+**45 open at 23 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [North Carolina on SalesJobs.Now](https://salesjobs.now/north-carolina-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,8 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-5132b7215d80?utm_source=github&utm_medium=new-grad-sales-list) | Greensboro, NC |  | Dec 30 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-d8ecccad05f7?utm_source=github&utm_medium=new-grad-sales-list) | Fayetteville, NC |  | Dec 30 |
 | Rexel | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-35afe22af191?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC |  | Dec 23 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Charlotte & Associates Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-charlotte-associates-00432298a064?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC |  | Dec 22 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-312e098da8b3?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Dec 21 |

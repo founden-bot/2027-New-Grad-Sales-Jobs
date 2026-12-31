@@ -5,7 +5,7 @@ description: "20 open new grad sales jobs and training programs in Iowa, at Ente
 
 # New grad sales jobs and training programs in Iowa (2027)
 
-**20 open at 10 companies, newest first. Updated Dec 30, 2026.**
+**20 open at 10 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Iowa on SalesJobs.Now](https://salesjobs.now/iowa-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

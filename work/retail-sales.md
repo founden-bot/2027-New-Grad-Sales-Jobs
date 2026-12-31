@@ -1,11 +1,11 @@
 ---
 title: "Retail sales jobs for new graduates and training programs (2027)"
-description: "591 open retail sales jobs for new graduates and training programs, at Kemper, Sherwin-Williams, Bank of America and others. Updated every day."
+description: "590 open retail sales jobs for new graduates and training programs, at Kemper, Sherwin-Williams, Bank of America and others. Updated every day."
 ---
 
 # Retail sales jobs for new graduates and training programs (2027)
 
-**591 open at 27 companies, newest first. Updated Dec 30, 2026.**
+**590 open at 27 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -100,7 +100,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Drees Homes | [New Home Sales Trainee](https://salesjobs.now/jobs/new-home-sales-trainee-8f280d607bd9?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 7 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6134f58f0e0f?utm_source=github&utm_medium=new-grad-sales-list) | Missouri City, TX | $68,200–$87,100/yr | Dec 7 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-425b1528cf5a?utm_source=github&utm_medium=new-grad-sales-list) | Hockley, TX | $68,200–$87,100/yr | Dec 7 |
-| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-49f643d7c29e?utm_source=github&utm_medium=new-grad-sales-list) | Friendswood, TX | $68,200–$87,100/yr | Dec 5 |
 | Sherwin-Williams | [Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/management-sales-training-program-floorcovering-12cb478f75c0?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Indianapolis, IN |  | Dec 4 |
 | Sherwin-Williams | [Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/management-sales-training-program-floorcovering-931291882428?utm_source=github&utm_medium=new-grad-sales-list)<br>8 weeks · No visa sponsorship | Minneapolis, MN |  | Dec 4 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - Phoenix](https://salesjobs.now/jobs/2027-management-sales-training-program-phoenix-e8ab823dcd91?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Phoenix, AZ and 8 more places |  | Dec 4 |

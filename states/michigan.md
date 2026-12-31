@@ -5,7 +5,7 @@ description: "42 open new grad sales jobs and training programs in Michigan, at 
 
 # New grad sales jobs and training programs in Michigan (2027)
 
-**42 open at 19 companies, newest first. Updated Dec 30, 2026.**
+**42 open at 19 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Michigan on SalesJobs.Now](https://salesjobs.now/michigan-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -28,7 +28,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | CG Financial Services | [Financial Advisor Pathway Program](https://salesjobs.now/jobs/financial-advisor-pathway-program-452052348a09?utm_source=github&utm_medium=new-grad-sales-list) | Williamston, MI |  | Dec 2 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-aa992115e905?utm_source=github&utm_medium=new-grad-sales-list) | Grand Rapids, MI | $25/hr | Nov 30 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-d1d233c74008?utm_source=github&utm_medium=new-grad-sales-list) | Clare, MI | $25/hr | Nov 26 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list) | Wyoming, MI | $25/hr | Nov 25 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list) | Wyoming, MI | $25/hr | Nov 26 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-66562d88bf53?utm_source=github&utm_medium=new-grad-sales-list) | Ann Arbor, MI | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-77c0fe3b2434?utm_source=github&utm_medium=new-grad-sales-list) | Grand Rapids, MI | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-c2e42636a5a6?utm_source=github&utm_medium=new-grad-sales-list) | Lansing, MI | $100,000/yr | Nov 17 |

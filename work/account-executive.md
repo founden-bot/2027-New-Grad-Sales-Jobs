@@ -5,7 +5,7 @@ description: "403 open account executive jobs for new graduates and training pro
 
 # Account executive jobs for new graduates and training programs (2027)
 
-**403 open at 51 companies, newest first. Updated Dec 30, 2026.**
+**403 open at 51 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -13,6 +13,12 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-00dd0db372fd?utm_source=github&utm_medium=new-grad-sales-list) | Fort Worth, TX |  | Dec 30 |
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-3bf58e118183?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO |  | Dec 30 |
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6f5cb2eb2fd8?utm_source=github&utm_medium=new-grad-sales-list) | Sierra Vista, AZ |  | Dec 30 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-24ad025f5de9?utm_source=github&utm_medium=new-grad-sales-list) | Pensacola, FL | $25.00/hr | Dec 30 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-5132b7215d80?utm_source=github&utm_medium=new-grad-sales-list) | Greensboro, NC |  | Dec 30 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-d8ecccad05f7?utm_source=github&utm_medium=new-grad-sales-list) | Fayetteville, NC |  | Dec 30 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-ca27efa17102?utm_source=github&utm_medium=new-grad-sales-list) | Florence, SC |  | Dec 30 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-89e25908cbf3?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-f2a5b1c9b90a?utm_source=github&utm_medium=new-grad-sales-list) | Evansville, IN |  | Dec 29 |
@@ -30,10 +36,10 @@ Every job here was still on its company's own careers page at our last reading, 
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-49ebae2ddded?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders | Franklin Park, IL | $25/hr | Dec 28 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-b3345b984827?utm_source=github&utm_medium=new-grad-sales-list) | Fontana, CA | $26.80/hr | Dec 28 |
 | Tencent | [Tencent Cloud Sales Trainee](https://salesjobs.now/jobs/tencent-cloud-sales-trainee-2c9b943bedd0?utm_source=github&utm_medium=new-grad-sales-list)<br>Final-year undergraduates or graduate students · Possible moving package | California-Palo Alto, CA | $79,800.00–$97,700.00/yr | Dec 24 |
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ec56b69a0dd0?utm_source=github&utm_medium=new-grad-sales-list) | Sierra Vista, AZ |  | Dec 24 |
 | Rexel | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-da156801b8e6?utm_source=github&utm_medium=new-grad-sales-list) | Richmond, VA |  | Dec 23 |
 | Rexel | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-35afe22af191?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC |  | Dec 23 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-653109166c83?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 23 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ec56b69a0dd0?utm_source=github&utm_medium=new-grad-sales-list) | Sierra Vista, AZ |  | Dec 23 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-58a9d6bef51c?utm_source=github&utm_medium=new-grad-sales-list) | Bensalem, PA |  | Dec 23 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-4f2209b8b027?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Dec 22 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-e51ff1629efd?utm_source=github&utm_medium=new-grad-sales-list) | Waite Park, MN | $25/hr | Dec 22 |
@@ -52,7 +58,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-b044d22ba12c?utm_source=github&utm_medium=new-grad-sales-list) | Gahanna, OH | $25/hr | Dec 21 |
 | Johnson Controls | [BEST Technical Sales Trainee - Fire - Atlanta, GA](https://salesjobs.now/jobs/best-technical-sales-trainee-fire-atlanta-ga-c39549ab0999?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating December 2026 or May/June 2027 · US citizens and permanent residents only | Roswell, GA | $89,800/yr | Dec 21 |
 | Ryder | [Vehicle Sales Management Trainee - Used Truck Center](https://salesjobs.now/jobs/vehicle-sales-management-trainee-used-truck-center-4d56b89dcc2b?utm_source=github&utm_medium=new-grad-sales-list) | Minneapolis, MN | $26/hr | Dec 18 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-3786b4eb6da3?utm_source=github&utm_medium=new-grad-sales-list) | Los Angeles, CA | $21.62–$23.96/hr | Dec 18 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6f2f0abfe74a?utm_source=github&utm_medium=new-grad-sales-list) | Maple Grove, MN | $25/hr | Dec 18 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-8dd87e0d4319?utm_source=github&utm_medium=new-grad-sales-list) | Laguna Hills, CA | $50,000–$60,000/yr | Dec 18 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-a2b492f4d8d5?utm_source=github&utm_medium=new-grad-sales-list) | Concord, CA | $33.42/hr | Dec 18 |
@@ -114,7 +119,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Johnson Controls | [BEST Technical Sales Trainee - HVAC Controls- Huntington Beach, CA](https://salesjobs.now/jobs/best-technical-sales-trainee-hvac-controls-huntington-beach-ca-eb535abe0608?utm_source=github&utm_medium=new-grad-sales-list)<br>Engineering grads, December 2026 to June 2027 · US citizens and permanent residents only | Huntington Beach, CA | $103,000/yr | Dec 10 |
 | Johnson Controls | [BEST Technical Sales Trainee - HVAC Controls- Colorado Springs, CO](https://salesjobs.now/jobs/best-technical-sales-trainee-hvac-controls-colorado-springs-co-c78eaca0b378?utm_source=github&utm_medium=new-grad-sales-list)<br>Engineering graduates, December 2026 or May/June 2027 · US citizens and permanent residents only | Colorado Springs, CO | $98,600/yr | Dec 10 |
 | Redox | [Graduate Level Sales Representative (Chemicals) - Columbus, Ohio](https://salesjobs.now/jobs/graduate-level-sales-representative-chemicals-columbus-ohio-7707b1167b5e?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Columbus, OH |  | Dec 9 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-89db4e8da086?utm_source=github&utm_medium=new-grad-sales-list) | Irwindale, CA | $21.62–$23.96/hr | Dec 9 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-492536a32e6d?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO |  | Dec 9 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-04d0fdce4987?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Dec 9 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-1bbbb7307059?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO |  | Dec 9 |
@@ -202,7 +206,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Red Bull | [Sales Trainee - Bronx, NY](https://salesjobs.now/jobs/sales-trainee-bronx-ny-209f2a872a01?utm_source=github&utm_medium=new-grad-sales-list) | New York, NY | $20.35–$30.53/hr | Nov 13 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-0de16987949a?utm_source=github&utm_medium=new-grad-sales-list) | Carlstadt, NJ | $20.35–$30.53/hr | Nov 13 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-536c768198d1?utm_source=github&utm_medium=new-grad-sales-list) | Scranton, PA |  | Nov 13 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c773dfa908ee?utm_source=github&utm_medium=new-grad-sales-list) | Pueblo, CO |  | Nov 12 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-cdc4089e0d5a?utm_source=github&utm_medium=new-grad-sales-list) | Eugene, OR | $21.00/hr | Nov 12 |
 | Builders FirstSource | [Sales Trainee Sales - Outside Sales](https://salesjobs.now/jobs/sales-trainee-sales-outside-sales-1524c28caf33?utm_source=github&utm_medium=new-grad-sales-list) | Perris, CA |  | Nov 12 |
 | Builders FirstSource | [Sales Trainee Sales - Outside Sales](https://salesjobs.now/jobs/sales-trainee-sales-outside-sales-96acef44fa2e?utm_source=github&utm_medium=new-grad-sales-list) | Waldorf, MD |  | Nov 12 |
@@ -222,7 +225,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | UFP Industries | [Sales Trainee - Milwaukee](https://salesjobs.now/jobs/sales-trainee-milwaukee-6ebc8f09bb74?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Nov 11 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-7bceb3cd3766?utm_source=github&utm_medium=new-grad-sales-list) | Bensalem Township, PA |  | Nov 11 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c53d577bd336?utm_source=github&utm_medium=new-grad-sales-list) | Wallingford, CT |  | Nov 11 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a9958ba9e73d?utm_source=github&utm_medium=new-grad-sales-list) | Bridgewater, MA |  | Nov 11 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-edf2f157aa1b?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $25/hr | Nov 11 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-7825ddfeecc9?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 11 |
 | Buckeye Corrugated (BCI) | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c7eef46c3bc7?utm_source=github&utm_medium=new-grad-sales-list) | Sioux Falls, SD |  | Nov 11 |
@@ -293,7 +295,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-87fcd9c8742d?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts February | Chanhassen, MN | $50,000–$60,000/yr | Nov 1 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-bb7e0e561a0c?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July | Laguna Hills, CA | $50,000–$60,000/yr | Nov 1 |
 | Rexel | [2027 Sales & Operations Development Program (Starting June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-starting-june-2027-b09dc311a3a6?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June · GPA 3.0 or higher | Tacoma, WA | $28–$30/hr | Oct 31 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a5013e736917?utm_source=github&utm_medium=new-grad-sales-list) | Middletown, NY | $18.73–$28.10/hr | Oct 31 |
 | Red Bull | [On-Premise Sales Trainee - Brooklyn, NY](https://salesjobs.now/jobs/on-premise-sales-trainee-brooklyn-ny-17cb1f1a78e7?utm_source=github&utm_medium=new-grad-sales-list) | New York, NY | $20.35–$30.53/hr | Oct 31 |
 | Johnson Controls | [BEST Technical Sales Trainee - Fire - San Francisco, CA](https://salesjobs.now/jobs/best-technical-sales-trainee-fire-san-francisco-ca-a253d1db6e2c?utm_source=github&utm_medium=new-grad-sales-list)<br>Seniors graduating December 2026 to June 2027 · 26 weeks · US citizens and permanent residents only | San Francisco, CA | $89,800/yr | Oct 31 |
 | Johnson Controls | [BEST Technical Sales Trainee - Fire - Las Vegas, NV](https://salesjobs.now/jobs/best-technical-sales-trainee-fire-las-vegas-nv-acff5495279e?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating December 2026 or May/June 2027 · US citizens and permanent residents only | Las Vegas, NV | $89,800/yr | Oct 31 |
@@ -355,7 +356,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Oshkosh Corporation | [Sales Trainee - Access Equipment - Texas](https://salesjobs.now/jobs/sales-trainee-access-equipment-texas-9f0c9534b905?utm_source=github&utm_medium=new-grad-sales-list) | Texas | $51,400–$79,200/yr | Sep 24 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-8e08b7a1ddfc?utm_source=github&utm_medium=new-grad-sales-list) | Bismarck, ND | $21.63–$23.00/hr | Sep 23 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-e2d987549eab?utm_source=github&utm_medium=new-grad-sales-list) | Goodyear, AZ | $25.00/hr | Sep 22 |
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-1104874463a9?utm_source=github&utm_medium=new-grad-sales-list) | West Fargo, ND | $25/hr | Sep 21 |
 | MetLife | [Sales Academy Trainee - Houston](https://salesjobs.now/jobs/sales-academy-trainee-houston-e23b7b8ef8ec?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Sep 18 |
 | Johnson Controls | [BEST Technical Sales Trainee - Fire - Denver, CO](https://salesjobs.now/jobs/best-technical-sales-trainee-fire-denver-co-96b05043b336?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating December 2026 · US citizens and permanent residents only | Denver, CO | $91,000/yr | Sep 18 |
 | Buckeye Corrugated (BCI) | [Sales Business Trainee](https://salesjobs.now/jobs/sales-business-trainee-50d16efba513?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Sep 18 |
@@ -366,7 +366,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-86e863537c8f?utm_source=github&utm_medium=new-grad-sales-list) | Rutland, VT | $21.00/hr | Sep 15 |
 | Shaw Industries | [Commercial Sales Trainee 2027](https://salesjobs.now/jobs/commercial-sales-trainee-2027-8ece528b233e?utm_source=github&utm_medium=new-grad-sales-list)<br>10 weeks · Corporate housing available during training | Cartersville, GA |  | Sep 10 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d89b0ad9ac27?utm_source=github&utm_medium=new-grad-sales-list) | Albany, NY | $20.00–$23.00/hr | Sep 10 |
-| BBI Logistics | [Account Executive-- May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list)<br>May 2027 graduates | Tampa, FL | up to $107,000/yr | Sep 10 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-b81d05bbb56e?utm_source=github&utm_medium=new-grad-sales-list) | Wallingford, CT |  | Sep 9 |
 | Veritiv | [Sales Trainee, Packaging](https://salesjobs.now/jobs/sales-trainee-packaging-6ffb20885bce?utm_source=github&utm_medium=new-grad-sales-list) | Virginia |  | Sep 4 |
 | Heidelberg Materials | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-fae3ea06780d?utm_source=github&utm_medium=new-grad-sales-list) | Pavilion, NY | $61,030–$81,376.66/yr | Sep 1 |
@@ -392,6 +391,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Rexel | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-b5693f0e11bc?utm_source=github&utm_medium=new-grad-sales-list) | Anaheim, CA | $55,000–$60,000/yr | Aug 31 |
 | UFP Industries | [Sales Trainee - Site Built (Construction)](https://salesjobs.now/jobs/sales-trainee-site-built-construction-3eacb51a32e2?utm_source=github&utm_medium=new-grad-sales-list) | New Waverly, TX |  | Aug 30 |
 | 84 Lumber | [Contractor Sales Trainee](https://salesjobs.now/jobs/contractor-sales-trainee-a57d388a8651?utm_source=github&utm_medium=new-grad-sales-list) | Savannah, GA | $50,000–$55,000/yr | Aug 26 |
+| BBI Logistics | [Account Executive-- May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list)<br>May 2027 graduates | Tampa, FL | up to $107,000/yr | Aug 24 |
 | Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-f86f026b50df?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent engineering bachelor's graduates · 14 weeks · No visa sponsorship · Lodging and relocation during training | Ridgeland, MS | $73,000/yr | Aug 20 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-947b4c28cd87?utm_source=github&utm_medium=new-grad-sales-list) | Tallahassee, FL | $20.50/hr | Aug 18 |
 | McWane | [Tyler Union - Sales Trainee (Southwest Region)](https://salesjobs.now/jobs/tyler-union-sales-trainee-southwest-region-6682d354d162?utm_source=github&utm_medium=new-grad-sales-list) | Riverside, CA |  | Aug 13 |

@@ -5,7 +5,7 @@ description: "17 open new grad sales jobs and training programs in and around De
 
 # New grad sales jobs and training programs in Denver (2027)
 
-**17 open at 12 companies, newest first. Updated Dec 30, 2026.**
+**17 open at 12 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Denver on SalesJobs.Now](https://salesjobs.now/denver-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

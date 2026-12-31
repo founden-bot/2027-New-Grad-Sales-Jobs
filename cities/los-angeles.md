@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Los Angeles (2027)"
-description: "31 open new grad sales jobs and training programs in and around Los Angeles, at Bank of America, 3 Day Blinds, Penske Truck Leasing and others. Updated every day."
+description: "30 open new grad sales jobs and training programs in and around Los Angeles, at Bank of America, 3 Day Blinds, Penske Truck Leasing and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Los Angeles (2027)
 
-**31 open at 16 companies, newest first. Updated Dec 30, 2026.**
+**30 open at 15 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Los Angeles on SalesJobs.Now](https://salesjobs.now/los-angeles-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,7 +13,6 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-3786b4eb6da3?utm_source=github&utm_medium=new-grad-sales-list) | Los Angeles, CA | $21.62–$23.96/hr | Dec 18 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-8dd87e0d4319?utm_source=github&utm_medium=new-grad-sales-list) | Laguna Hills, CA | $50,000–$60,000/yr | Dec 18 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-f6a7e738de60?utm_source=github&utm_medium=new-grad-sales-list) | Anaheim, CA | $27.88/hr | Dec 16 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-f8848e2d6439?utm_source=github&utm_medium=new-grad-sales-list) | Riverside, CA | $26.80/hr | Dec 16 |

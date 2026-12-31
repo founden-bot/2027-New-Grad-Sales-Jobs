@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in St. Louis (2027)"
-description: "11 open new grad sales jobs and training programs in and around St. Louis, at Red Bull, Graybar, Trane Technologies and others. Updated every day."
+description: "12 open new grad sales jobs and training programs in and around St. Louis, at Red Bull, Graybar, Trane Technologies and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in St. Louis (2027)
 
-**11 open at 7 companies, newest first. Updated Dec 30, 2026.**
+**12 open at 7 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [St. Louis on SalesJobs.Now](https://salesjobs.now/st-louis-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-3bf58e118183?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO |  | Dec 30 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-492536a32e6d?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO |  | Dec 9 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-1bbbb7307059?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO |  | Dec 9 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6226805c4ef1?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO |  | Dec 9 |

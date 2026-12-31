@@ -5,7 +5,7 @@ description: "5 open new grad sales jobs and training programs in and around Buf
 
 # New grad sales jobs and training programs in Buffalo (2027)
 
-**5 open at 3 companies, newest first. Updated Dec 30, 2026.**
+**5 open at 3 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Buffalo on SalesJobs.Now](https://salesjobs.now/buffalo-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
