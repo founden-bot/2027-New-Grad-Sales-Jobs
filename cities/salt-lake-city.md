@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Salt Lake City (2027)"
-description: "12 open new grad sales jobs and training programs in and around Salt Lake City, at Red Bull, Bank of America, Expeditors and others. Updated every day."
+description: "13 open new grad sales jobs and training programs in and around Salt Lake City, at Red Bull, Bank of America, Expeditors and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Salt Lake City (2027)
 
-**12 open at 11 companies, newest first. Updated Dec 31, 2026.**
+**13 open at 11 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Salt Lake City on SalesJobs.Now](https://salesjobs.now/salt-lake-city-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d8261dfb9abe?utm_source=github&utm_medium=new-grad-sales-list) | Salt Lake City, UT |  | Dec 31 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-dbb5677370e7?utm_source=github&utm_medium=new-grad-sales-list) | Salt Lake City, UT |  | Dec 15 |
 | Shaw Industries | [Commercial Sales Trainee - Salt Lake City, Utah](https://salesjobs.now/jobs/commercial-sales-trainee-salt-lake-city-utah-a81f3e44d8c7?utm_source=github&utm_medium=new-grad-sales-list)<br>10 weeks · Corporate housing options during training | Cartersville, GA and 1 more place |  | Dec 10 |
 | Phoenix Contact | [Technical Sales Trainee (Sales Engineer Training Program)](https://salesjobs.now/jobs/technical-sales-trainee-sales-engineer-training-program-46fb9e18e4d2?utm_source=github&utm_medium=new-grad-sales-list)<br>Apply by January 15 | Salt Lake City, UT |  | Dec 9 |

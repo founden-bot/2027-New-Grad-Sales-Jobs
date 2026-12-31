@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in New York (2027)"
-description: "55 open new grad sales jobs and training programs in New York, at Sherwin-Williams, Red Bull, Bank of America and others. Updated every day."
+description: "46 open new grad sales jobs and training programs in New York, at Sherwin-Williams, Red Bull, Bank of America and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in New York (2027)
 
-**55 open at 20 companies, newest first. Updated Dec 31, 2026.**
+**46 open at 18 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [New York on SalesJobs.Now](https://salesjobs.now/new-york-state-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -38,11 +38,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Daikin Applied | [Ignite Sales Development Program - New York, NY - July 2027](https://salesjobs.now/jobs/ignite-sales-development-program-new-york-ny-july-2027-f66f81c1d5ec?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree, or HVAC certification plus experience · Starts July · No visa sponsorship | Long Island City, NY | $40.80/hr | Nov 16 |
 | McWane | [Kennedy Valve-Inside Sales Coordinator Trainee](https://salesjobs.now/jobs/kennedy-valve-inside-sales-coordinator-trainee-7327be508445?utm_source=github&utm_medium=new-grad-sales-list) | Elmira, NY | $48,188–$59,526.50/yr | Nov 14 |
 | Red Bull | [Sales Trainee - Bronx, NY](https://salesjobs.now/jobs/sales-trainee-bronx-ny-209f2a872a01?utm_source=github&utm_medium=new-grad-sales-list) | New York, NY | $20.35–$30.53/hr | Nov 13 |
-| Builders FirstSource | [Sales Trainee Sales - Outside Sales](https://salesjobs.now/jobs/sales-trainee-sales-outside-sales-03bba9003e5b?utm_source=github&utm_medium=new-grad-sales-list) | Farmingdale, NY |  | Nov 12 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ac81604d9b4d?utm_source=github&utm_medium=new-grad-sales-list) | Westchester, NY | $68,200–$87,100/yr | Nov 11 |
-| Bartlett Tree Experts | [Arborist Sales Trainee](https://salesjobs.now/jobs/arborist-sales-trainee-994c46658971?utm_source=github&utm_medium=new-grad-sales-list) | Westbury, NY | $28.00–$40.00/hr | Nov 10 |
-| Bartlett Tree Experts | [Arborist Sales Trainee](https://salesjobs.now/jobs/arborist-sales-trainee-47dce539d0eb?utm_source=github&utm_medium=new-grad-sales-list) | Southampton, NY | $28.00–$40.00/hr | Nov 10 |
-| Bartlett Tree Experts | [Arborist Sales Trainee](https://salesjobs.now/jobs/arborist-sales-trainee-b47210bc7dd9?utm_source=github&utm_medium=new-grad-sales-list) | Riverhead, NY | $28.00–$40.00/hr | Nov 10 |
 | Graybar | [Sales Trainee - Electrical](https://salesjobs.now/jobs/sales-trainee-electrical-98e4c9ec026c?utm_source=github&utm_medium=new-grad-sales-list) | Rochester, NY | $20.00–$22.00/hr | Nov 9 |
 | Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-40b52afa45ed?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates · No visa sponsorship · Lodging and relocation during training | Long Island City, NY | $61,300–$140,900/yr OTE | Nov 7 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Western NY Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-western-ny-market-3e2f61e80978?utm_source=github&utm_medium=new-grad-sales-list) | Buffalo, NY | $80,000–$90,000/yr | Nov 5 |
@@ -55,16 +51,11 @@ Every job here was still on its company's own careers page at our last reading, 
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-2ee873373ee3?utm_source=github&utm_medium=new-grad-sales-list) | Garden City, NY | $25.00/hr | Oct 27 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-1861dee09d87?utm_source=github&utm_medium=new-grad-sales-list) | Rochester, NY | $51,000/yr | Oct 23 |
 | US Foods | [Sales Pathway Program 2027 - Long Island, New York (Nassau County/Brooklyn)](https://salesjobs.now/jobs/sales-pathway-program-2027-long-island-new-york-nassau-county-brooklyn-812ed901d6f2?utm_source=github&utm_medium=new-grad-sales-list) | New York, NY | $55,000–$95,000/yr | Oct 19 |
-| RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-703c57949061?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts February | Buffalo, NY | $50,000–$60,000/yr | Oct 15 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-2a77b261b287?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts February | Buffalo, NY | $50,000–$60,000/yr | Oct 15 |
+| RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-703c57949061?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts February | Buffalo, NY | $50,000–$60,000/yr | Oct 15 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-4c82b34d1366?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts February | Buffalo, NY | $50,000–$60,000/yr | Oct 15 |
-| Sherwin-Williams | [Management & Sales Training Program](https://salesjobs.now/jobs/management-sales-training-program-74d171fc54c4?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Lowville, NY and 3 more places | $53,000/yr | Sep 16 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d89b0ad9ac27?utm_source=github&utm_medium=new-grad-sales-list) | Albany, NY | $20.00–$23.00/hr | Sep 10 |
 | Heidelberg Materials | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-fae3ea06780d?utm_source=github&utm_medium=new-grad-sales-list) | Pavilion, NY | $61,030–$81,376.66/yr | Sep 1 |
-| Sherwin-Williams | [Management & Sales Training Program](https://salesjobs.now/jobs/management-sales-training-program-04cd9e42082a?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Ithaca, NY and 3 more places | $53,000/yr | Aug 31 |
-| Sherwin-Williams | [Management & Sales Training Program](https://salesjobs.now/jobs/management-sales-training-program-9da600c8aaa3?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Syracuse, NY and 4 more places | $53,000/yr | Aug 31 |
-| Sherwin-Williams | [Management & Sales Training Program](https://salesjobs.now/jobs/management-sales-training-program-098e2334949a?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Albany, NY and 4 more places | $53,000/yr | Aug 31 |
-| Sherwin-Williams | [Management & Sales Training Program](https://salesjobs.now/jobs/management-sales-training-program-dc466a80ee88?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Rochester, NY and 5 more places | $53,000/yr | Aug 24 |
 | Wesco | [2027 Sales & Operations Development Program (Begins June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-begins-june-2027-b57389e688e9?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June, 52 weeks | Pittsburgh, PA and 24 more places | $24.04–$26.45/hr | Jul 20 |
 | Buckeye Corrugated (BCI) | [Sales Business Trainee](https://salesjobs.now/jobs/sales-business-trainee-42d4a2557077?utm_source=github&utm_medium=new-grad-sales-list) | Rochester, NY | $52,000–$60,000/yr | Jun 1 |
 | Buckeye Corrugated (BCI) | [Sales Business Trainee](https://salesjobs.now/jobs/sales-business-trainee-31d9f19e9e0f?utm_source=github&utm_medium=new-grad-sales-list) | Syracuse, NY | $52,000–$70,000/yr | Sep 23, 2025 |

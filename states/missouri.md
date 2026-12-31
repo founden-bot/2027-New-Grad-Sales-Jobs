@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Missouri (2027)"
-description: "30 open new grad sales jobs and training programs in Missouri, at Graybar, Kemper, Red Bull and others. Updated every day."
+description: "28 open new grad sales jobs and training programs in Missouri, at Graybar, Kemper, Red Bull and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Missouri (2027)
 
-**30 open at 14 companies, newest first. Updated Dec 31, 2026.**
+**28 open at 12 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Missouri on SalesJobs.Now](https://salesjobs.now/missouri-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -23,13 +23,11 @@ Every job here was still on its company's own careers page at our last reading, 
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-9b2bd4595863?utm_source=github&utm_medium=new-grad-sales-list) | Jefferson City, MO | $20.00–$23.00/hr | Dec 3 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-8b20951401d1?utm_source=github&utm_medium=new-grad-sales-list) | Kansas City, MO | $24.04/hr | Nov 18 |
 | Sonepar | [STEP Associate (Sales/Operations Rotational Program)- Kansas City, MO](https://salesjobs.now/jobs/step-associate-sales-operations-rotational-program-kansas-city-mo-4f032cdf9764?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June · GPA 3.0 or higher | North Kansas City, MO |  | Nov 17 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-07047fcbbb7c?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-7c72a7fc3e80?utm_source=github&utm_medium=new-grad-sales-list) | Branson, MO | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-4b2faf624d6a?utm_source=github&utm_medium=new-grad-sales-list) | Kansas City, MO | $100,000/yr | Nov 17 |
-| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-07047fcbbb7c?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO | $100,000/yr | Nov 17 |
 | Graybar | [Sales Trainee - Commercial, Institutional & Government](https://salesjobs.now/jobs/sales-trainee-commercial-institutional-government-813d13685b09?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO | $21.63/hr | Nov 16 |
 | Graybar | [Sales Trainee - Broadband Utility](https://salesjobs.now/jobs/sales-trainee-broadband-utility-0e19e47d3db5?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO | $21.64/hr | Nov 16 |
-| Enterprise Mobility | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-31d307df2618?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's grads or within 2 semesters · No visa sponsorship | Missouri | $50,000/yr | Nov 10 |
-| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-10b1e6b9eed7?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates and graduating seniors · 24 weeks | Grandview, MO |  | Nov 10 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: St. Louis Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-st-louis-market-e0e9b6745665?utm_source=github&utm_medium=new-grad-sales-list) | Saint Louis, MO | $80,000–$90,000/yr | Nov 9 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Greater Kansas City Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-greater-kansas-city-market-5eee8ba88334?utm_source=github&utm_medium=new-grad-sales-list) | Leawood, MO |  | Nov 9 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-ab3f43a9625c?utm_source=github&utm_medium=new-grad-sales-list) | Kansas City, MO |  | Nov 7 |

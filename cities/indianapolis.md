@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Indianapolis (2027)"
-description: "16 open new grad sales jobs and training programs in and around Indianapolis, at Sherwin-Williams, Bone Dry Roofing, Bank of America and others. Updated every day."
+description: "14 open new grad sales jobs and training programs in and around Indianapolis, at Sherwin-Williams, Bone Dry Roofing, Bank of America and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Indianapolis (2027)
 
-**16 open at 12 companies, newest first. Updated Dec 31, 2026.**
+**14 open at 10 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Indianapolis on SalesJobs.Now](https://salesjobs.now/indianapolis-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -20,8 +20,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-ba720230f450?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Nov 19 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-97cd48bd4f26?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $100,000/yr | Nov 17 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-edf2f157aa1b?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $25/hr | Nov 11 |
-| Drees Homes | [New Home Sales Trainee](https://salesjobs.now/jobs/new-home-sales-trainee-5ba60d90ff4e?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Nov 10 |
-| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-eb2b8a637680?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates and graduating seniors · 24 weeks | Greenwood, IN |  | Nov 10 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - Indianapolis](https://salesjobs.now/jobs/2027-management-sales-training-program-indianapolis-f936427c6c79?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Indianapolis, IN and 11 more places | $53,000.00/yr | Nov 7 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Indiana Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-indiana-market-a98bc0ac8ded?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Nov 5 |
 | Clean Harbors | [Class B Sales Route Driver Trainee](https://salesjobs.now/jobs/class-b-sales-route-driver-trainee-42a26f6c727d?utm_source=github&utm_medium=new-grad-sales-list) | Greenwood, IN |  | Nov 2 |

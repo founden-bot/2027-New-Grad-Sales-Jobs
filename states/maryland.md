@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Maryland (2027)"
-description: "23 open new grad sales jobs and training programs in Maryland, at Sherwin-Williams, Kemper, 3 Day Blinds and others. Updated every day."
+description: "22 open new grad sales jobs and training programs in Maryland, at Sherwin-Williams, Kemper, 3 Day Blinds and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Maryland (2027)
 
-**23 open at 13 companies, newest first. Updated Dec 31, 2026.**
+**22 open at 12 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Maryland on SalesJobs.Now](https://salesjobs.now/maryland-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -21,7 +21,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ce3dcef99675?utm_source=github&utm_medium=new-grad-sales-list) | Frederick, MD | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-6005ac9854fb?utm_source=github&utm_medium=new-grad-sales-list) | Baltimore/DC, MD | $100,000/yr | Nov 17 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-fb355fbd79f4?utm_source=github&utm_medium=new-grad-sales-list) | Frederick, MD | $25.00/hr | Nov 16 |
-| Builders FirstSource | [Sales Trainee Sales - Outside Sales](https://salesjobs.now/jobs/sales-trainee-sales-outside-sales-96acef44fa2e?utm_source=github&utm_medium=new-grad-sales-list) | Waldorf, MD |  | Nov 12 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Greater Maryland Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-greater-maryland-market-5f9c5444ae5f?utm_source=github&utm_medium=new-grad-sales-list) | North Bethesda, MD | $80,000–$90,000/yr | Nov 6 |
 | Raymond James | [AMP Financial Advisor Trainee - Bethesda, MD](https://salesjobs.now/jobs/amp-financial-advisor-trainee-bethesda-md-9ba7bea5d2f8?utm_source=github&utm_medium=new-grad-sales-list) | Bethesda, MD | $31,200–$80,500/yr | Nov 4 |
 | Convergint | [2027 College Development Program - Sales in Baltimore, MD](https://salesjobs.now/jobs/2027-college-development-program-sales-in-baltimore-md-76da986c0be5?utm_source=github&utm_medium=new-grad-sales-list) | Columbia, MD | $66,400–$78,500/yr | Nov 2 |

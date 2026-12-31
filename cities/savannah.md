@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Savannah (2027)"
-description: "6 open new grad sales jobs and training programs in and around Savannah, at Sherwin-Williams, 3MG Roofing & Solar, 84 Lumber and others. Updated every day."
+description: "5 open new grad sales jobs and training programs in and around Savannah, at Sherwin-Williams, 3MG Roofing & Solar, Mutual of Omaha Mortgage and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Savannah (2027)
 
-**6 open at 5 companies, newest first. Updated Dec 31, 2026.**
+**5 open at 4 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Savannah on SalesJobs.Now](https://salesjobs.now/savannah-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -18,4 +18,3 @@ Every job here was still on its company's own careers page at our last reading, 
 | 3MG Roofing & Solar | [Roofing Sales Trainee](https://salesjobs.now/jobs/roofing-sales-trainee-d5bdbbebcd61?utm_source=github&utm_medium=new-grad-sales-list) | Savannah, GA | $34,000/yr | Oct 9 |
 | Sherwin-Williams | [2027 Management & Sales Training Program- Savannah GA](https://salesjobs.now/jobs/2027-management-sales-training-program-savannah-ga-ac87b046a02d?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Savannah, GA and 1 more place | $53,000/yr | Sep 14 |
 | Sherwin-Williams | [2026 Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/2026-management-sales-training-program-floorcovering-a444b391f8a6?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Tampa, FL and 8 more places |  | Aug 26 |
-| 84 Lumber | [Contractor Sales Trainee](https://salesjobs.now/jobs/contractor-sales-trainee-a57d388a8651?utm_source=github&utm_medium=new-grad-sales-list) | Savannah, GA | $50,000–$55,000/yr | Aug 26 |

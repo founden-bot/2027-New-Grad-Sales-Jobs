@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Houston (2027)"
-description: "28 open new grad sales jobs and training programs in and around Houston, at Kemper, Bank of America, CarMax and others. Updated every day."
+description: "27 open new grad sales jobs and training programs in and around Houston, at Kemper, Bank of America, CarMax and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Houston (2027)
 
-**28 open at 20 companies, newest first. Updated Dec 31, 2026.**
+**27 open at 19 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Houston on SalesJobs.Now](https://salesjobs.now/houston-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -19,7 +19,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Hewlett Packard Enterprise | [Associate Sales Engineer Graduate](https://salesjobs.now/jobs/associate-sales-engineer-graduate-e0011bc0cddf?utm_source=github&utm_medium=new-grad-sales-list)<br>48 weeks · Help with moving | Spring, TX | $27.64–$62.50/hr | Dec 16 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-2e38698a125e?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Dec 11 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6134f58f0e0f?utm_source=github&utm_medium=new-grad-sales-list) | Missouri City, TX | $68,200–$87,100/yr | Dec 7 |
-| Builders FirstSource | [Sales Trainee Sales - Outside Sales](https://salesjobs.now/jobs/sales-trainee-sales-outside-sales-0c90662a0906?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 20 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-953bc169ace4?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX | $100,000/yr | Nov 17 |
 | Daikin Applied | [Ignite Sales Development Program - Houston, TX - July 2027](https://salesjobs.now/jobs/ignite-sales-development-program-houston-tx-july-2027-44611f203e6f?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July · No visa sponsorship | Houston, TX | $34/hr | Nov 13 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - Texas Coast](https://salesjobs.now/jobs/2027-management-sales-training-program-texas-coast-8ecdceca60f6?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Beaumont, TX and 15 more places |  | Nov 12 |

@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Massachusetts (2027)"
-description: "25 open new grad sales jobs and training programs in Massachusetts, at Red Bull, Ryder, Sherwin-Williams and others. Updated every day."
+description: "24 open new grad sales jobs and training programs in Massachusetts, at Red Bull, Sherwin-Williams, Rexel and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Massachusetts (2027)
 
-**25 open at 13 companies, newest first. Updated Dec 31, 2026.**
+**24 open at 13 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Massachusetts on SalesJobs.Now](https://salesjobs.now/massachusetts-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -20,10 +20,10 @@ Every job here was still on its company's own careers page at our last reading, 
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Suburban Boston & Rhode Island Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-suburban-boston-rhode-4da8bc19d1f9?utm_source=github&utm_medium=new-grad-sales-list)<br>Series 7 and 66 holders with experience | Boston, MA | $80,000–$90,000/yr | Dec 14 |
 | Phoenix Contact | [Technical Sales Trainee (Sales Engineer Training Program)](https://salesjobs.now/jobs/technical-sales-trainee-sales-engineer-training-program-d59c64c88c07?utm_source=github&utm_medium=new-grad-sales-list)<br>Apply by January 15 | Boston, MA |  | Dec 9 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-fd346e3514c7?utm_source=github&utm_medium=new-grad-sales-list) | Worcester, MA |  | Dec 7 |
-| Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-d7507aae808e?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders by program start · No visa sponsorship | Boston, MA and 12 more places | $61,000/yr | Nov 24 |
 | Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-4faa2269e69f?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders by program start · No visa sponsorship | Sutton, MA and 3 more places | $61,000/yr | Nov 24 |
 | Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-afefba86b6d4?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders by program start · No visa sponsorship | Fall River, MA and 4 more places | $61,000/yr | Nov 24 |
 | Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-3a038f3c9b68?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders by program start · No visa sponsorship | Waltham, MA and 5 more places | $61,000/yr | Nov 24 |
+| Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-d7507aae808e?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders by program start · No visa sponsorship | Boston, MA and 12 more places | $61,000/yr | Nov 24 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-9f80646651d8?utm_source=github&utm_medium=new-grad-sales-list) | Boston, MA | $100,000/yr | Nov 17 |
 | Ryder | [Vehicles Sales Management Trainee - Used Truck Center](https://salesjobs.now/jobs/vehicles-sales-management-trainee-used-truck-center-8b3f8309bfa8?utm_source=github&utm_medium=new-grad-sales-list) | Salisbury, MA | $25/hr | Nov 16 |
 | Daikin Applied | [Ignite Sales Development Program - Boston, MA July 2027](https://salesjobs.now/jobs/ignite-sales-development-program-boston-ma-july-2027-22e51f3a28cb?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July · No visa sponsorship | Boston, MA | $40.80/hr | Nov 13 |
@@ -34,7 +34,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Datadog | [Sales Development Representative - Summer 2027 Graduates (Boston)](https://salesjobs.now/jobs/sales-development-representative-summer-2027-graduates-boston-ccc3c8af4fe3?utm_source=github&utm_medium=new-grad-sales-list)<br>Summer 2027 graduates | Boston, MA | $50,000/yr | Oct 21 |
 | US Foods | [Sales Pathway Program 2027 - Metro Boston, Massachusetts](https://salesjobs.now/jobs/sales-pathway-program-2027-metro-boston-massachusetts-51eb13a0687b?utm_source=github&utm_medium=new-grad-sales-list) | Massachusetts, MA | $55,000–$95,000/yr | Oct 19 |
 | Airgas | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-45db41c3b368?utm_source=github&utm_medium=new-grad-sales-list) | Billerica, MA | $24–$26/hr | Oct 15 |
-| Ryder | [Vehicles Sales Management Trainee - Used Truck Center](https://salesjobs.now/jobs/vehicles-sales-management-trainee-used-truck-center-7c72f7c20bd5?utm_source=github&utm_medium=new-grad-sales-list) | Norwood, MA | $27/hr | Oct 9 |
 | Graybar | [Sales Trainee - Electrical Contractor](https://salesjobs.now/jobs/sales-trainee-electrical-contractor-bdbea6f386bc?utm_source=github&utm_medium=new-grad-sales-list) | Westwood, MA | $23.00–$24.03/hr | Oct 5 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-27632298d50f?utm_source=github&utm_medium=new-grad-sales-list) | Norton, MA |  | Jun 11 |
 | memoryBlue | [High-Tech Sales Development Representative (December 2026 & May 2027 Grads)](https://salesjobs.now/jobs/high-tech-sales-development-representative-december-2026-may-2027-grads-860c870202fa?utm_source=github&utm_medium=new-grad-sales-list)<br>December 2026 and May 2027 graduates | Waltham, MA |  | Dec 16, 2022 |

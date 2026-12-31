@@ -19,6 +19,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-ddb05bcda29e?utm_source=github&utm_medium=new-grad-sales-list) | De Pere, WI | $25/hr | Nov 26 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list) | Wyoming, MI | $25/hr | Nov 26 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-10211cd6a0e9?utm_source=github&utm_medium=new-grad-sales-list) | Bloomington, IL | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-72e75790a5be?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL | $27/hr | Nov 26 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-87949c11a6d0?utm_source=github&utm_medium=new-grad-sales-list) | Elmhurst, IL | $27/hr | Nov 26 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-a2793ce45ae6?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $25/hr | Nov 26 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-72e75790a5be?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL | $27/hr | Nov 25 |

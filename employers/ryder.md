@@ -1,11 +1,11 @@
 ---
 title: "Ryder: new grad sales jobs and training programs (2027)"
-description: "22 open new grad sales jobs and training programs at Ryder. Updated every day."
+description: "21 open new grad sales jobs and training programs at Ryder. Updated every day."
 ---
 
 # Ryder: new grad sales jobs and training programs (2027)
 
-**22 open, newest first. Updated Dec 31, 2026.**
+**21 open, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Ryder on SalesJobs.Now](https://salesjobs.now/platforms/ryder?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -29,7 +29,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Ryder | [Vehicles Sales Management Trainee](https://salesjobs.now/jobs/vehicles-sales-management-trainee-17b03596f11c?utm_source=github&utm_medium=new-grad-sales-list) | Hilliard, OH | $25/hr | Nov 2 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-1861dee09d87?utm_source=github&utm_medium=new-grad-sales-list) | Rochester, NY | $51,000/yr | Oct 23 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-9eb9f5d3efcd?utm_source=github&utm_medium=new-grad-sales-list) | Austin, TX |  | Oct 13 |
-| Ryder | [Vehicles Sales Management Trainee - Used Truck Center](https://salesjobs.now/jobs/vehicles-sales-management-trainee-used-truck-center-7c72f7c20bd5?utm_source=github&utm_medium=new-grad-sales-list) | Norwood, MA | $27/hr | Oct 9 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-5bdafed8f4ee?utm_source=github&utm_medium=new-grad-sales-list) | Pompano Beach, FL | $50,000/yr | Oct 5 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-27632298d50f?utm_source=github&utm_medium=new-grad-sales-list) | Norton, MA |  | Jun 11 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-701f2ef6baca?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, OH | $53,000/yr | Apr 9 |

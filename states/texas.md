@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Texas (2027)"
-description: "103 open new grad sales jobs and training programs in Texas, at Kemper, Sherwin-Williams, Red Bull and others. Updated every day."
+description: "100 open new grad sales jobs and training programs in Texas, at Kemper, Sherwin-Williams, Red Bull and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Texas (2027)
 
-**103 open at 37 companies, newest first. Updated Dec 31, 2026.**
+**100 open at 34 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Texas on SalesJobs.Now](https://salesjobs.now/texas-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -35,9 +35,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kemper | [Bilingual Insurance Agent Trainee](https://salesjobs.now/jobs/bilingual-insurance-agent-trainee-d4ee4fab1136?utm_source=github&utm_medium=new-grad-sales-list) | Wichita Falls, TX |  | Dec 10 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - Dallas Fort Worth, TX](https://salesjobs.now/jobs/2027-management-sales-training-program-dallas-fort-worth-tx-f8ed6c21a0e4?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Irving, TX and 14 more places |  | Dec 8 |
 | Kemper | [Insurance Agent Trainee - Dallas South](https://salesjobs.now/jobs/insurance-agent-trainee-dallas-south-b15bc7010f60?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 8 |
-| Drees Homes | [New Home Sales Trainee](https://salesjobs.now/jobs/new-home-sales-trainee-8f280d607bd9?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 7 |
-| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6134f58f0e0f?utm_source=github&utm_medium=new-grad-sales-list) | Missouri City, TX | $68,200–$87,100/yr | Dec 7 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-425b1528cf5a?utm_source=github&utm_medium=new-grad-sales-list) | Hockley, TX | $68,200–$87,100/yr | Dec 7 |
+| 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6134f58f0e0f?utm_source=github&utm_medium=new-grad-sales-list) | Missouri City, TX | $68,200–$87,100/yr | Dec 7 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-2d6f7e169a38?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 4 |
 | United Rentals | [Sales Development Program Sales Assocate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-assocate-fluid-solutions-1a24cb341782?utm_source=github&utm_medium=new-grad-sales-list) | Texas |  | Dec 3 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-25457264bb49?utm_source=github&utm_medium=new-grad-sales-list) | Carthage, TX |  | Dec 3 |
@@ -48,7 +47,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Capital Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-capital-market-e54c859804c7?utm_source=github&utm_medium=new-grad-sales-list) | Austin, TX |  | Nov 24 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-88a98d2e333a?utm_source=github&utm_medium=new-grad-sales-list) | Fort Worth, TX |  | Nov 23 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-83b83bbe3c75?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Nov 23 |
-| Builders FirstSource | [Sales Trainee Sales - Outside Sales](https://salesjobs.now/jobs/sales-trainee-sales-outside-sales-0c90662a0906?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 20 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-79071dbcae60?utm_source=github&utm_medium=new-grad-sales-list) | San Antonio, TX | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-4e89d9808753?utm_source=github&utm_medium=new-grad-sales-list) | Waco, TX | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-90718ec1bd86?utm_source=github&utm_medium=new-grad-sales-list) | Austin, TX | $100,000/yr | Nov 17 |
@@ -66,7 +64,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Lennar | [New Home Sales Consultant Trainee](https://salesjobs.now/jobs/new-home-sales-consultant-trainee-6ed5c9a6f115?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Nov 11 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Houston Galleria Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-houston-galleria-market-8314cb80e354?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 11 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-9351ee1f9180?utm_source=github&utm_medium=new-grad-sales-list) | Nacogdoches, TX |  | Nov 10 |
-| Enterprise Mobility | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-2702b7498952?utm_source=github&utm_medium=new-grad-sales-list)<br>Degree holders or students in final semester · No visa sponsorship | Texas | $47,500–$55,547/yr | Nov 10 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Lone Star Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-lone-star-market-e7e3a0d8f792?utm_source=github&utm_medium=new-grad-sales-list) | San Antonio, TX |  | Nov 10 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - West Texas](https://salesjobs.now/jobs/2027-management-sales-training-program-west-texas-ce99cf68475c?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Lubbock, TX and 4 more places |  | Nov 7 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-716f3eb5905d?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Nov 7 |
@@ -103,8 +100,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kemper | [Insurance Agent Trainee- Houston North](https://salesjobs.now/jobs/insurance-agent-trainee-houston-north-9cb453d02d6d?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-94bc1cbd44ff?utm_source=github&utm_medium=new-grad-sales-list) | Mesquite, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-cbdd5e2a7696?utm_source=github&utm_medium=new-grad-sales-list) | San Antonio, TX |  | Sep 15 |
-| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-303a6450d962?utm_source=github&utm_medium=new-grad-sales-list) | Tyler, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-2a31d30b1475?utm_source=github&utm_medium=new-grad-sales-list) | Beaumont, TX |  | Sep 15 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-303a6450d962?utm_source=github&utm_medium=new-grad-sales-list) | Tyler, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee-Houston West](https://salesjobs.now/jobs/insurance-agent-trainee-houston-west-a1d089519641?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Sep 14 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-247c6d358025?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX | $25.00/hr | Sep 1 |
 | Emerson | [Graduate Sales Engineer](https://salesjobs.now/jobs/graduate-sales-engineer-5b50fa611279?utm_source=github&utm_medium=new-grad-sales-list)<br>Engineering, computer science or physics majors · No visa sponsorship | Austin, TX |  | Sep 1 |

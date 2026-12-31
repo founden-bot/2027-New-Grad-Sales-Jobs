@@ -1,11 +1,11 @@
 ---
 title: "CPG sales jobs for new graduates and training programs (2027)"
-description: "102 open CPG sales jobs for new graduates and training programs, at Red Bull, US Foods, Coca-Cola Consolidated and others. Updated every day."
+description: "103 open CPG sales jobs for new graduates and training programs, at Red Bull, US Foods, Coca-Cola Consolidated and others. Updated every day."
 ---
 
 # CPG sales jobs for new graduates and training programs (2027)
 
-**102 open at 7 companies, newest first. Updated Dec 31, 2026.**
+**103 open at 7 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,9 +13,11 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d8261dfb9abe?utm_source=github&utm_medium=new-grad-sales-list) | Salt Lake City, UT |  | Dec 31 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-00dd0db372fd?utm_source=github&utm_medium=new-grad-sales-list) | Fort Worth, TX |  | Dec 30 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-3bf58e118183?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO |  | Dec 30 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6f5cb2eb2fd8?utm_source=github&utm_medium=new-grad-sales-list) | Sierra Vista, AZ |  | Dec 30 |
+| Coca-Cola Consolidated | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-e148e6d14a19?utm_source=github&utm_medium=new-grad-sales-list) | Lexington, KY | $52,780/yr | Dec 30 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-89e25908cbf3?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-f2a5b1c9b90a?utm_source=github&utm_medium=new-grad-sales-list) | Evansville, IN |  | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a2d6998f950d?utm_source=github&utm_medium=new-grad-sales-list) | Sterling Heights, MI |  | Dec 29 |
@@ -46,7 +48,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-e9979b1e2aad?utm_source=github&utm_medium=new-grad-sales-list) | Bridgewater, MA |  | Dec 16 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d05e1bbfc700?utm_source=github&utm_medium=new-grad-sales-list) | Sterling Heights, MI |  | Dec 16 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-dbb5677370e7?utm_source=github&utm_medium=new-grad-sales-list) | Salt Lake City, UT |  | Dec 15 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-8c2a521c970c?utm_source=github&utm_medium=new-grad-sales-list) | Ogden, UT |  | Dec 15 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-328971c514ef?utm_source=github&utm_medium=new-grad-sales-list) | Wilmington, MA | $25–$27/hr | Dec 15 |
 | Red Bull | [Sales Trainee - Bronx, NY](https://salesjobs.now/jobs/sales-trainee-bronx-ny-3a0d9777f00a?utm_source=github&utm_medium=new-grad-sales-list) | New York, NY | $20.35–$30.53/hr | Dec 14 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-b3da8483f858?utm_source=github&utm_medium=new-grad-sales-list) | Harrisburg, PA |  | Dec 14 |
@@ -84,13 +85,13 @@ Every job here was still on its company's own careers page at our last reading, 
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-20c6256e2527?utm_source=github&utm_medium=new-grad-sales-list) | Commack, NY | $20.35–$30.53/hr | Nov 18 |
 | Coca-Cola Consolidated | [Trainee Driver Route Sales](https://salesjobs.now/jobs/trainee-driver-route-sales-ead2ba25f449?utm_source=github&utm_medium=new-grad-sales-list) | Johnson City, TN | $168.07/day | Nov 18 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-dae2c0e9b1e5?utm_source=github&utm_medium=new-grad-sales-list) | Arlington Heights, IL |  | Nov 17 |
-| Coca-Cola Consolidated | [Driver Trainee Route Sales](https://salesjobs.now/jobs/driver-trainee-route-sales-2146f2e7a3d7?utm_source=github&utm_medium=new-grad-sales-list) | Cookeville, TN | $112–$140/day | Nov 17 |
 | Coca-Cola Consolidated | [Driver Trainee Route Sales](https://salesjobs.now/jobs/driver-trainee-route-sales-24a5cf0a5ecd?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, TN | $112–$140/day | Nov 17 |
+| Coca-Cola Consolidated | [Driver Trainee Route Sales](https://salesjobs.now/jobs/driver-trainee-route-sales-2146f2e7a3d7?utm_source=github&utm_medium=new-grad-sales-list) | Cookeville, TN | $112–$140/day | Nov 17 |
 | Red Bull | [Sales Trainee - Bronx, NY](https://salesjobs.now/jobs/sales-trainee-bronx-ny-209f2a872a01?utm_source=github&utm_medium=new-grad-sales-list) | New York, NY | $20.35–$30.53/hr | Nov 13 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-0de16987949a?utm_source=github&utm_medium=new-grad-sales-list) | Carlstadt, NJ | $20.35–$30.53/hr | Nov 13 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-536c768198d1?utm_source=github&utm_medium=new-grad-sales-list) | Scranton, PA |  | Nov 13 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-7bceb3cd3766?utm_source=github&utm_medium=new-grad-sales-list) | Bensalem Township, PA |  | Nov 11 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c53d577bd336?utm_source=github&utm_medium=new-grad-sales-list) | Wallingford, CT |  | Nov 11 |
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-7bceb3cd3766?utm_source=github&utm_medium=new-grad-sales-list) | Bensalem Township, PA |  | Nov 11 |
 | US Foods | [Sales Pathway Program 2027 - Norfolk/Chesapeake, Virginia](https://salesjobs.now/jobs/sales-pathway-program-2027-norfolk-chesapeake-virginia-864c294e8155?utm_source=github&utm_medium=new-grad-sales-list) | Zebulon, NC | $55,000–$95,000/yr | Nov 5 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c512b441ae6c?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Nov 3 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-bb3c7ff745f4?utm_source=github&utm_medium=new-grad-sales-list) | Albany, NY |  | Nov 2 |

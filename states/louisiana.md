@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Louisiana (2027)"
-description: "37 open new grad sales jobs and training programs in Louisiana, at Kemper, Penske Truck Leasing, Bank of America and others. Updated every day."
+description: "36 open new grad sales jobs and training programs in Louisiana, at Kemper, Penske Truck Leasing, Bank of America and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Louisiana (2027)
 
-**37 open at 9 companies, newest first. Updated Dec 31, 2026.**
+**36 open at 8 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Louisiana on SalesJobs.Now](https://salesjobs.now/louisiana-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -28,7 +28,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-e631e7f7bcab?utm_source=github&utm_medium=new-grad-sales-list) | Opelousa, LA |  | Nov 18 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Louisiana/Mississippi Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-louisiana-mississippi-62f9ec80d20e?utm_source=github&utm_medium=new-grad-sales-list) | New Orleans, LA |  | Nov 13 |
 | United Rentals | [Sales Development Program Sales Associate](https://salesjobs.now/jobs/sales-development-program-sales-associate-1aac3b507098?utm_source=github&utm_medium=new-grad-sales-list) | Louisiana |  | Nov 11 |
-| Enterprise Mobility | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-917090eb449d?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Louisiana | $52,000/yr | Nov 10 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-bfa967802e7d?utm_source=github&utm_medium=new-grad-sales-list) | Harahan, LA |  | Nov 7 |
 | Convergint | [2027 College Development Program - Sales in New Orleans, LA](https://salesjobs.now/jobs/2027-college-development-program-sales-in-new-orleans-la-6daeff01969f?utm_source=github&utm_medium=new-grad-sales-list) | St. Rose, LA |  | Nov 2 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-5afc6b0b1a10?utm_source=github&utm_medium=new-grad-sales-list) | Monroe, LA |  | Oct 23 |

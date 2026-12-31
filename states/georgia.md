@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Georgia (2027)"
-description: "45 open new grad sales jobs and training programs in Georgia, at Sherwin-Williams, Kemper, 3 Day Blinds and others. Updated every day."
+description: "42 open new grad sales jobs and training programs in Georgia, at Sherwin-Williams, Kemper, 3 Day Blinds and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Georgia (2027)
 
-**45 open at 25 companies, newest first. Updated Dec 31, 2026.**
+**42 open at 22 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Georgia on SalesJobs.Now](https://salesjobs.now/georgia-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -24,10 +24,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Mohawk Industries | [Sales Academy 2027 - Sales Development Program](https://salesjobs.now/jobs/sales-academy-2027-sales-development-program-362752e0c093?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent college graduates · GPA 2.5 or higher · Housing paid for, moving help | Calhoun, GA |  | Nov 17 |
 | Hewlett Packard Enterprise | [Customer Technical Solution Consultant Graduate](https://salesjobs.now/jobs/customer-technical-solution-consultant-graduate-759c116fc895?utm_source=github&utm_medium=new-grad-sales-list) | Alpharetta, GA | $53,600–$107,400/yr | Nov 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-268641d8058f?utm_source=github&utm_medium=new-grad-sales-list) | Rome, GA |  | Nov 13 |
-| Enterprise Mobility | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-dea8737c1e67?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Georgia | $53,105/yr | Nov 10 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Greater Atlanta Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-greater-atlanta-market-395ceff7470e?utm_source=github&utm_medium=new-grad-sales-list) | Alpharetta, GA |  | Nov 10 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Atlanta Buckhead & Assoc. Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-atlanta-buckhead-assoc-7833bde6dbc9?utm_source=github&utm_medium=new-grad-sales-list) | Atlanta, GA |  | Nov 10 |
-| Actalent | [Sales Development Representative Trainee](https://salesjobs.now/jobs/sales-development-representative-trainee-2f173b2274d4?utm_source=github&utm_medium=new-grad-sales-list) | Atlanta, GA | $45,000/yr | Nov 9 |
 | Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-a412f41b5654?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders by program start · No visa sponsorship | Atlanta, GA and 10 more places |  | Nov 7 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-a92041f3ce68?utm_source=github&utm_medium=new-grad-sales-list) | Valdosta, GA | $25.00/hr | Nov 7 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-aec626977dea?utm_source=github&utm_medium=new-grad-sales-list) | Atlanta, GA |  | Nov 7 |
@@ -51,10 +49,9 @@ Every job here was still on its company's own careers page at our last reading, 
 | Shaw Industries | [Commercial Sales Trainee 2027](https://salesjobs.now/jobs/commercial-sales-trainee-2027-8ece528b233e?utm_source=github&utm_medium=new-grad-sales-list)<br>10 weeks · Corporate housing available during training | Cartersville, GA |  | Sep 10 |
 | The Home Depot | [Outside Sales Representative Trainee - Atlanta, GA](https://salesjobs.now/jobs/outside-sales-representative-trainee-atlanta-ga-ec76c3ae1d36?utm_source=github&utm_medium=new-grad-sales-list) | Georgia |  | Sep 1 |
 | Ciena | [Technical Sales Development Program](https://salesjobs.now/jobs/technical-sales-development-program-34fe808debce?utm_source=github&utm_medium=new-grad-sales-list) | Atlanta, GA | $74,000/yr | Sep 1 |
-| Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-d7e255ceaf4c?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates · No visa sponsorship · Housing and moving paid during training | Augusta, GA | $73,000/yr | Aug 31 |
 | Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-1e4ba4596e72?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates · No visa sponsorship · Housing and moving paid during training | Atlanta, GA | $73,000/yr | Aug 31 |
+| Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-d7e255ceaf4c?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates · No visa sponsorship · Housing and moving paid during training | Augusta, GA | $73,000/yr | Aug 31 |
 | Sherwin-Williams | [2026 Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/2026-management-sales-training-program-floorcovering-a444b391f8a6?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Tampa, FL and 8 more places |  | Aug 26 |
-| 84 Lumber | [Contractor Sales Trainee](https://salesjobs.now/jobs/contractor-sales-trainee-a57d388a8651?utm_source=github&utm_medium=new-grad-sales-list) | Savannah, GA | $50,000–$55,000/yr | Aug 26 |
 | Samsara | [(New Grad) Account Development Representative II - Atlanta](https://salesjobs.now/jobs/new-grad-account-development-representative-ii-atlanta-002250817efa?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's students or graduates within 1 year | Atlanta, GA | $54,621–$73,440/yr | Aug 21 |
 | Wesco | [2027 Sales & Operations Development Program (Begins June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-begins-june-2027-b57389e688e9?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June, 52 weeks | Pittsburgh, PA and 24 more places | $24.04–$26.45/hr | Jul 20 |
 | Shaw Industries | [Commercial Sales Trainee - Connecticut](https://salesjobs.now/jobs/commercial-sales-trainee-connecticut-0d4e434c933a?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent college graduates or early-career professionals · Starts January, 10 weeks · Corporate housing options during training | Cartersville, GA |  | Jun 3 |

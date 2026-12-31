@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Virginia (2027)"
-description: "39 open new grad sales jobs and training programs in Virginia, at Sherwin-Williams, Kemper, Ryder and others. Updated every day."
+description: "37 open new grad sales jobs and training programs in Virginia, at Sherwin-Williams, Kemper, Ryder and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Virginia (2027)
 
-**39 open at 19 companies, newest first. Updated Dec 31, 2026.**
+**37 open at 17 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Virginia on SalesJobs.Now](https://salesjobs.now/virginia-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -35,10 +35,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Sherwin-Williams | [Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/management-sales-training-program-floorcovering-50daea3cfca9?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Richmond, VA |  | Nov 20 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-4a30203f5d28?utm_source=github&utm_medium=new-grad-sales-list) | Richmond, VA | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-0c791c4bd65d?utm_source=github&utm_medium=new-grad-sales-list) | Fredericksburg, VA | $100,000/yr | Nov 17 |
-| Builders FirstSource | [Sales Trainee - Sales - Inside Sales](https://salesjobs.now/jobs/sales-trainee-sales-inside-sales-1bdddb083f94?utm_source=github&utm_medium=new-grad-sales-list) | Chesapeake, VA |  | Nov 12 |
 | Ryder | [Rental Sales Trainee](https://salesjobs.now/jobs/rental-sales-trainee-499bb372cc99?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders | Richmond, VA | $55,000/yr | Nov 11 |
 | Daikin Applied | [Ignite Sales Development Program - Virginia Beach, VA - July 2027](https://salesjobs.now/jobs/ignite-sales-development-program-virginia-beach-va-july-2027-cdf8deaf6038?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July · No visa sponsorship | Virginia Beach, VA | $34/hr | Nov 11 |
-| Enterprise Mobility | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-d5aa15f06846?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Virginia | $53,024/yr | Nov 10 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-c2b96c973e4e?utm_source=github&utm_medium=new-grad-sales-list) | Richmond, VA |  | Nov 7 |
 | CarMax | [Sales Consultant Trainee (Part Time)](https://salesjobs.now/jobs/sales-consultant-trainee-part-time-5f5322b1435f?utm_source=github&utm_medium=new-grad-sales-list) | Midlothian, VA | $12.78–$20/hr | Nov 7 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Greater Virginia Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-greater-virginia-market-e581507b555f?utm_source=github&utm_medium=new-grad-sales-list) | Richmond, VA | $80,000–$90,000/yr | Nov 6 |

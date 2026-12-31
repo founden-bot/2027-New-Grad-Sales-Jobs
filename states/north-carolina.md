@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in North Carolina (2027)"
-description: "45 open new grad sales jobs and training programs in North Carolina, at Kemper, Mutual of Omaha Mortgage, Penske Truck Leasing and others. Updated every day."
+description: "42 open new grad sales jobs and training programs in North Carolina, at Kemper, Mutual of Omaha Mortgage, Penske Truck Leasing and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in North Carolina (2027)
 
-**45 open at 23 companies, newest first. Updated Dec 31, 2026.**
+**42 open at 21 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [North Carolina on SalesJobs.Now](https://salesjobs.now/north-carolina-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -35,8 +35,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-6789a2088223?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh/Durham/Chapel Hill, NC | $100,000/yr | Nov 17 |
 | Mills Auto Group | [Sales Associate / Finance Trainee](https://salesjobs.now/jobs/sales-associate-finance-trainee-0a61c8373d31?utm_source=github&utm_medium=new-grad-sales-list) | Smithfield, NC |  | Nov 17 |
 | Lenovo | [Lenovo Accelerated Sales Rotational Program Associate (LASR) US Full-time](https://salesjobs.now/jobs/lenovo-accelerated-sales-rotational-program-associate-lasr-us-full-time-43b80597306a?utm_source=github&utm_medium=new-grad-sales-list)<br>May 2026 to May 2027 graduates · Starts June · No visa sponsorship · GPA 3.0 or higher | Morrisville, NC |  | Nov 17 |
-| Builders FirstSource | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-562dd857e721?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Nov 12 |
-| Drees Homes | [New Home Sales Trainee](https://salesjobs.now/jobs/new-home-sales-trainee-eaaaf63c803b?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Nov 10 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-8201d865a7e6?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Nov 7 |
 | US Foods | [Sales Pathway Program 2027 - Norfolk/Chesapeake, Virginia](https://salesjobs.now/jobs/sales-pathway-program-2027-norfolk-chesapeake-virginia-864c294e8155?utm_source=github&utm_medium=new-grad-sales-list) | Zebulon, NC | $55,000–$95,000/yr | Nov 5 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Carolina East Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-carolina-east-market-36da16f08c9c?utm_source=github&utm_medium=new-grad-sales-list) | Wilson, NC |  | Nov 5 |
@@ -56,5 +54,4 @@ Every job here was still on its company's own careers page at our last reading, 
 | Trane Technologies | [Technical Sales Associate Development Program - Services](https://salesjobs.now/jobs/technical-sales-associate-development-program-services-8bed320a1a7a?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates with a bachelor's degree · 14 weeks · No visa sponsorship · Housing and relocation provided during training | Charlotte, NC | $73,000/yr | Aug 31 |
 | Sherwin-Williams | [2026 Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/2026-management-sales-training-program-floorcovering-2b2187aa1bae?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Durham, NC and 8 more places |  | Aug 26 |
 | Wesco | [2027 Sales & Operations Development Program (Begins June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-begins-june-2027-b57389e688e9?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June, 52 weeks | Pittsburgh, PA and 24 more places | $24.04–$26.45/hr | Jul 20 |
-| Genuine Parts Company | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-324207ae07ba?utm_source=github&utm_medium=new-grad-sales-list) | Greensboro, NC |  | Apr 30 |
 | TOPPAN Packaging | [Sales Trainee - Flexibles](https://salesjobs.now/jobs/sales-trainee-flexibles-14a7dbf3354c?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $61,500–$65,000/yr | Mar 21 |

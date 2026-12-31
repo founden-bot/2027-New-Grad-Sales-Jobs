@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Wisconsin Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-wisconsin-market-679ff76c7852?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Dec 30 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-4f2209b8b027?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Dec 22 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-227d4b3f4884?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Dec 22 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-b44fc00ebb27?utm_source=github&utm_medium=new-grad-sales-list) | Neenah, WI |  | Dec 16 |
@@ -25,7 +26,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-3b2c521afadd?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-68fecc849839?utm_source=github&utm_medium=new-grad-sales-list) | Green Bay and 1 more place | $100,000/yr | Nov 17 |
 | UFP Industries | [Sales Trainee - Milwaukee](https://salesjobs.now/jobs/sales-trainee-milwaukee-6ebc8f09bb74?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Nov 11 |
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Wisconsin Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-wisconsin-market-b5297d2b501f?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Nov 9 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Twin Cities)](https://salesjobs.now/jobs/2027-management-sales-training-program-twin-cities-d0db19184863?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Burnsville, MN and 12 more places |  | Nov 7 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Minnesota)](https://salesjobs.now/jobs/2027-management-sales-training-program-minnesota-77b14cdc1557?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Duluth, MN and 18 more places |  | Nov 7 |
 | Uline | [Business Development Program](https://salesjobs.now/jobs/business-development-program-ea4aa4ed071e?utm_source=github&utm_medium=new-grad-sales-list)<br>College graduates with business-related degrees · 52 weeks · Help with moving | Kenosha, WI |  | Nov 5 |

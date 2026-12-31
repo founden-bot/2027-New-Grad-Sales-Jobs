@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Florida (2027)"
-description: "70 open new grad sales jobs and training programs in Florida, at Sherwin-Williams, Kemper, Mutual of Omaha Mortgage and others. Updated every day."
+description: "69 open new grad sales jobs and training programs in Florida, at Sherwin-Williams, Kemper, Mutual of Omaha Mortgage and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Florida (2027)
 
-**70 open at 20 companies, newest first. Updated Dec 31, 2026.**
+**69 open at 19 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Florida on SalesJobs.Now](https://salesjobs.now/florida-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -17,9 +17,9 @@ Every job here was still on its company's own careers page at our last reading, 
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-222e6c63a445?utm_source=github&utm_medium=new-grad-sales-list) | Ft Myers, FL | $20/hr | Dec 28 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Palm Beach Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-palm-beach-market-57702b4fa2f5?utm_source=github&utm_medium=new-grad-sales-list) | Palm Beach, FL |  | Dec 28 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-8e43bee67f45?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree by program start · No visa sponsorship | Melbourne, FL | $53,000/yr | Dec 21 |
-| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-0429f3ac6219?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree by program start · No visa sponsorship | Jupiter, FL and 2 more places | $55,100/yr | Dec 21 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-28a9f52545d4?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree by program start · No visa sponsorship | Lake Worth, FL and 2 more places | $55,100/yr | Dec 21 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-76f5f362150f?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree by program start · No visa sponsorship | Port Saint Lucie, FL | $53,000/yr | Dec 21 |
+| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-0429f3ac6219?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree by program start · No visa sponsorship | Jupiter, FL and 2 more places | $55,100/yr | Dec 21 |
 | Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-3c8df47673e0?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders by program start · No visa sponsorship | Tallahassee, FL |  | Dec 18 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-e35788c692e7?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree by program start · No visa sponsorship | Cape Coral, FL |  | Dec 17 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-e7e4a277e507?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree by program start · No visa sponsorship | Jacksonville, FL | $53,000/yr | Dec 17 |
@@ -55,7 +55,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Daikin Applied | [Ignite Sales Development Program - Orlando, FL - July 2027](https://salesjobs.now/jobs/ignite-sales-development-program-orlando-fl-july-2027-e9a06b434ae0?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July · No visa sponsorship | Orlando, FL | $34/hr | Nov 11 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-d498d0270d58?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree by program start · No visa sponsorship | Lakeland, FL |  | Nov 10 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-3ab3f809060e?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree by program start · No visa sponsorship | Gainesville, FL and 2 more places | $53,000/yr | Nov 10 |
-| Enterprise Mobility | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-9248e59b88fe?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Florida | $52,500/yr | Nov 10 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-fe057a8fe37c?utm_source=github&utm_medium=new-grad-sales-list) | Davenport, FL | $68,200–$87,100/yr | Nov 9 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-e1a0190041cb?utm_source=github&utm_medium=new-grad-sales-list) | Daytona Beach, FL | $25.00/hr | Nov 7 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-1d1ec6389d9d?utm_source=github&utm_medium=new-grad-sales-list) | Sarasota, FL | $25.00/hr | Nov 7 |
@@ -78,8 +77,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-4cffc7e34f46?utm_source=github&utm_medium=new-grad-sales-list) | Tampa, FL |  | Sep 16 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-984f5267785b?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-446ea9c8a7e6?utm_source=github&utm_medium=new-grad-sales-list) | Jacksonville, FL |  | Sep 15 |
+| BBI Logistics | [Account Executive-- May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list)<br>May 2027 graduates | Tampa, FL | up to $107,000/yr | Sep 10 |
 | Sherwin-Williams | [2026 Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/2026-management-sales-training-program-floorcovering-a444b391f8a6?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Tampa, FL and 8 more places |  | Aug 26 |
-| BBI Logistics | [Account Executive-- May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-a1b55567b906?utm_source=github&utm_medium=new-grad-sales-list)<br>May 2027 graduates | Tampa, FL | up to $107,000/yr | Aug 24 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-947b4c28cd87?utm_source=github&utm_medium=new-grad-sales-list) | Tallahassee, FL | $20.50/hr | Aug 18 |
 | Wesco | [2027 Sales & Operations Development Program (Begins June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-begins-june-2027-b57389e688e9?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June, 52 weeks | Pittsburgh, PA and 24 more places | $24.04–$26.45/hr | Jul 20 |
 | Graybar | [Sales Trainee – Comm Data](https://salesjobs.now/jobs/sales-trainee-comm-data-1d8bf1f03222?utm_source=github&utm_medium=new-grad-sales-list) | Miami, FL | $25.48/hr | Jun 1 |

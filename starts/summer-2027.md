@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs, Summer 2027"
-description: "39 open new grad sales jobs and training programs whose title names Summer 2027, at Daikin Applied, Rexel, RR Donnelley and others. Updated every day."
+description: "38 open new grad sales jobs and training programs whose title names Summer 2027, at Daikin Applied, Rexel, RR Donnelley and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs, Summer 2027
 
-**39 open at 11 companies, newest first. Updated Dec 31, 2026.**
+**38 open at 11 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. Only jobs whose title names this season are here. Many postings leave it out of the title.
 
@@ -31,13 +31,12 @@ Every job here was still on its company's own careers page at our last reading, 
 | Daikin Applied | [Ignite Sales Development Program - Orlando, FL - July 2027](https://salesjobs.now/jobs/ignite-sales-development-program-orlando-fl-july-2027-e9a06b434ae0?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July · No visa sponsorship | Orlando, FL | $34/hr | Nov 11 |
 | Daikin Applied | [Ignite Sales Development Program - Las Vegas, NV - July 2027](https://salesjobs.now/jobs/ignite-sales-development-program-las-vegas-nv-july-2027-f8b1e145d0b7?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July · No visa sponsorship | Las Vegas, NV | $34/hr | Nov 11 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-556ce4cedfc9?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July | Cleveland, OH | $50,000–$60,000/yr | Nov 9 |
-| Datadog | [Sales Development Representative - Summer 2027 Graduates (Denver)](https://salesjobs.now/jobs/sales-development-representative-summer-2027-graduates-denver-15f19a981e1c?utm_source=github&utm_medium=new-grad-sales-list)<br>Summer 2027 graduates | Denver, CO | $50,000/yr | Nov 5 |
 | Rexel | [2027 Sales & Operations Development Program (Starting June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-starting-june-2027-f3919fce6c93?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June · GPA 3.0 or higher | Fall River, MA | $28–$30/hr | Nov 4 |
 | Rexel | [2027 Sales & Operations Development Program (Starting June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-starting-june-2027-9f673c17d588?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June · GPA 3.0 or higher | Fall River, MA | $28–$30/hr | Nov 4 |
 | Rexel | [2027 Sales & Operations Development Program (Starting June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-starting-june-2027-4e7deedd4307?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June · GPA 3.0 or higher | Fall River, MA | $28–$30/hr | Nov 4 |
 | Daikin Applied | [Ignite Sales Development Program - Portland, OR - July 2027](https://salesjobs.now/jobs/ignite-sales-development-program-portland-or-july-2027-6b275e06ebf6?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July · No visa sponsorship | Portland, OR | $34/hr | Nov 3 |
-| RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-e20e1a91598e?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July | Cincinnati, OH | $50,000–$60,000/yr | Nov 2 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-3f0fe04f0d2e?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July |  | $50,000–$60,000/yr | Nov 2 |
+| RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-e20e1a91598e?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July | Cincinnati, OH | $50,000–$60,000/yr | Nov 2 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-bb7e0e561a0c?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July | Laguna Hills, CA | $50,000–$60,000/yr | Nov 1 |
 | Rexel | [2027 Sales & Operations Development Program (Starting June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-starting-june-2027-b09dc311a3a6?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June · GPA 3.0 or higher | Tacoma, WA | $28–$30/hr | Oct 31 |
 | Johnson Controls | [BEST Technical Sales Trainee - Equipment - Greenville, SC](https://salesjobs.now/jobs/best-technical-sales-trainee-equipment-greenville-sc-f08c1c58f019?utm_source=github&utm_medium=new-grad-sales-list)<br>Engineering graduates, December 2026 or May/June 2027 · June to November · US citizens and permanent residents only · Lodging provided during Florida training | Greenville, SC | $85,000/yr | Oct 31 |

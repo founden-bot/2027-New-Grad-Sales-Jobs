@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in New Jersey (2027)"
-description: "22 open new grad sales jobs and training programs in New Jersey, at Bank of America, 3 Day Blinds, Enterprise Mobility and others. Updated every day."
+description: "19 open new grad sales jobs and training programs in New Jersey, at Bank of America, 3 Day Blinds, Sherwin-Williams and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in New Jersey (2027)
 
-**22 open at 8 companies, newest first. Updated Dec 31, 2026.**
+**19 open at 7 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [New Jersey on SalesJobs.Now](https://salesjobs.now/new-jersey-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -25,9 +25,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-bef68bd5245b?utm_source=github&utm_medium=new-grad-sales-list) | Princeton, NJ | $68,200–$87,100/yr | Nov 24 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ceb1e4c4812a?utm_source=github&utm_medium=new-grad-sales-list) | Newark, NJ | $100,000/yr | Nov 17 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-0de16987949a?utm_source=github&utm_medium=new-grad-sales-list) | Carlstadt, NJ | $20.35–$30.53/hr | Nov 13 |
-| Enterprise Mobility | [Sales Management Trainee - South Jersey (Philly Metro)](https://salesjobs.now/jobs/sales-management-trainee-south-jersey-philly-metro-38da6729f38f?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | New Jersey | $57,530/yr OTE | Nov 10 |
-| Enterprise Mobility | [Sales Management Trainee - Central NJ (Princeton)](https://salesjobs.now/jobs/sales-management-trainee-central-nj-princeton-723a787bad92?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | New Jersey | $57,530/yr OTE | Nov 10 |
-| Enterprise Mobility | [Sales Management Trainee - Atlantic & Cape May Counties, NJ (Egg Harbor Township)](https://salesjobs.now/jobs/sales-management-trainee-atlantic-cape-may-counties-nj-egg-harbor-township-c33d7b94b3fb?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | New Jersey | $57,530/yr OTE | Nov 10 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Northern New Jersey Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-northern-new-jersey-market-5ed1c9890a7a?utm_source=github&utm_medium=new-grad-sales-list) | Paramus, NJ | $80,000–$90,000/yr | Nov 6 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Morristown Short Hills Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-morristown-short-hills-89dfffd9d378?utm_source=github&utm_medium=new-grad-sales-list) | Florham Park, NJ | $80,000–$90,000/yr | Nov 6 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Bridgewater & Associates Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-bridgewater-associates-feefe483a4bd?utm_source=github&utm_medium=new-grad-sales-list) | Bridgewater, NJ | $80,000–$90,000/yr | Nov 6 |

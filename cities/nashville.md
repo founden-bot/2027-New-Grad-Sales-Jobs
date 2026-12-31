@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Nashville (2027)"
-description: "9 open new grad sales jobs and training programs in and around Nashville, at Bank of America, Cintas, Drees Homes and others. Updated every day."
+description: "8 open new grad sales jobs and training programs in and around Nashville, at Bank of America, Cintas, Mutual of Omaha Mortgage and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Nashville (2027)
 
-**9 open at 9 companies, newest first. Updated Dec 31, 2026.**
+**8 open at 8 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Nashville on SalesJobs.Now](https://salesjobs.now/nashville-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -14,7 +14,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Volunteer State. Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-volunteer-state-market-7363703ce8b2?utm_source=github&utm_medium=new-grad-sales-list) | Brentwood, TN |  | Dec 29 |
-| Drees Homes | [New Home Sales Trainee](https://salesjobs.now/jobs/new-home-sales-trainee-da5ccfd3b2cc?utm_source=github&utm_medium=new-grad-sales-list) | Brentwood, TN |  | Dec 12 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-57c1121d48f9?utm_source=github&utm_medium=new-grad-sales-list) | Nashville, TN | $100,000/yr | Nov 17 |
 | Cintas | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-81feca116f57?utm_source=github&utm_medium=new-grad-sales-list) | Nashville, TN |  | Nov 7 |
 | Sherwin-Williams | [2027 Management & Sales Training Program- Nashville](https://salesjobs.now/jobs/2027-management-sales-training-program-nashville-120bf4964b22?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Nashville, TN and 4 more places | $53,000/yr | Nov 3 |

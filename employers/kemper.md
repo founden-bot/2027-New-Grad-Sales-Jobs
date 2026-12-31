@@ -65,12 +65,12 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-4c6a32323e34?utm_source=github&utm_medium=new-grad-sales-list) | Selma, AL |  | Nov 7 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-8201d865a7e6?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Nov 7 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-573c5408e189?utm_source=github&utm_medium=new-grad-sales-list) | McAllen, TX |  | Nov 7 |
-| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-c2b96c973e4e?utm_source=github&utm_medium=new-grad-sales-list) | Richmond, VA |  | Nov 7 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-a24f2d8d661f?utm_source=github&utm_medium=new-grad-sales-list) | St. Matthews, SC |  | Nov 7 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-c2b96c973e4e?utm_source=github&utm_medium=new-grad-sales-list) | Richmond, VA |  | Nov 7 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-32bc216f4f0a?utm_source=github&utm_medium=new-grad-sales-list) | Canton, OH |  | Oct 30 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-82a6e95d1b70?utm_source=github&utm_medium=new-grad-sales-list) | Petal, MS |  | Oct 30 |
-| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-48d69e537383?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, OH |  | Oct 30 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-282c5c2201b5?utm_source=github&utm_medium=new-grad-sales-list) | Rogersville, AL |  | Oct 30 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-48d69e537383?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, OH |  | Oct 30 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-7d3ddcf4f6bc?utm_source=github&utm_medium=new-grad-sales-list) | Lorain, OH |  | Oct 30 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-0619527ae0d4?utm_source=github&utm_medium=new-grad-sales-list) | Palestine, TX |  | Oct 28 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-9e43ba699d1c?utm_source=github&utm_medium=new-grad-sales-list) | Union, NC |  | Oct 23 |
@@ -84,22 +84,22 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-3390c486005d?utm_source=github&utm_medium=new-grad-sales-list) | Dayton, OH |  | Oct 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-83cbc6aad278?utm_source=github&utm_medium=new-grad-sales-list) | Fairfield, OH |  | Oct 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-127c047c1752?utm_source=github&utm_medium=new-grad-sales-list) | Sharonville, OH |  | Oct 14 |
-| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-c1836d22e69e?utm_source=github&utm_medium=new-grad-sales-list) | Hattiesburg, MS |  | Oct 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-3d97bfc766ab?utm_source=github&utm_medium=new-grad-sales-list) | West Chester, OH |  | Oct 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-b16a4bbc090b?utm_source=github&utm_medium=new-grad-sales-list) | Natchitoches, LA |  | Oct 14 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-c1836d22e69e?utm_source=github&utm_medium=new-grad-sales-list) | Hattiesburg, MS |  | Oct 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-fcc29f043cbd?utm_source=github&utm_medium=new-grad-sales-list) | Newberry, SC |  | Oct 13 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-e4e5e5a84d4f?utm_source=github&utm_medium=new-grad-sales-list) | Batesville, MS |  | Oct 13 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-3e98192d1a21?utm_source=github&utm_medium=new-grad-sales-list) | Cincinnati, OH |  | Oct 13 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-94583469f706?utm_source=github&utm_medium=new-grad-sales-list) | Franklinton, LA |  | Oct 12 |
-| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-4b6f99f51409?utm_source=github&utm_medium=new-grad-sales-list) | Upstate, SC |  | Oct 12 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-11e3ed705155?utm_source=github&utm_medium=new-grad-sales-list) | Greensburg, LA |  | Oct 12 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-4b6f99f51409?utm_source=github&utm_medium=new-grad-sales-list) | Upstate, SC |  | Oct 12 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-6bcfb06dd698?utm_source=github&utm_medium=new-grad-sales-list) | Amite City, LA |  | Oct 12 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-0b05e8138634?utm_source=github&utm_medium=new-grad-sales-list) | Hearne, TX |  | Oct 12 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-7261de176483?utm_source=github&utm_medium=new-grad-sales-list) | Bogalusa, LA |  | Oct 12 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-c5611a20b071?utm_source=github&utm_medium=new-grad-sales-list) | Clinton, SC |  | Oct 12 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-d97f2e25a718?utm_source=github&utm_medium=new-grad-sales-list) | Greer, SC |  | Oct 12 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-d9a9d6c2d817?utm_source=github&utm_medium=new-grad-sales-list) | Greenville, SC |  | Oct 12 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-de677090d62e?utm_source=github&utm_medium=new-grad-sales-list) | Memphis, TN |  | Oct 12 |
-| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-0b05e8138634?utm_source=github&utm_medium=new-grad-sales-list) | Hearne, TX |  | Oct 12 |
-| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-7261de176483?utm_source=github&utm_medium=new-grad-sales-list) | Bogalusa, LA |  | Oct 12 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-0d76722dafc4?utm_source=github&utm_medium=new-grad-sales-list) | Texarkana, TX |  | Oct 9 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-41b076d27366?utm_source=github&utm_medium=new-grad-sales-list) | Jasper, AL |  | Oct 9 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-61340884c56f?utm_source=github&utm_medium=new-grad-sales-list) | Sikeston, MO |  | Oct 9 |
@@ -119,9 +119,9 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-a9906edb2ac8?utm_source=github&utm_medium=new-grad-sales-list) | Charleston, SC |  | Sep 25 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-f47e360ebf4f?utm_source=github&utm_medium=new-grad-sales-list) | Panama City, FL |  | Sep 22 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-7093d117c40c?utm_source=github&utm_medium=new-grad-sales-list) | Crestview, FL |  | Sep 22 |
-| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-654b5782bf26?utm_source=github&utm_medium=new-grad-sales-list) | Tallahassee, FL |  | Sep 21 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-925250b5d016?utm_source=github&utm_medium=new-grad-sales-list) | Albany, GA |  | Sep 21 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-fb45fd7b095f?utm_source=github&utm_medium=new-grad-sales-list) | Flint, MI |  | Sep 21 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-654b5782bf26?utm_source=github&utm_medium=new-grad-sales-list) | Tallahassee, FL |  | Sep 21 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-8d3dea4d03c5?utm_source=github&utm_medium=new-grad-sales-list) | Valdosta, GA |  | Sep 21 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-09c974eb214a?utm_source=github&utm_medium=new-grad-sales-list) | Pensacola, FL |  | Sep 21 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-cb52957429b0?utm_source=github&utm_medium=new-grad-sales-list) | Pinson, AL |  | Sep 18 |
@@ -132,26 +132,26 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kemper | [Insurance Agent Trainee- Houston North](https://salesjobs.now/jobs/insurance-agent-trainee-houston-north-9cb453d02d6d?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee - Chicago North](https://salesjobs.now/jobs/insurance-agent-trainee-chicago-north-f269e1edd50d?utm_source=github&utm_medium=new-grad-sales-list) | Chicago, IL |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-984f5267785b?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL |  | Sep 15 |
-| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-b1057ea97323?utm_source=github&utm_medium=new-grad-sales-list) | Stockton, CA |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-91cef0b585e4?utm_source=github&utm_medium=new-grad-sales-list) | Roanoke, VA |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-94bc1cbd44ff?utm_source=github&utm_medium=new-grad-sales-list) | Mesquite, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-f08e58cd2fb7?utm_source=github&utm_medium=new-grad-sales-list) | Tifton, GA |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-f8a92c448f36?utm_source=github&utm_medium=new-grad-sales-list) | Gretna, LA |  | Sep 15 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-b1057ea97323?utm_source=github&utm_medium=new-grad-sales-list) | Stockton, CA |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-8183884fcc07?utm_source=github&utm_medium=new-grad-sales-list) | Akron, OH |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-81f21711d64f?utm_source=github&utm_medium=new-grad-sales-list) | Hammond, LA |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-ca6768e3c6f0?utm_source=github&utm_medium=new-grad-sales-list) | Columbus, OH |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-cbdd5e2a7696?utm_source=github&utm_medium=new-grad-sales-list) | San Antonio, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-cd10d4ca8469?utm_source=github&utm_medium=new-grad-sales-list) | New Orleans, LA |  | Sep 15 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-2a31d30b1475?utm_source=github&utm_medium=new-grad-sales-list) | Beaumont, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-2f76e2bc6a4c?utm_source=github&utm_medium=new-grad-sales-list) | Metairie, LA |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-303a6450d962?utm_source=github&utm_medium=new-grad-sales-list) | Tyler, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-446ea9c8a7e6?utm_source=github&utm_medium=new-grad-sales-list) | Jacksonville, FL |  | Sep 15 |
-| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-2a31d30b1475?utm_source=github&utm_medium=new-grad-sales-list) | Beaumont, TX |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-6f4e167da638?utm_source=github&utm_medium=new-grad-sales-list) | Sacramento, CA |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-70bc5b878a7d?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-e978696fb7b9?utm_source=github&utm_medium=new-grad-sales-list) | Farmville, VA |  | Sep 15 |
-| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-da3e2ce1331c?utm_source=github&utm_medium=new-grad-sales-list) | Eunice, LA |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-348bd5501c26?utm_source=github&utm_medium=new-grad-sales-list) | San Francisco, CA |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-a854e0a00ac0?utm_source=github&utm_medium=new-grad-sales-list) | Natchez, MS |  | Sep 15 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-da3e2ce1331c?utm_source=github&utm_medium=new-grad-sales-list) | Eunice, LA |  | Sep 15 |
 | Kemper | [Bilingual Insurance Agent Trainee](https://salesjobs.now/jobs/bilingual-insurance-agent-trainee-8ebc6687b224?utm_source=github&utm_medium=new-grad-sales-list) | Cincinnati, OH |  | Sep 15 |
 | Kemper | [Insurance Agent Trainee-Houston West](https://salesjobs.now/jobs/insurance-agent-trainee-houston-west-a1d089519641?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Sep 14 |
 | Kemper | [Insurance Agent Trainee - Chicago South](https://salesjobs.now/jobs/insurance-agent-trainee-chicago-south-1cf5fdfff708?utm_source=github&utm_medium=new-grad-sales-list) | East Chicago, IN |  | Sep 14 |
@@ -163,7 +163,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-5f53c14e17bf?utm_source=github&utm_medium=new-grad-sales-list) | Baltimore, MD |  | Sep 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-67d2476eb927?utm_source=github&utm_medium=new-grad-sales-list) | Lancaster, SC |  | Sep 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-6e80ff7acb16?utm_source=github&utm_medium=new-grad-sales-list) | Fort Wayne, IN |  | Sep 14 |
-| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-dc0b72e93d62?utm_source=github&utm_medium=new-grad-sales-list) | Alexandria, LA |  | Sep 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-a05eee7bf666?utm_source=github&utm_medium=new-grad-sales-list) | Silver Spring, MD |  | Sep 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-a66788d18fb5?utm_source=github&utm_medium=new-grad-sales-list) | Salisbury, MD |  | Sep 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-a7c058b24195?utm_source=github&utm_medium=new-grad-sales-list) | Columbia, SC |  | Sep 14 |
+| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-dc0b72e93d62?utm_source=github&utm_medium=new-grad-sales-list) | Alexandria, LA |  | Sep 14 |

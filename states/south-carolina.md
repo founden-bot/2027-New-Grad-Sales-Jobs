@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in South Carolina (2027)"
-description: "39 open new grad sales jobs and training programs in South Carolina, at Kemper, Sherwin-Williams, Penske Truck Leasing and others. Updated every day."
+description: "37 open new grad sales jobs and training programs in South Carolina, at Kemper, Sherwin-Williams, Penske Truck Leasing and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in South Carolina (2027)
 
-**39 open at 15 companies, newest first. Updated Dec 31, 2026.**
+**37 open at 13 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [South Carolina on SalesJobs.Now](https://salesjobs.now/south-carolina-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -27,9 +27,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-661b03db29d3?utm_source=github&utm_medium=new-grad-sales-list) | Beaufort, SC | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-377c42dce5a7?utm_source=github&utm_medium=new-grad-sales-list) | Myrtle Beach, SC | $100,000/yr | Nov 17 |
 | Mills Auto Group | [Automotive Sales/Management Trainee](https://salesjobs.now/jobs/automotive-sales-management-trainee-5bc3b315d3f9?utm_source=github&utm_medium=new-grad-sales-list) | Fort Mill, SC |  | Nov 17 |
-| Builders FirstSource | [Sales Trainee - Pawleys Island, SC](https://salesjobs.now/jobs/sales-trainee-pawleys-island-sc-819f1f345352?utm_source=github&utm_medium=new-grad-sales-list) | Pawleys Island, SC |  | Nov 12 |
 | LPL Financial | [New Grad January 2027 - Business Development Associate](https://salesjobs.now/jobs/new-grad-january-2027-business-development-associate-66f03a2491fa?utm_source=github&utm_medium=new-grad-sales-list)<br>New graduates, January 2027 · No visa sponsorship | Fort Mill, SC |  | Nov 10 |
-| Enterprise Mobility | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-386330be7ae5?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship · Money for moving | South Carolina | $52,000/yr | Nov 10 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Southeast Coastal Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-southeast-coastal-market-cad802bf70f4?utm_source=github&utm_medium=new-grad-sales-list) | Mount Pleasant, SC |  | Nov 9 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-a24f2d8d661f?utm_source=github&utm_medium=new-grad-sales-list) | St. Matthews, SC |  | Nov 7 |
 | Johnson Controls | [BEST Technical Sales Trainee - Equipment - Greenville, SC](https://salesjobs.now/jobs/best-technical-sales-trainee-equipment-greenville-sc-f08c1c58f019?utm_source=github&utm_medium=new-grad-sales-list)<br>Engineering graduates, December 2026 or May/June 2027 · June to November · US citizens and permanent residents only · Lodging provided during Florida training | Greenville, SC | $85,000/yr | Oct 31 |

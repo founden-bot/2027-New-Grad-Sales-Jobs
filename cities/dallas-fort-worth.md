@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Dallas-Fort Worth (2027)"
-description: "27 open new grad sales jobs and training programs in and around Dallas-Fort Worth, at Red Bull, Bank of America, Kemper and others. Updated every day."
+description: "26 open new grad sales jobs and training programs in and around Dallas-Fort Worth, at Red Bull, Bank of America, Kemper and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Dallas-Fort Worth (2027)
 
-**27 open at 18 companies, newest first. Updated Dec 31, 2026.**
+**26 open at 17 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Dallas-Fort Worth on SalesJobs.Now](https://salesjobs.now/dallas-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -20,7 +20,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Redox | [Graduate Level Sales Representative (Chemicals) - Dallas, Texas](https://salesjobs.now/jobs/graduate-level-sales-representative-chemicals-dallas-texas-a2d26cf8bdbd?utm_source=github&utm_medium=new-grad-sales-list)<br>Science or business graduates, or service experience | Plano, TX | $46,000–$60,000/yr | Dec 11 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - Dallas Fort Worth, TX](https://salesjobs.now/jobs/2027-management-sales-training-program-dallas-fort-worth-tx-f8ed6c21a0e4?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Irving, TX and 14 more places |  | Dec 8 |
 | Kemper | [Insurance Agent Trainee - Dallas South](https://salesjobs.now/jobs/insurance-agent-trainee-dallas-south-b15bc7010f60?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 8 |
-| Drees Homes | [New Home Sales Trainee](https://salesjobs.now/jobs/new-home-sales-trainee-8f280d607bd9?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 7 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-2d6f7e169a38?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Dec 4 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-88a98d2e333a?utm_source=github&utm_medium=new-grad-sales-list) | Fort Worth, TX |  | Nov 23 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-83b83bbe3c75?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Nov 23 |

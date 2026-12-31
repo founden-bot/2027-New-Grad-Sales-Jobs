@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Minneapolis (2027)"
-description: "15 open new grad sales jobs and training programs in and around Minneapolis, at UnitedHealth Group, Red Bull, Sherwin-Williams and others. Updated every day."
+description: "14 open new grad sales jobs and training programs in and around Minneapolis, at UnitedHealth Group, Red Bull, Sherwin-Williams and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Minneapolis (2027)
 
-**15 open at 11 companies, newest first. Updated Dec 31, 2026.**
+**14 open at 10 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Minneapolis on SalesJobs.Now](https://salesjobs.now/minneapolis-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -19,7 +19,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-4027900dd460?utm_source=github&utm_medium=new-grad-sales-list) | Eagan, MN | $25/hr | Dec 8 |
 | Sherwin-Williams | [Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/management-sales-training-program-floorcovering-931291882428?utm_source=github&utm_medium=new-grad-sales-list)<br>8 weeks · No visa sponsorship | Minneapolis, MN |  | Dec 4 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-a6080ae0993a?utm_source=github&utm_medium=new-grad-sales-list) | Minneapolis, MN | $100,000/yr | Nov 17 |
-| Dayton Freight | [Sales Management Trainee](https://salesjobs.now/jobs/sales-management-trainee-c1bcda21ad6f?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates and graduating seniors · 24 weeks | Roseville, MN |  | Nov 10 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Twin Cities)](https://salesjobs.now/jobs/2027-management-sales-training-program-twin-cities-d0db19184863?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Burnsville, MN and 12 more places |  | Nov 7 |
 | CarMax | [Sales Consultant Trainee PART TIME](https://salesjobs.now/jobs/sales-consultant-trainee-part-time-1b10fb43cc91?utm_source=github&utm_medium=new-grad-sales-list) | Brooklyn Park, MN | $15.98–$20/hr | Nov 7 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-5864c0fed119?utm_source=github&utm_medium=new-grad-sales-list)<br>Students graduating in May 2027 · Money for moving | Minneapolis, MN | $24.03/hr | Oct 27 |

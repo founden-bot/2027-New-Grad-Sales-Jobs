@@ -1,11 +1,11 @@
 ---
 title: "Johnson Controls: new grad sales jobs and training programs (2027)"
-description: "19 open new grad sales jobs and training programs at Johnson Controls. Updated every day."
+description: "18 open new grad sales jobs and training programs at Johnson Controls. Updated every day."
 ---
 
 # Johnson Controls: new grad sales jobs and training programs (2027)
 
-**19 open, newest first. Updated Dec 31, 2026.**
+**18 open, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Johnson Controls on SalesJobs.Now](https://salesjobs.now/platforms/johnson-controls?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -15,7 +15,6 @@ Every job here was still on its company's own careers page at our last reading, 
 |---|---|---|---|---|
 | Johnson Controls | [BEST Technical Sales Trainee - Fire - Atlanta, GA](https://salesjobs.now/jobs/best-technical-sales-trainee-fire-atlanta-ga-c39549ab0999?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating December 2026 or May/June 2027 · US citizens and permanent residents only | Roswell, GA | $89,800/yr | Dec 21 |
 | Johnson Controls | [BEST Technical Sales Trainee - HVAC Controls](https://salesjobs.now/jobs/best-technical-sales-trainee-hvac-controls-7a81b9f4a29c?utm_source=github&utm_medium=new-grad-sales-list)<br>Engineering graduates, December 2026 or May/June 2027 · US citizens and permanent residents only | Tempe, AZ | $98,600/yr | Dec 18 |
-| Johnson Controls | [BEST Technical Sales Trainee -Fire - Salt Lake City, UT](https://salesjobs.now/jobs/best-technical-sales-trainee-fire-salt-lake-city-ut-0720e6a173b4?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating December 2026 · US citizens and permanent residents only | West Valley City, UT | $89,800/yr | Dec 11 |
 | Johnson Controls | [BEST Technical Sales Trainee - HVAC Controls- Huntington Beach, CA](https://salesjobs.now/jobs/best-technical-sales-trainee-hvac-controls-huntington-beach-ca-eb535abe0608?utm_source=github&utm_medium=new-grad-sales-list)<br>Engineering grads, December 2026 to June 2027 · US citizens and permanent residents only | Huntington Beach, CA | $103,000/yr | Dec 10 |
 | Johnson Controls | [BEST Technical Sales Trainee - HVAC Controls- Colorado Springs, CO](https://salesjobs.now/jobs/best-technical-sales-trainee-hvac-controls-colorado-springs-co-c78eaca0b378?utm_source=github&utm_medium=new-grad-sales-list)<br>Engineering graduates, December 2026 or May/June 2027 · US citizens and permanent residents only | Colorado Springs, CO | $98,600/yr | Dec 10 |
 | Johnson Controls | [BEST Technical Sales Trainee - HVAC Controls - Reno, NV](https://salesjobs.now/jobs/best-technical-sales-trainee-hvac-controls-reno-nv-9a4149d48afc?utm_source=github&utm_medium=new-grad-sales-list)<br>Engineering grads, December 2026 or May/June 2027 · US citizens and permanent residents only | Reno, NV | $98,600/yr | Dec 9 |

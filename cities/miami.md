@@ -13,8 +13,8 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-0429f3ac6219?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree by program start · No visa sponsorship | Jupiter, FL and 2 more places | $55,100/yr | Dec 21 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-28a9f52545d4?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree by program start · No visa sponsorship | Lake Worth, FL and 2 more places | $55,100/yr | Dec 21 |
+| Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-0429f3ac6219?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree by program start · No visa sponsorship | Jupiter, FL and 2 more places | $55,100/yr | Dec 21 |
 | Trane Technologies | [Technical Sales Associate Development Program - Services](https://salesjobs.now/jobs/technical-sales-associate-development-program-services-457b48902194?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates · No visa sponsorship · Lodging and relocation during training | Miramar, FL | $73,000/yr OTE | Dec 14 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-47ce1344ae2b?utm_source=github&utm_medium=new-grad-sales-list) | Fort Lauderdale, FL |  | Dec 9 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Florida Tropics Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-florida-tropics-market-6d2c6deed969?utm_source=github&utm_medium=new-grad-sales-list) | Fort Lauderdale, FL |  | Dec 1 |

@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Atlanta (2027)"
-description: "17 open new grad sales jobs and training programs in and around Atlanta, at 3 Day Blinds, Bank of America, Actalent and others. Updated every day."
+description: "16 open new grad sales jobs and training programs in and around Atlanta, at 3 Day Blinds, Bank of America, CarMax and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Atlanta (2027)
 
-**17 open at 13 companies, newest first. Updated Dec 31, 2026.**
+**16 open at 12 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Atlanta on SalesJobs.Now](https://salesjobs.now/atlanta-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -16,7 +16,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Hewlett Packard Enterprise | [Customer Technical Solution Consultant Graduate](https://salesjobs.now/jobs/customer-technical-solution-consultant-graduate-759c116fc895?utm_source=github&utm_medium=new-grad-sales-list) | Alpharetta, GA | $53,600–$107,400/yr | Nov 15 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Greater Atlanta Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-greater-atlanta-market-395ceff7470e?utm_source=github&utm_medium=new-grad-sales-list) | Alpharetta, GA |  | Nov 10 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Atlanta Buckhead & Assoc. Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-atlanta-buckhead-assoc-7833bde6dbc9?utm_source=github&utm_medium=new-grad-sales-list) | Atlanta, GA |  | Nov 10 |
-| Actalent | [Sales Development Representative Trainee](https://salesjobs.now/jobs/sales-development-representative-trainee-2f173b2274d4?utm_source=github&utm_medium=new-grad-sales-list) | Atlanta, GA | $45,000/yr | Nov 9 |
 | Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-a412f41b5654?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders by program start · No visa sponsorship | Atlanta, GA and 10 more places |  | Nov 7 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-aec626977dea?utm_source=github&utm_medium=new-grad-sales-list) | Atlanta, GA |  | Nov 7 |
 | CarMax | [Sales Consultant Trainee Full-Time](https://salesjobs.now/jobs/sales-consultant-trainee-full-time-f669010b290c?utm_source=github&utm_medium=new-grad-sales-list) | Stockbridge, GA | $7.75–$20/hr | Nov 7 |

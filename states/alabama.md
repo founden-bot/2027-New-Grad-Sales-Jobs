@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Alabama (2027)"
-description: "22 open new grad sales jobs and training programs in Alabama, at Kemper, Penske Truck Leasing, Sherwin-Williams and others. Updated every day."
+description: "21 open new grad sales jobs and training programs in Alabama, at Kemper, Penske Truck Leasing, Sherwin-Williams and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Alabama (2027)
 
-**22 open at 8 companies, newest first. Updated Dec 31, 2026.**
+**21 open at 7 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Alabama on SalesJobs.Now](https://salesjobs.now/alabama-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -14,7 +14,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-638af26051a3?utm_source=github&utm_medium=new-grad-sales-list) | Huntsville, AL |  | Dec 16 |
-| 84 Lumber | [Entry-Level Sales Trainee](https://salesjobs.now/jobs/entry-level-sales-trainee-40d02f9c7d0d?utm_source=github&utm_medium=new-grad-sales-list) | Northport, AL | $46,000–$48,000/yr | Dec 15 |
 | Sherwin-Williams | [2027 Management & Sales Training Program](https://salesjobs.now/jobs/2027-management-sales-training-program-260b4d42db14?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders by program start · No visa sponsorship | Auburn, AL and 2 more places |  | Dec 10 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-d3be261841dc?utm_source=github&utm_medium=new-grad-sales-list) | Mobile, AL | $25.00/hr | Nov 30 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-d46baccd2090?utm_source=github&utm_medium=new-grad-sales-list) | Cullman, AL |  | Nov 25 |

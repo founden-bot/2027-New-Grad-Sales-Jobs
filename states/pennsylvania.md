@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Pennsylvania (2027)"
-description: "55 open new grad sales jobs and training programs in Pennsylvania, at Enterprise Mobility, Penske Truck Leasing, Red Bull and others. Updated every day."
+description: "41 open new grad sales jobs and training programs in Pennsylvania, at Penske Truck Leasing, Red Bull, Sherwin-Williams and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Pennsylvania (2027)
 
-**55 open at 17 companies, newest first. Updated Dec 31, 2026.**
+**41 open at 15 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Pennsylvania on SalesJobs.Now](https://salesjobs.now/pennsylvania-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -22,15 +22,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-a6fb4cedac75?utm_source=github&utm_medium=new-grad-sales-list) | Zelienople, PA | $25/hr | Dec 8 |
 | Daikin Applied | [Ignite Sales Development Program - Pittsburgh, PA - July 2027](https://salesjobs.now/jobs/ignite-sales-development-program-pittsburgh-pa-july-2027-078ed3137354?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July · No visa sponsorship | Pittsburgh, PA | $34/hr | Dec 8 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-6998a1f94e37?utm_source=github&utm_medium=new-grad-sales-list) | Harrisburg, PA |  | Dec 2 |
-| East Penn Manufacturing | [Sales Development Program (Entry Level)](https://salesjobs.now/jobs/sales-development-program-entry-level-7f96ff5257bb?utm_source=github&utm_medium=new-grad-sales-list) | Lyon Station, PA | $58,500/yr | Dec 2 |
 | Johnson Controls | [BEST Technical Sales Trainee - Fire - Allentown, PA](https://salesjobs.now/jobs/best-technical-sales-trainee-fire-allentown-pa-74990de4da58?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's graduates finishing December 2026 · US citizens and permanent residents only | Allentown, PA | $89,800/yr | Dec 1 |
-| Enterprise Mobility | [Sales Management Trainee - Williamsport](https://salesjobs.now/jobs/sales-management-trainee-williamsport-d3f0d8efed41?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduates or students one semester from graduating · No visa sponsorship | Pennsylvania | $52,000/yr | Dec 1 |
-| Enterprise Mobility | [Sales Management Trainee - Stroudsburg](https://salesjobs.now/jobs/sales-management-trainee-stroudsburg-54d553d21cf7?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's graduates or students one semester away · No visa sponsorship | Pennsylvania | $52,000/yr | Dec 1 |
-| Enterprise Mobility | [Sales Management Trainee - Shamokin Dam/Selinsgrove](https://salesjobs.now/jobs/sales-management-trainee-shamokin-dam-selinsgrove-2ad4b7d699ba?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduates or those one semester from graduating · No visa sponsorship | Pennsylvania | $50,745/yr | Dec 1 |
-| Enterprise Mobility | [Sales Management Trainee - Pocono Summit](https://salesjobs.now/jobs/sales-management-trainee-pocono-summit-02ebe09bea6c?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduates, or within one semester of graduating · No visa sponsorship | Pennsylvania | $52,000/yr | Dec 1 |
-| Enterprise Mobility | [Sales Management Trainee - Northeast Pennsylvania](https://salesjobs.now/jobs/sales-management-trainee-northeast-pennsylvania-a253bce45a04?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduates or students in their final semester · No visa sponsorship | Pennsylvania | $52,000/yr | Dec 1 |
-| Enterprise Mobility | [Sales Management Trainee - Lehigh Valley](https://salesjobs.now/jobs/sales-management-trainee-lehigh-valley-255c1ab4363e?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's graduates or those one semester away · No visa sponsorship | Pennsylvania | $52,000/yr | Dec 1 |
-| Enterprise Mobility | [Sales Management Trainee - Bloomsburg](https://salesjobs.now/jobs/sales-management-trainee-bloomsburg-285ddf3decf3?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's graduates or final-semester students · No visa sponsorship | Pennsylvania | $50,745/yr | Dec 1 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Philadelphia Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-philadelphia-market-491744e98d50?utm_source=github&utm_medium=new-grad-sales-list) | Wayne, PA |  | Dec 1 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-e1d2e4a6498d?utm_source=github&utm_medium=new-grad-sales-list) | York, PA | $68,200–$87,100/yr | Dec 1 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-ffca6bfda413?utm_source=github&utm_medium=new-grad-sales-list) | Altoona, PA |  | Nov 30 |
@@ -48,12 +40,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ba7f582069d8?utm_source=github&utm_medium=new-grad-sales-list) | Erie, PA | $100,000/yr | Nov 17 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-536c768198d1?utm_source=github&utm_medium=new-grad-sales-list) | Scranton, PA |  | Nov 13 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-7bceb3cd3766?utm_source=github&utm_medium=new-grad-sales-list) | Bensalem Township, PA |  | Nov 11 |
-| Enterprise Mobility | [Sales Management Trainee - West Chester / Chester County, PA](https://salesjobs.now/jobs/sales-management-trainee-west-chester-chester-county-pa-aa5586406234?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Pennsylvania | $57,530/yr OTE | Nov 10 |
-| Enterprise Mobility | [Sales Management Trainee - Valley Forge / Paoli](https://salesjobs.now/jobs/sales-management-trainee-valley-forge-paoli-57f3486620bd?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Pennsylvania | $57,530/yr OTE | Nov 10 |
-| Enterprise Mobility | [Sales Management Trainee - Philadelphia](https://salesjobs.now/jobs/sales-management-trainee-philadelphia-bdbc765858ad?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Pennsylvania | $57,530/yr OTE | Nov 10 |
-| Enterprise Mobility | [Sales Management Trainee - North Penn / Lansdale, PA](https://salesjobs.now/jobs/sales-management-trainee-north-penn-lansdale-pa-9c4eb21685f2?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Pennsylvania | $57,530/yr OTE | Nov 10 |
-| Enterprise Mobility | [Sales Management Trainee - Main Line / Bala Cynwyd](https://salesjobs.now/jobs/sales-management-trainee-main-line-bala-cynwyd-4366c8875491?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Pennsylvania | $57,530/yr OTE | Nov 10 |
-| Enterprise Mobility | [Sales Management Trainee - Delaware County / Philadelphia, PA](https://salesjobs.now/jobs/sales-management-trainee-delaware-county-philadelphia-pa-a69198fc718e?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Pennsylvania | $57,530/yr OTE | Nov 10 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-445d3bc67673?utm_source=github&utm_medium=new-grad-sales-list) | Philadelphia, PA |  | Nov 7 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Western Pennsylvania Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-western-pennsylvania-744c4c5e9388?utm_source=github&utm_medium=new-grad-sales-list) | Pittsburgh, PA |  | Nov 6 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Eastern Pennsylvania Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-eastern-pennsylvania-25829c7d2438?utm_source=github&utm_medium=new-grad-sales-list) | Allentown, PA |  | Nov 6 |

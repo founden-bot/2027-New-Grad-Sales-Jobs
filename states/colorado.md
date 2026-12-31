@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Colorado (2027)"
-description: "22 open new grad sales jobs and training programs in Colorado, at Red Bull, Sherwin-Williams, Bank of America and others. Updated every day."
+description: "21 open new grad sales jobs and training programs in Colorado, at Red Bull, Sherwin-Williams, Bank of America and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Colorado (2027)
 
-**22 open at 14 companies, newest first. Updated Dec 31, 2026.**
+**21 open at 13 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Colorado on SalesJobs.Now](https://salesjobs.now/colorado-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -25,7 +25,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Mountain Plains Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-mountain-plains-market-d498dc881839?utm_source=github&utm_medium=new-grad-sales-list) | Boulder, CO | $80,000–$90,000/yr | Nov 9 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Greater Denver Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-greater-denver-market-c1bca8238f6c?utm_source=github&utm_medium=new-grad-sales-list) | Greenwood Village, CO | $80,000–$90,000/yr | Nov 9 |
 | CarMax | [Sales Consultant Trainee- Full Time](https://salesjobs.now/jobs/sales-consultant-trainee-full-time-451f00aad7b0?utm_source=github&utm_medium=new-grad-sales-list) | Littleton, CO | $20/hr | Nov 7 |
-| Datadog | [Sales Development Representative - Summer 2027 Graduates (Denver)](https://salesjobs.now/jobs/sales-development-representative-summer-2027-graduates-denver-15f19a981e1c?utm_source=github&utm_medium=new-grad-sales-list)<br>Summer 2027 graduates | Denver, CO | $50,000/yr | Nov 5 |
 | SunSource | [Technical Sales Development Program](https://salesjobs.now/jobs/technical-sales-development-program-0730ae31aced?utm_source=github&utm_medium=new-grad-sales-list)<br>Help with moving, where applicable | Denver, CO | $58,000–$65,000/yr | Oct 19 |
 | UnitedHealth Group | [Sales Development Program - Denver, CO](https://salesjobs.now/jobs/sales-development-program-denver-co-9096aaa4550a?utm_source=github&utm_medium=new-grad-sales-list)<br>Final-year students or graduates within 24 months · No visa sponsorship | Englewood, CO | $16–$24/hr | Sep 24 |
 | Johnson Controls | [BEST Technical Sales Trainee - Fire - Denver, CO](https://salesjobs.now/jobs/best-technical-sales-trainee-fire-denver-co-96b05043b336?utm_source=github&utm_medium=new-grad-sales-list)<br>Graduating December 2026 · US citizens and permanent residents only | Denver, CO | $91,000/yr | Sep 18 |

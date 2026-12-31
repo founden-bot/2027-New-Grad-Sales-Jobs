@@ -13,11 +13,11 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Wisconsin Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-wisconsin-market-679ff76c7852?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Dec 30 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-4f2209b8b027?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Dec 22 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-227d4b3f4884?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Dec 22 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-3b2c521afadd?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI | $100,000/yr | Nov 17 |
 | UFP Industries | [Sales Trainee - Milwaukee](https://salesjobs.now/jobs/sales-trainee-milwaukee-6ebc8f09bb74?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Nov 11 |
-| Bank of America | [Merrill Advisor Development Program - Financial Advisor: Wisconsin Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-wisconsin-market-b5297d2b501f?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Nov 9 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c512b441ae6c?utm_source=github&utm_medium=new-grad-sales-list) | Milwaukee, WI |  | Nov 3 |
 | Hydrite | [Technical Sales Development Program (May 2027)](https://salesjobs.now/jobs/technical-sales-development-program-may-2027-7969dcd30ffc?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates and professionals · Starts May · Moving help after the program | Brookfield, WI |  | Oct 26 |
 | Hydrite | [Technical Sales Development Program (Jan 2027)](https://salesjobs.now/jobs/technical-sales-development-program-jan-2027-f675c30cb82f?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates and professionals with bachelor's degrees · Starts January · Moving help after the program | Brookfield, WI |  | Oct 19 |
