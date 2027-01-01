@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Chicago (2027)"
-description: "24 open new grad sales jobs and training programs in and around Chicago, at Red Bull, Sherwin-Williams, Bank of America and others. Updated every day."
+description: "27 open new grad sales jobs and training programs in and around Chicago, at Red Bull, Sherwin-Williams, Bank of America and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Chicago (2027)
 
-**24 open at 12 companies, newest first. Updated Jan 1, 2027.**
+**27 open at 12 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Chicago on SalesJobs.Now](https://salesjobs.now/chicago-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,9 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-20313523826d?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL |  | Dec 31 |
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-0eda2bfd87ff?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL |  | Dec 31 |
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-78c5a7f361a4?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL |  | Dec 31 |
 | HCSC | [Early Careers New Grad - Sales/Account Associate (Chicago, Downers Grove)](https://salesjobs.now/jobs/early-careers-new-grad-sales-account-associate-chicago-downers-grove-3f3698413c0a?utm_source=github&utm_medium=new-grad-sales-list) | Chicago, IL | $40,500–$72,500/yr | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-aa00dcc4803d?utm_source=github&utm_medium=new-grad-sales-list) | Arlington Heights, IL |  | Dec 28 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-e45feb5a2c15?utm_source=github&utm_medium=new-grad-sales-list) | Elk Grove Village, IL | $25/hr | Dec 21 |
@@ -20,7 +23,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-8ada14b98090?utm_source=github&utm_medium=new-grad-sales-list) | Arlington Heights, IL |  | Dec 11 |
 | Salesforce | [Sales Development Representative, Nonprofit (Early Career)](https://salesjobs.now/jobs/sales-development-representative-nonprofit-early-career-826dbb93d1ff?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts February 1 · No visa sponsorship | Chicago, IL | $56,850–$76,125/yr | Dec 9 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-75fe1d9d6fd4?utm_source=github&utm_medium=new-grad-sales-list) | Arlington Heights, IL |  | Dec 1 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-72e75790a5be?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL | $27/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-72e75790a5be?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL | $27/hr | Nov 25 |
 | Salesforce | [Business Development Associate, Early Career](https://salesjobs.now/jobs/business-development-associate-early-career-4353178bc800?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts February 1 · No visa sponsorship | Chicago, IL | $69,500/yr | Nov 20 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-2be40ed37a6e?utm_source=github&utm_medium=new-grad-sales-list) | Arlington Heights, IL |  | Nov 18 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-dae2c0e9b1e5?utm_source=github&utm_medium=new-grad-sales-list) | Arlington Heights, IL |  | Nov 17 |

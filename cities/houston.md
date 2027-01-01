@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Houston (2027)"
-description: "27 open new grad sales jobs and training programs in and around Houston, at Kemper, Bank of America, CarMax and others. Updated every day."
+description: "26 open new grad sales jobs and training programs in and around Houston, at Kemper, Bank of America, CarMax and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Houston (2027)
 
-**27 open at 19 companies, newest first. Updated Jan 1, 2027.**
+**26 open at 18 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Houston on SalesJobs.Now](https://salesjobs.now/houston-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -24,7 +24,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Sherwin-Williams | [2027 Management & Sales Training Program - Texas Coast](https://salesjobs.now/jobs/2027-management-sales-training-program-texas-coast-8ecdceca60f6?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Beaumont, TX and 15 more places |  | Nov 12 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - Houston](https://salesjobs.now/jobs/2027-management-sales-training-program-houston-d58252c32cbe?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Houston, TX and 19 more places |  | Nov 12 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Houston Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-houston-market-613a70fe094d?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 12 |
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-7825ddfeecc9?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 11 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Houston Galleria Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-houston-galleria-market-8314cb80e354?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 11 |
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-f7acf90c4c7f?utm_source=github&utm_medium=new-grad-sales-list) | Katy, TX | $7.75–$20/hr | Nov 7 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-14ee896b17cb?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts February | Houston, TX | $50,000–$60,000/yr | Nov 6 |

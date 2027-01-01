@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Texas (2027)"
-description: "100 open new grad sales jobs and training programs in Texas, at Kemper, Sherwin-Williams, Red Bull and others. Updated every day."
+description: "99 open new grad sales jobs and training programs in Texas, at Kemper, Sherwin-Williams, Red Bull and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Texas (2027)
 
-**100 open at 34 companies, newest first. Updated Jan 1, 2027.**
+**99 open at 34 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Texas on SalesJobs.Now](https://salesjobs.now/texas-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -60,7 +60,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Sherwin-Williams | [2027 Management & Sales Training Program - Texas Coast](https://salesjobs.now/jobs/2027-management-sales-training-program-texas-coast-8ecdceca60f6?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Beaumont, TX and 15 more places |  | Nov 12 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - Houston](https://salesjobs.now/jobs/2027-management-sales-training-program-houston-d58252c32cbe?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Houston, TX and 19 more places |  | Nov 12 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Houston Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-houston-market-613a70fe094d?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 12 |
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-7825ddfeecc9?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 11 |
 | Lennar | [New Home Sales Consultant Trainee](https://salesjobs.now/jobs/new-home-sales-consultant-trainee-6ed5c9a6f115?utm_source=github&utm_medium=new-grad-sales-list) | Dallas, TX |  | Nov 11 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Houston Galleria Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-houston-galleria-market-8314cb80e354?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 11 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-9351ee1f9180?utm_source=github&utm_medium=new-grad-sales-list) | Nacogdoches, TX |  | Nov 10 |

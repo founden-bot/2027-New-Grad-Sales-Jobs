@@ -1,11 +1,11 @@
 ---
 title: "Kemper: new grad sales jobs and training programs (2027)"
-description: "154 open new grad sales jobs and training programs at Kemper. Updated every day."
+description: "153 open new grad sales jobs and training programs at Kemper. Updated every day."
 ---
 
 # Kemper: new grad sales jobs and training programs (2027)
 
-**154 open, newest first. Updated Jan 1, 2027.**
+**153 open, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Kemper on SalesJobs.Now](https://salesjobs.now/platforms/kemper?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -124,7 +124,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-654b5782bf26?utm_source=github&utm_medium=new-grad-sales-list) | Tallahassee, FL |  | Sep 21 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-8d3dea4d03c5?utm_source=github&utm_medium=new-grad-sales-list) | Valdosta, GA |  | Sep 21 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-09c974eb214a?utm_source=github&utm_medium=new-grad-sales-list) | Pensacola, FL |  | Sep 21 |
-| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-cb52957429b0?utm_source=github&utm_medium=new-grad-sales-list) | Pinson, AL |  | Sep 18 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-9af2264ca1ac?utm_source=github&utm_medium=new-grad-sales-list) | Avon Park, FL |  | Sep 16 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-4cffc7e34f46?utm_source=github&utm_medium=new-grad-sales-list) | Tampa, FL |  | Sep 16 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-d05a6a13a528?utm_source=github&utm_medium=new-grad-sales-list) | Russellville, AL |  | Sep 16 |

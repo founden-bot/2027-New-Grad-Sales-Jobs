@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Miami (2027)"
-description: "19 open new grad sales jobs and training programs in and around Miami, at Sherwin-Williams, CarMax, Bank of America and others. Updated every day."
+description: "20 open new grad sales jobs and training programs in and around Miami, at Sherwin-Williams, CarMax, Bank of America and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Miami (2027)
 
-**19 open at 11 companies, newest first. Updated Jan 1, 2027.**
+**20 open at 12 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Miami on SalesJobs.Now](https://salesjobs.now/miami-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Raymond James | [AMP Financial Advisor Trainee (Boca Raton, FL)](https://salesjobs.now/jobs/amp-financial-advisor-trainee-boca-raton-fl-9920f270cff0?utm_source=github&utm_medium=new-grad-sales-list) | Boca Raton, FL |  | Dec 31 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-28a9f52545d4?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree by program start · No visa sponsorship | Lake Worth, FL and 2 more places | $55,100/yr | Dec 21 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-0429f3ac6219?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree by program start · No visa sponsorship | Jupiter, FL and 2 more places | $55,100/yr | Dec 21 |
 | Trane Technologies | [Technical Sales Associate Development Program - Services](https://salesjobs.now/jobs/technical-sales-associate-development-program-services-457b48902194?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates · No visa sponsorship · Lodging and relocation during training | Miramar, FL | $73,000/yr OTE | Dec 14 |

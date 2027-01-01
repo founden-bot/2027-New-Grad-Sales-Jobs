@@ -1,11 +1,11 @@
 ---
 title: "Logistics sales jobs for new graduates and training programs (2027)"
-description: "122 open logistics sales jobs for new graduates and training programs, at Penske Truck Leasing, Ryder, Shamrock Trading Corporation and others. Updated every day."
+description: "120 open logistics sales jobs for new graduates and training programs, at Penske Truck Leasing, Ryder, Shamrock Trading Corporation and others. Updated every day."
 ---
 
 # Logistics sales jobs for new graduates and training programs (2027)
 
-**122 open at 7 companies, newest first. Updated Jan 1, 2027.**
+**120 open at 7 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,10 +13,10 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-ca27efa17102?utm_source=github&utm_medium=new-grad-sales-list) | Florence, SC |  | Dec 30 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-24ad025f5de9?utm_source=github&utm_medium=new-grad-sales-list) | Pensacola, FL | $25.00/hr | Dec 30 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-5132b7215d80?utm_source=github&utm_medium=new-grad-sales-list) | Greensboro, NC |  | Dec 30 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-d8ecccad05f7?utm_source=github&utm_medium=new-grad-sales-list) | Fayetteville, NC |  | Dec 30 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-ca27efa17102?utm_source=github&utm_medium=new-grad-sales-list) | Florence, SC |  | Dec 30 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-b82747abbb4b?utm_source=github&utm_medium=new-grad-sales-list) | Channahon, IL | $25/hr | Dec 29 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-49ebae2ddded?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders | Franklin Park, IL | $25/hr | Dec 28 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-b3345b984827?utm_source=github&utm_medium=new-grad-sales-list) | Fontana, CA | $26.80/hr | Dec 28 |
@@ -92,7 +92,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-fb355fbd79f4?utm_source=github&utm_medium=new-grad-sales-list) | Frederick, MD | $25.00/hr | Nov 16 |
 | Ryder | [Rental Sales Trainee](https://salesjobs.now/jobs/rental-sales-trainee-499bb372cc99?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders | Richmond, VA | $55,000/yr | Nov 11 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-edf2f157aa1b?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $25/hr | Nov 11 |
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-7825ddfeecc9?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Nov 11 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-11124bfc1e03?utm_source=github&utm_medium=new-grad-sales-list) | Gulfport, MS |  | Nov 9 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-52305517df9a?utm_source=github&utm_medium=new-grad-sales-list) | Dothan, AL | $25.00/hr | Nov 7 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-a92041f3ce68?utm_source=github&utm_medium=new-grad-sales-list) | Valdosta, GA | $25.00/hr | Nov 7 |
@@ -108,7 +107,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Uline | [Business Development Program](https://salesjobs.now/jobs/business-development-program-ea4aa4ed071e?utm_source=github&utm_medium=new-grad-sales-list)<br>College graduates with business-related degrees · 52 weeks · Help with moving | Kenosha, WI |  | Nov 5 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-75938a970baf?utm_source=github&utm_medium=new-grad-sales-list) | South Boston, MA |  | Nov 5 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-379d211ac78f?utm_source=github&utm_medium=new-grad-sales-list) | Cedar Rapids, IA |  | Nov 5 |
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-a82894c59fdb?utm_source=github&utm_medium=new-grad-sales-list) | Plymouth, MI | $25/hr | Nov 5 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-0fd60e9d706e?utm_source=github&utm_medium=new-grad-sales-list) | Londonderry, NH |  | Nov 5 |
 | Shamrock Trading Corporation | [Carrier Sales Representative - December 2026 Graduates](https://salesjobs.now/jobs/carrier-sales-representative-december-2026-graduates-8ebe44356b84?utm_source=github&utm_medium=new-grad-sales-list)<br>December 2026 graduates | Charlotte, NC |  | Nov 3 |
 | Shamrock Trading Corporation | [Carrier Sales Representative - December 2026 Graduates](https://salesjobs.now/jobs/carrier-sales-representative-december-2026-graduates-d5ce7fd9127a?utm_source=github&utm_medium=new-grad-sales-list)<br>December 2026 graduates | Illinois |  | Nov 3 |

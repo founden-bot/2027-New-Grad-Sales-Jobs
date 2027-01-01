@@ -1,11 +1,11 @@
 ---
 title: "CPG sales jobs for new graduates and training programs (2027)"
-description: "103 open CPG sales jobs for new graduates and training programs, at Red Bull, US Foods, Coca-Cola Consolidated and others. Updated every day."
+description: "107 open CPG sales jobs for new graduates and training programs, at Red Bull, US Foods, Coca-Cola Consolidated and others. Updated every day."
 ---
 
 # CPG sales jobs for new graduates and training programs (2027)
 
-**103 open at 7 companies, newest first. Updated Jan 1, 2027.**
+**107 open at 7 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,7 +13,12 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-20313523826d?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL |  | Dec 31 |
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-0eda2bfd87ff?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL |  | Dec 31 |
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6002a28c06a4?utm_source=github&utm_medium=new-grad-sales-list) | Cocoa Beach, FL |  | Dec 31 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d8261dfb9abe?utm_source=github&utm_medium=new-grad-sales-list) | Salt Lake City, UT |  | Dec 31 |
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-78c5a7f361a4?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL |  | Dec 31 |
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-a0c090cfd851?utm_source=github&utm_medium=new-grad-sales-list) | Killington, VT |  | Dec 31 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-00dd0db372fd?utm_source=github&utm_medium=new-grad-sales-list) | Fort Worth, TX |  | Dec 30 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-3bf58e118183?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO |  | Dec 30 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6f5cb2eb2fd8?utm_source=github&utm_medium=new-grad-sales-list) | Sierra Vista, AZ |  | Dec 30 |
@@ -58,8 +63,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Sysco | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-494a12963564?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Greco, IL | $48,600–$81,000/yr | Dec 10 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-2d3718636701?utm_source=github&utm_medium=new-grad-sales-list) | Dover, NH |  | Dec 10 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-492536a32e6d?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO |  | Dec 9 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-04d0fdce4987?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Dec 9 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-1bbbb7307059?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO |  | Dec 9 |
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-04d0fdce4987?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Dec 9 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6226805c4ef1?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO |  | Dec 9 |
 | Coca-Cola Consolidated | [Trainee Route Sales](https://salesjobs.now/jobs/trainee-route-sales-454fecf9595b?utm_source=github&utm_medium=new-grad-sales-list) | Hagerstown, MD |  | Dec 9 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6a8e80a1ccdf?utm_source=github&utm_medium=new-grad-sales-list) | Tulsa, OK |  | Dec 8 |
@@ -111,7 +116,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-0779bd06352d?utm_source=github&utm_medium=new-grad-sales-list) | Altoona, PA |  | Oct 13 |
 | Sysco | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-18f918e7f9ca?utm_source=github&utm_medium=new-grad-sales-list) | Greco, MO |  | Sep 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-4368b7fa760c?utm_source=github&utm_medium=new-grad-sales-list) | Salt Lake City, UT |  | Sep 16 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-b81d05bbb56e?utm_source=github&utm_medium=new-grad-sales-list) | Wallingford, CT |  | Sep 9 |
 | Mondelēz International | [Sales Leadership Development Associate (24-month Rotational Program)](https://salesjobs.now/jobs/sales-leadership-development-associate-24-month-rotational-program-b745a2dd89cb?utm_source=github&utm_medium=new-grad-sales-list)<br>Seniors graduating December 2026 to June 2027 · No visa sponsorship · Moving help if you qualify | East Hanover, NJ | $69,000/yr | Sep 1 |
 | Whirlpool Corporation | [Real Whirled Sales Development Program - March 2027](https://salesjobs.now/jobs/real-whirled-sales-development-program-march-2027-bd0274a8ed56?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts March · No visa sponsorship · GPA 2.8 or higher · Free housing during training | Benton Harbor, MI |  | Aug 24 |
 | Whirlpool Corporation | [Real Whirled Sales Development Program - October 2027](https://salesjobs.now/jobs/real-whirled-sales-development-program-october-2027-a88ca1162567?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts October · No visa sponsorship · GPA 2.8 or higher · Free training housing, relocation support | Benton Harbor, MI |  | Aug 21 |

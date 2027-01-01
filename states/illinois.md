@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Illinois (2027)"
-description: "46 open new grad sales jobs and training programs in Illinois, at Sherwin-Williams, Red Bull, JX Enterprises and others. Updated every day."
+description: "49 open new grad sales jobs and training programs in Illinois, at Red Bull, Sherwin-Williams, JX Enterprises and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Illinois (2027)
 
-**46 open at 20 companies, newest first. Updated Jan 1, 2027.**
+**49 open at 20 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Illinois on SalesJobs.Now](https://salesjobs.now/illinois-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,9 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-20313523826d?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL |  | Dec 31 |
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-0eda2bfd87ff?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL |  | Dec 31 |
+| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-78c5a7f361a4?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL |  | Dec 31 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-b82747abbb4b?utm_source=github&utm_medium=new-grad-sales-list) | Channahon, IL | $25/hr | Dec 29 |
 | HCSC | [Early Careers New Grad - Sales/Account Associate (Chicago, Downers Grove)](https://salesjobs.now/jobs/early-careers-new-grad-sales-account-associate-chicago-downers-grove-3f3698413c0a?utm_source=github&utm_medium=new-grad-sales-list) | Chicago, IL | $40,500–$72,500/yr | Dec 29 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-aa00dcc4803d?utm_source=github&utm_medium=new-grad-sales-list) | Arlington Heights, IL |  | Dec 28 |
@@ -23,11 +26,11 @@ Every job here was still on its company's own careers page at our last reading, 
 | Sysco | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-494a12963564?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Greco, IL | $48,600–$81,000/yr | Dec 10 |
 | Salesforce | [Sales Development Representative, Nonprofit (Early Career)](https://salesjobs.now/jobs/sales-development-representative-nonprofit-early-career-826dbb93d1ff?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts February 1 · No visa sponsorship | Chicago, IL | $56,850–$76,125/yr | Dec 9 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-75fe1d9d6fd4?utm_source=github&utm_medium=new-grad-sales-list) | Arlington Heights, IL |  | Dec 1 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-5537a41ef38b?utm_source=github&utm_medium=new-grad-sales-list) | Rockford, IL | $25/hr | Nov 26 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-97810ca974b1?utm_source=github&utm_medium=new-grad-sales-list) | Wadsworth, IL | $25/hr | Nov 26 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-10211cd6a0e9?utm_source=github&utm_medium=new-grad-sales-list) | Bloomington, IL | $25/hr | Nov 26 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-72e75790a5be?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL | $27/hr | Nov 26 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-87949c11a6d0?utm_source=github&utm_medium=new-grad-sales-list) | Elmhurst, IL | $27/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-5537a41ef38b?utm_source=github&utm_medium=new-grad-sales-list) | Rockford, IL | $25/hr | Nov 25 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-72e75790a5be?utm_source=github&utm_medium=new-grad-sales-list) | Bolingbrook, IL | $27/hr | Nov 25 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-87949c11a6d0?utm_source=github&utm_medium=new-grad-sales-list) | Elmhurst, IL | $27/hr | Nov 25 |
 | Salesforce | [Business Development Associate, Early Career](https://salesjobs.now/jobs/business-development-associate-early-career-4353178bc800?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts February 1 · No visa sponsorship | Chicago, IL | $69,500/yr | Nov 20 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-1cbcc11b2549?utm_source=github&utm_medium=new-grad-sales-list) | Rockford, IL | $25/hr | Nov 20 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-2be40ed37a6e?utm_source=github&utm_medium=new-grad-sales-list) | Arlington Heights, IL |  | Nov 18 |

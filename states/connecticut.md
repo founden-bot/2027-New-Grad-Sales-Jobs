@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Connecticut (2027)"
-description: "15 open new grad sales jobs and training programs in Connecticut, at Red Bull, Sherwin-Williams, Bank of America and others. Updated every day."
+description: "14 open new grad sales jobs and training programs in Connecticut, at Sherwin-Williams, Bank of America, Mutual of Omaha Mortgage and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Connecticut (2027)
 
-**15 open at 8 companies, newest first. Updated Jan 1, 2027.**
+**14 open at 8 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Connecticut on SalesJobs.Now](https://salesjobs.now/connecticut-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -25,6 +25,5 @@ Every job here was still on its company's own careers page at our last reading, 
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Central Shoreline Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-central-shoreline-market-515ad7b84dea?utm_source=github&utm_medium=new-grad-sales-list) | Hartford, CT | $80,000–$90,000/yr | Nov 6 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-b5f1395fefb2?utm_source=github&utm_medium=new-grad-sales-list) | Wallingford, CT |  | Oct 28 |
 | Airgas | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-dff44d3e2bcd?utm_source=github&utm_medium=new-grad-sales-list) | Hartford, CT | $24–$26/hr | Oct 15 |
-| Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-b81d05bbb56e?utm_source=github&utm_medium=new-grad-sales-list) | Wallingford, CT |  | Sep 9 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-1b30b6736abd?utm_source=github&utm_medium=new-grad-sales-list) | Norwalk, CT | $68,200–$87,100/yr | Sep 4 |
 | Trane Technologies | [Technical Sales Associate Development Program - Equipment](https://salesjobs.now/jobs/technical-sales-associate-development-program-equipment-4fdb1ed965aa?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates · No visa sponsorship · Housing and moving paid during training | Rocky Hill, CT | $78,840/yr | Aug 31 |

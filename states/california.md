@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in California (2027)"
-description: "78 open new grad sales jobs and training programs in California, at Bank of America, Mutual of Omaha Mortgage, Penske Truck Leasing and others. Updated every day."
+description: "80 open new grad sales jobs and training programs in California, at Bank of America, Mutual of Omaha Mortgage, Penske Truck Leasing and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in California (2027)
 
-**78 open at 25 companies, newest first. Updated Jan 1, 2027.**
+**80 open at 26 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [California on SalesJobs.Now](https://salesjobs.now/california-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -30,6 +30,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Sherwin-Williams | [2027 Management & Sales Training Program - Los Angeles District](https://salesjobs.now/jobs/2027-management-sales-training-program-los-angeles-district-715d947837bc?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Los Angeles, CA and 15 more places |  | Dec 7 |
 | Raymond James | [Financial Advisor Trainee (San Diego, CA)](https://salesjobs.now/jobs/financial-advisor-trainee-san-diego-ca-953f2d6f6030?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $35,152–$75,000/yr | Dec 7 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-1dc4428a7410?utm_source=github&utm_medium=new-grad-sales-list) | Santa Ana, CA | $57,824/yr | Dec 7 |
+| Farmers Insurance District 40 | [Insurance Sales Trainee](https://salesjobs.now/jobs/insurance-sales-trainee-8ce4c560c45e?utm_source=github&utm_medium=new-grad-sales-list) | John Kim Agency, CA | $80,000–$100,000/yr | Dec 3 |
 | Analog Devices | [Graduate Rotational Development Program – Field Sales Engineer](https://salesjobs.now/jobs/graduate-rotational-development-program-field-sales-engineer-166cf5a7347c?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $87,188–$119,906/yr | Dec 3 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Sacramento)](https://salesjobs.now/jobs/2027-management-sales-training-program-sacramento-a27366a9f0d8?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Sacramento, CA and 4 more places |  | Dec 2 |
 | Allied Roofing Partners | [Roofing Outside Sales Trainee](https://salesjobs.now/jobs/roofing-outside-sales-trainee-2f7fa47b0b31?utm_source=github&utm_medium=new-grad-sales-list) | Santa Rosa, CA |  | Nov 23 |
@@ -37,13 +38,14 @@ Every job here was still on its company's own careers page at our last reading, 
 | Sherwin-Williams | [2027 Management & Sales Training Program (Bay Area)](https://salesjobs.now/jobs/2027-management-sales-training-program-bay-area-521ffb35a2b3?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Walnut Creek, CA and 12 more places |  | Nov 17 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-588dbd6437ba?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders | San Leandro, CA | $33.42/hr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-f13e340726a9?utm_source=github&utm_medium=new-grad-sales-list) | South San Francisco, CA | $100,000/yr | Nov 17 |
-| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-0db071b2b23d?utm_source=github&utm_medium=new-grad-sales-list) | San Bernardino, CA | $100,000/yr | Nov 17 |
-| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-b0178570a2f9?utm_source=github&utm_medium=new-grad-sales-list) | Ontario, CA | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-16f6c42b9054?utm_source=github&utm_medium=new-grad-sales-list) | San Jose, CA | $100,000/yr | Nov 17 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-b0178570a2f9?utm_source=github&utm_medium=new-grad-sales-list) | Ontario, CA | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-499772415de1?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-c3bf403590f3?utm_source=github&utm_medium=new-grad-sales-list) | Los Angeles, CA | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-b52efbfbdda8?utm_source=github&utm_medium=new-grad-sales-list) | Riverside, CA | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-fd95198162b0?utm_source=github&utm_medium=new-grad-sales-list) | Palm Springs, CA | $100,000/yr | Nov 17 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-0db071b2b23d?utm_source=github&utm_medium=new-grad-sales-list) | San Bernardino, CA | $100,000/yr | Nov 17 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-6473929392b6?utm_source=github&utm_medium=new-grad-sales-list) | California | $100,000/yr | Nov 17 |
 | Rexel | [2027 Sales & Operations Development Program (Starting June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-starting-june-2027-df703278daf4?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June · GPA 3.0 or higher | Fresno, CA | $28–$30/hr | Nov 16 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: West LA Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-west-la-market-71aa0c96adf6?utm_source=github&utm_medium=new-grad-sales-list) | Los Angeles, CA | $80,000–$90,000/yr | Nov 16 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: San Diego & Associates Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-san-diego-associates-e9f1ddd0ab4e?utm_source=github&utm_medium=new-grad-sales-list) | San Diego, CA | $80,000–$90,000/yr | Nov 16 |

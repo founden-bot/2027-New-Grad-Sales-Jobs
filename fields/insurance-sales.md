@@ -1,6 +1,6 @@
 ---
 title: "Insurance sales jobs for new graduates and training programs (2027)"
-description: "165 open insurance sales jobs for new graduates and training programs, at Kemper, HCSC, Farmers Insurance District 40 and others. Updated every day."
+description: "165 open insurance sales jobs for new graduates and training programs, at Kemper, Farmers Insurance District 40, HCSC and others. Updated every day."
 ---
 
 # Insurance sales jobs for new graduates and training programs (2027)
@@ -42,6 +42,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-683b2b788679?utm_source=github&utm_medium=new-grad-sales-list) | Marshall, TX |  | Dec 3 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-4591d40f3b1a?utm_source=github&utm_medium=new-grad-sales-list) | Jackson, TN |  | Dec 3 |
 | Farmers Insurance District 40 | [Insurance Sales Trainee](https://salesjobs.now/jobs/insurance-sales-trainee-116636416100?utm_source=github&utm_medium=new-grad-sales-list) | Laingsburg, MI | $55,000–$85,000/yr | Dec 3 |
+| Farmers Insurance District 40 | [Insurance Sales Trainee](https://salesjobs.now/jobs/insurance-sales-trainee-8ce4c560c45e?utm_source=github&utm_medium=new-grad-sales-list) | John Kim Agency, CA | $80,000–$100,000/yr | Dec 3 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-15d4da252053?utm_source=github&utm_medium=new-grad-sales-list) | Ripley, TN |  | Dec 2 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-57189d8c4ddc?utm_source=github&utm_medium=new-grad-sales-list) | Shelbyville, TN |  | Dec 2 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-8dc0efdf2b93?utm_source=github&utm_medium=new-grad-sales-list) | Gramercy, LA |  | Dec 2 |
@@ -133,7 +134,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-8d3dea4d03c5?utm_source=github&utm_medium=new-grad-sales-list) | Valdosta, GA |  | Sep 21 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-09c974eb214a?utm_source=github&utm_medium=new-grad-sales-list) | Pensacola, FL |  | Sep 21 |
 | MetLife | [Sales Academy Trainee - Houston](https://salesjobs.now/jobs/sales-academy-trainee-houston-e23b7b8ef8ec?utm_source=github&utm_medium=new-grad-sales-list) | Houston, TX |  | Sep 18 |
-| Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-cb52957429b0?utm_source=github&utm_medium=new-grad-sales-list) | Pinson, AL |  | Sep 18 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-9af2264ca1ac?utm_source=github&utm_medium=new-grad-sales-list) | Avon Park, FL |  | Sep 16 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-4cffc7e34f46?utm_source=github&utm_medium=new-grad-sales-list) | Tampa, FL |  | Sep 16 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-d05a6a13a528?utm_source=github&utm_medium=new-grad-sales-list) | Russellville, AL |  | Sep 16 |
