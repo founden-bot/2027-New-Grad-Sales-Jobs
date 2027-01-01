@@ -5,7 +5,7 @@ description: "New grad sales jobs and training programs whose posting does not r
 
 # New grad sales jobs and training programs for international students (2027)
 
-**224 of the 1,081 open jobs say they sponsor no visa or take only citizens or permanent residents. They are left out here. Updated Dec 31, 2026.**
+**222 of the 1,080 open jobs say they sponsor no visa or take only citizens or permanent residents. They are left out here. Updated Jan 1, 2027.**
 
 The jobs below do not say, so ask before you spend an evening on the application. After graduating on an F-1 visa you can usually work for 12 months on OPT without the company filing anything. Tell the company when that ends, and ask your international office first.
 
@@ -18,6 +18,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-d8261dfb9abe?utm_source=github&utm_medium=new-grad-sales-list) | Salt Lake City, UT |  | Dec 31 |
+| CarMax | [Sales Consultant Trainee - Part Time](https://salesjobs.now/jobs/sales-consultant-trainee-part-time-1fa0cecfc225?utm_source=github&utm_medium=new-grad-sales-list) | Wichita, KS | $7.75–$20/hr | Dec 31 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-00dd0db372fd?utm_source=github&utm_medium=new-grad-sales-list) | Fort Worth, TX |  | Dec 30 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-3bf58e118183?utm_source=github&utm_medium=new-grad-sales-list) | St. Louis, MO |  | Dec 30 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6f5cb2eb2fd8?utm_source=github&utm_medium=new-grad-sales-list) | Sierra Vista, AZ |  | Dec 30 |
@@ -116,7 +117,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | BBI Logistics | [Account Executive - December 2026 Grads](https://salesjobs.now/jobs/account-executive-december-2026-grads-850808ac0711?utm_source=github&utm_medium=new-grad-sales-list)<br>December 2026 graduates | Columbus, OH | up to $137,000/yr | Nov 26 |
 | 3MG Roofing & Solar | [Roofing Sales Trainee](https://salesjobs.now/jobs/roofing-sales-trainee-721f6601e4f3?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL | $34,000/yr | Nov 25 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-50703f049248?utm_source=github&utm_medium=new-grad-sales-list) | Branch SAO San Antonio, TX |  | Nov 24 |
-| CarMax | [Floor Sales Consultant Trainee](https://salesjobs.now/jobs/floor-sales-consultant-trainee-895e9e2d49b7?utm_source=github&utm_medium=new-grad-sales-list) | Hialeah, FL | $20/hr | Nov 24 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-0f5ee4a90ff5?utm_source=github&utm_medium=new-grad-sales-list) | Monroe Township, NJ | $68,200–$87,100/yr | Nov 24 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c835a996a498?utm_source=github&utm_medium=new-grad-sales-list) | South Bend, IN | $19.00–$22.00/hr | Nov 23 |
 | Allied Roofing Partners | [Roofing Outside Sales Trainee](https://salesjobs.now/jobs/roofing-outside-sales-trainee-2f7fa47b0b31?utm_source=github&utm_medium=new-grad-sales-list) | Santa Rosa, CA |  | Nov 23 |
@@ -128,10 +128,10 @@ Every job here was still on its company's own careers page at our last reading, 
 | Sonepar | [STEP Associate (Sales/Operations Rotational Program)- Kansas City, MO](https://salesjobs.now/jobs/step-associate-sales-operations-rotational-program-kansas-city-mo-4f032cdf9764?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June · GPA 3.0 or higher | North Kansas City, MO |  | Nov 17 |
 | Shaw Industries | [Commercial Sales Trainee - Philadelphia, PA](https://salesjobs.now/jobs/commercial-sales-trainee-philadelphia-pa-b78cba7dbfb0?utm_source=github&utm_medium=new-grad-sales-list)<br>10 weeks · Housing options during training | Philadelphia, PA |  | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-0663d4f12cf8?utm_source=github&utm_medium=new-grad-sales-list) | Wilmington, NC | $100,000/yr | Nov 17 |
-| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-1236ed1d1848?utm_source=github&utm_medium=new-grad-sales-list) | French Lick, IN | $100,000/yr | Nov 17 |
-| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-1d74351c4ab5?utm_source=github&utm_medium=new-grad-sales-list) | Chattanooga, TN | $100,000/yr | Nov 17 |
-| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-23eac0381a52?utm_source=github&utm_medium=new-grad-sales-list) | Athens, GA | $100,000/yr | Nov 17 |
-| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-2f9c0276e2be?utm_source=github&utm_medium=new-grad-sales-list) | Savannah, GA | $100,000/yr | Nov 17 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-50ed33bbbda9?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $100,000/yr | Nov 17 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-8c2d4dd6cf06?utm_source=github&utm_medium=new-grad-sales-list) | Montgomery, AL | $100,000/yr | Nov 17 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-8d38eac430d3?utm_source=github&utm_medium=new-grad-sales-list) | Hartford, CT | $100,000/yr | Nov 17 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-bb2412083dd0?utm_source=github&utm_medium=new-grad-sales-list) | Knoxville, TN | $100,000/yr | Nov 17 |
 | Mohawk Industries | [Sales Academy 2027 - Sales Development Program](https://salesjobs.now/jobs/sales-academy-2027-sales-development-program-362752e0c093?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent college graduates · GPA 2.5 or higher · Housing paid for, moving help | Calhoun, GA |  | Nov 17 |
 | Mills Auto Group | [Sales Associate / Finance Trainee](https://salesjobs.now/jobs/sales-associate-finance-trainee-0a61c8373d31?utm_source=github&utm_medium=new-grad-sales-list) | Smithfield, NC |  | Nov 17 |
 | Mills Auto Group | [Automotive Sales/Management Trainee](https://salesjobs.now/jobs/automotive-sales-management-trainee-5bc3b315d3f9?utm_source=github&utm_medium=new-grad-sales-list) | Fort Mill, SC |  | Nov 17 |

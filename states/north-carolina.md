@@ -5,7 +5,7 @@ description: "42 open new grad sales jobs and training programs in North Carolin
 
 # New grad sales jobs and training programs in North Carolina (2027)
 
-**42 open at 21 companies, newest first. Updated Dec 31, 2026.**
+**42 open at 21 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [North Carolina on SalesJobs.Now](https://salesjobs.now/north-carolina-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -31,8 +31,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Raymond James | [Financial Advisor Trainee-Cary, NC](https://salesjobs.now/jobs/financial-advisor-trainee-cary-nc-bb306058e2a9?utm_source=github&utm_medium=new-grad-sales-list) | Cary, NC |  | Dec 8 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-0663d4f12cf8?utm_source=github&utm_medium=new-grad-sales-list) | Wilmington, NC | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-50ed33bbbda9?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $100,000/yr | Nov 17 |
-| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-78b731adbd1e?utm_source=github&utm_medium=new-grad-sales-list) | Durham, NC | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-6789a2088223?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh/Durham/Chapel Hill, NC | $100,000/yr | Nov 17 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-78b731adbd1e?utm_source=github&utm_medium=new-grad-sales-list) | Durham, NC | $100,000/yr | Nov 17 |
 | Mills Auto Group | [Sales Associate / Finance Trainee](https://salesjobs.now/jobs/sales-associate-finance-trainee-0a61c8373d31?utm_source=github&utm_medium=new-grad-sales-list) | Smithfield, NC |  | Nov 17 |
 | Lenovo | [Lenovo Accelerated Sales Rotational Program Associate (LASR) US Full-time](https://salesjobs.now/jobs/lenovo-accelerated-sales-rotational-program-associate-lasr-us-full-time-43b80597306a?utm_source=github&utm_medium=new-grad-sales-list)<br>May 2026 to May 2027 graduates · Starts June · No visa sponsorship · GPA 3.0 or higher | Morrisville, NC |  | Nov 17 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-8201d865a7e6?utm_source=github&utm_medium=new-grad-sales-list) | Raleigh, NC |  | Nov 7 |

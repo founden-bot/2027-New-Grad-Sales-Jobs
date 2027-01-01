@@ -5,7 +5,7 @@ description: "24 open new grad sales jobs and training programs in Minnesota, at
 
 # New grad sales jobs and training programs in Minnesota (2027)
 
-**24 open at 13 companies, newest first. Updated Dec 31, 2026.**
+**24 open at 13 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Minnesota on SalesJobs.Now](https://salesjobs.now/minnesota-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -21,10 +21,10 @@ Every job here was still on its company's own careers page at our last reading, 
 | Sherwin-Williams | [Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/management-sales-training-program-floorcovering-931291882428?utm_source=github&utm_medium=new-grad-sales-list)<br>8 weeks · No visa sponsorship | Minneapolis, MN |  | Dec 4 |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor - Minnesota Market](https://salesjobs.now/jobs/merrill-advisor-development-program-financial-advisor-minnesota-market-c689be8bac33?utm_source=github&utm_medium=new-grad-sales-list) | Wayzata, MN | $80,000–$90,000/yr | Dec 3 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-60606b93f72f?utm_source=github&utm_medium=new-grad-sales-list) | St. Cloud, MN | $100,000/yr | Nov 17 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-732068b00318?utm_source=github&utm_medium=new-grad-sales-list) | Brainerd, MN | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-a6080ae0993a?utm_source=github&utm_medium=new-grad-sales-list) | Minneapolis, MN | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-89be4e1979d1?utm_source=github&utm_medium=new-grad-sales-list) | Alexandria, MN | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-c9b741ee2b0a?utm_source=github&utm_medium=new-grad-sales-list) | Rochester, MN | $100,000/yr | Nov 17 |
-| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-732068b00318?utm_source=github&utm_medium=new-grad-sales-list) | Brainerd, MN | $100,000/yr | Nov 17 |
 | Daikin Applied | [Ignite Sales Development Program - Minnesota - July 2027](https://salesjobs.now/jobs/ignite-sales-development-program-minnesota-july-2027-3655346bfc4a?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July · No visa sponsorship | Duluth, MN | $34/hr | Nov 13 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Twin Cities)](https://salesjobs.now/jobs/2027-management-sales-training-program-twin-cities-d0db19184863?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Burnsville, MN and 12 more places |  | Nov 7 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (North Dakota)](https://salesjobs.now/jobs/2027-management-sales-training-program-north-dakota-db6704b40305?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Fargo, ND and 9 more places |  | Nov 7 |

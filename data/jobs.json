@@ -1,7 +1,7 @@
 {
  "source": "SalesJobs.Now (https://salesjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "jobs": [
   {
    "company": "Red Bull",
@@ -24,6 +24,27 @@
    "season": null,
    "posted": "2026-12-31",
    "url": "https://salesjobs.now/jobs/sales-trainee-d8261dfb9abe?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "CarMax",
+   "title": "Sales Consultant Trainee - Part Time",
+   "places": [
+    "Wichita, KS"
+   ],
+   "states": [
+    "KS"
+   ],
+   "cities": [
+    "Wichita"
+   ],
+   "fields": [
+    "car sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$7.75–$20/hr",
+   "season": null,
+   "posted": "2026-12-31",
+   "url": "https://salesjobs.now/jobs/sales-consultant-trainee-part-time-1fa0cecfc225?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Red Bull",
@@ -4881,28 +4902,6 @@
    "company": "Penske Truck Leasing",
    "title": "Sales and Operations Management Trainee",
    "places": [
-    "Lexington, SC"
-   ],
-   "states": [
-    "SC"
-   ],
-   "cities": [
-    "Columbia"
-   ],
-   "fields": [
-    "logistics sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-08",
-   "url": "https://salesjobs.now/jobs/sales-and-operations-management-trainee-b850154fa83e?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Penske Truck Leasing",
-   "title": "Sales and Operations Management Trainee",
-   "places": [
     "Cleveland, OH"
    ],
    "states": [
@@ -4962,6 +4961,28 @@
    "season": null,
    "posted": "2026-12-08",
    "url": "https://salesjobs.now/jobs/sales-and-operations-management-trainee-15c523cd8903?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Penske Truck Leasing",
+   "title": "Sales and Operations Management Trainee",
+   "places": [
+    "Lexington, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "cities": [
+    "Columbia"
+   ],
+   "fields": [
+    "logistics sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-08",
+   "url": "https://salesjobs.now/jobs/sales-and-operations-management-trainee-b850154fa83e?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Kemper",
@@ -9778,92 +9799,6 @@
    "company": "Mutual of Omaha Mortgage",
    "title": "Sales Training Program – Reverse Mortgage Loan Officer",
    "places": [
-    "French Lick, IN"
-   ],
-   "states": [
-    "IN"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-1236ed1d1848?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Chattanooga, TN"
-   ],
-   "states": [
-    "TN"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-1d74351c4ab5?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Athens, GA"
-   ],
-   "states": [
-    "GA"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-23eac0381a52?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Savannah, GA"
-   ],
-   "states": [
-    "GA"
-   ],
-   "cities": [
-    "Savannah"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-2f9c0276e2be?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
     "Charlotte, NC"
    ],
    "states": [
@@ -9882,94 +9817,6 @@
    "season": null,
    "posted": "2026-11-17",
    "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-50ed33bbbda9?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "St. Cloud, MN"
-   ],
-   "states": [
-    "MN"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-60606b93f72f?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Providence, RI"
-   ],
-   "states": [
-    "RI"
-   ],
-   "cities": [
-    "Providence"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-641d46dd3b90?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Beaufort, SC"
-   ],
-   "states": [
-    "SC"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-661b03db29d3?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "San Antonio, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "cities": [
-    "San Antonio"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-79071dbcae60?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Mutual of Omaha Mortgage",
@@ -10042,92 +9889,6 @@
    "company": "Mutual of Omaha Mortgage",
    "title": "Sales Training Program – Reverse Mortgage Loan Officer",
    "places": [
-    "Evansville, IN"
-   ],
-   "states": [
-    "IN"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ccacfa5f19d5?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Frederick, MD"
-   ],
-   "states": [
-    "MD"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ce3dcef99675?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Wichita, KS"
-   ],
-   "states": [
-    "KS"
-   ],
-   "cities": [
-    "Wichita"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-e874e782dca3?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "New Haven, CT"
-   ],
-   "states": [
-    "CT"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ede6f26d50a0?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
     "South San Francisco, CA"
    ],
    "states": [
@@ -10146,569 +9907,6 @@
    "season": null,
    "posted": "2026-11-17",
    "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-f13e340726a9?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Sarasota, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "cities": [
-    "Sarasota"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-0103ba039f86?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Cincinnati, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "cities": [
-    "Cincinnati"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-1d7be480a117?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Madison, WI"
-   ],
-   "states": [
-    "WI"
-   ],
-   "cities": [
-    "Madison"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-3387b51ba241?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Pittsburgh, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "cities": [
-    "Pittsburgh"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-33f479672c44?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Milwaukee, WI"
-   ],
-   "states": [
-    "WI"
-   ],
-   "cities": [
-    "Milwaukee"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-3b2c521afadd?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Orlando, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "cities": [
-    "Orlando"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-9bc14ff08fce?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Tampa, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "cities": [
-    "Tampa"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-bcdc6b52c90e?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "St. Louis, MO"
-   ],
-   "states": [
-    "MO"
-   ],
-   "cities": [
-    "St. Louis"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-07047fcbbb7c?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Myrtle Beach, SC"
-   ],
-   "states": [
-    "SC"
-   ],
-   "cities": [
-    "Myrtle Beach"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-377c42dce5a7?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Boston, MA"
-   ],
-   "states": [
-    "MA"
-   ],
-   "cities": [
-    "Boston"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-9f80646651d8?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Ontario, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-b0178570a2f9?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Bowling Green, KY"
-   ],
-   "states": [
-    "KY"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ff261061637f?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "San Jose, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "cities": [
-    "San Francisco"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-16f6c42b9054?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Omaha, NE"
-   ],
-   "states": [
-    "NE"
-   ],
-   "cities": [
-    "Omaha"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-236a45d598c9?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Waco, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-4e89d9808753?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Ann Arbor, MI"
-   ],
-   "states": [
-    "MI"
-   ],
-   "cities": [
-    "Detroit"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-66562d88bf53?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Austin, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "cities": [
-    "Austin"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-90718ec1bd86?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Minneapolis, MN"
-   ],
-   "states": [
-    "MN"
-   ],
-   "cities": [
-    "Minneapolis"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-a6080ae0993a?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Branson, MO"
-   ],
-   "states": [
-    "MO"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-7c72a7fc3e80?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Alexandria, MN"
-   ],
-   "states": [
-    "MN"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-89be4e1979d1?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Newark, NJ"
-   ],
-   "states": [
-    "NJ"
-   ],
-   "cities": [
-    "New York"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ceb1e4c4812a?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Fort Myers, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "cities": [
-    "Fort Myers"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-f31760d2e7f7?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Portland, ME"
-   ],
-   "states": [
-    "ME"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-256496be87f8?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Baltimore/DC, MD"
-   ],
-   "states": [
-    "MD"
-   ],
-   "cities": [
-    "Baltimore"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-6005ac9854fb?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Durham, NC"
-   ],
-   "states": [
-    "NC"
-   ],
-   "cities": [
-    "Raleigh-Durham"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-78b731adbd1e?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Mutual of Omaha Mortgage",
@@ -10760,52 +9958,6 @@
    "company": "Mutual of Omaha Mortgage",
    "title": "Sales Training Program – Reverse Mortgage Loan Officer",
    "places": [
-    "San Diego, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "cities": [
-    "San Diego"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-499772415de1?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Kansas City, MO"
-   ],
-   "states": [
-    "MO"
-   ],
-   "cities": [
-    "Kansas City"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-4b2faf624d6a?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
     "Reno, NV"
    ],
    "states": [
@@ -10852,28 +10004,6 @@
    "company": "Mutual of Omaha Mortgage",
    "title": "Sales Training Program – Reverse Mortgage Loan Officer",
    "places": [
-    "Green Bay",
-    "Independence/Northern, WI"
-   ],
-   "states": [
-    "WI"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-68fecc849839?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
     "Des Moines, IA"
    ],
    "states": [
@@ -10892,253 +10022,6 @@
    "season": null,
    "posted": "2026-11-17",
    "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-900caf375834?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Phoenix, AZ"
-   ],
-   "states": [
-    "AZ"
-   ],
-   "cities": [
-    "Phoenix"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-c2f27c960f37?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Los Angeles, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "cities": [
-    "Los Angeles"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-c3bf403590f3?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Salt Lake City, UT"
-   ],
-   "states": [
-    "UT"
-   ],
-   "cities": [
-    "Salt Lake City"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-fae18162f227?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Richmond, VA"
-   ],
-   "states": [
-    "VA"
-   ],
-   "cities": [
-    "Richmond"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-4a30203f5d28?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Nashville, TN"
-   ],
-   "states": [
-    "TN"
-   ],
-   "cities": [
-    "Nashville"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-57c1121d48f9?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Houston, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "cities": [
-    "Houston"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-953bc169ace4?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "OKC, OK"
-   ],
-   "states": [
-    "OK"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ae7be340b636?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Lexington, KY"
-   ],
-   "states": [
-    "KY"
-   ],
-   "cities": [
-    "Lexington"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ae94bcea2425?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Riverside, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-b52efbfbdda8?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Palm Springs, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-fd95198162b0?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Cleveland, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "cities": [
-    "Cleveland"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-587f2b1ae7cd?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Mutual of Omaha Mortgage",
@@ -11163,94 +10046,6 @@
   },
   {
    "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "The Villages, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-6d72e58bb29b?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Miami, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "cities": [
-    "Miami"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-a195a7dbedfb?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "West Palm Beach, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "cities": [
-    "Miami"
-   ],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-c170778917cc?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "Rochester, MN"
-   ],
-   "states": [
-    "MN"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$100,000/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-c9b741ee2b0a?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Mutual of Omaha Mortgage",
    "title": "Sales Training Program – Reverse Mortgage Loan Officer",
    "places": [
     "San Bernardino, CA"
@@ -11269,6 +10064,289 @@
    "season": null,
    "posted": "2026-11-17",
    "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-0db071b2b23d?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "French Lick, IN"
+   ],
+   "states": [
+    "IN"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-1236ed1d1848?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Chattanooga, TN"
+   ],
+   "states": [
+    "TN"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-1d74351c4ab5?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Athens, GA"
+   ],
+   "states": [
+    "GA"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-23eac0381a52?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Savannah, GA"
+   ],
+   "states": [
+    "GA"
+   ],
+   "cities": [
+    "Savannah"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-2f9c0276e2be?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "St. Cloud, MN"
+   ],
+   "states": [
+    "MN"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-60606b93f72f?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Providence, RI"
+   ],
+   "states": [
+    "RI"
+   ],
+   "cities": [
+    "Providence"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-641d46dd3b90?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Beaufort, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-661b03db29d3?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "San Antonio, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "cities": [
+    "San Antonio"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-79071dbcae60?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Evansville, IN"
+   ],
+   "states": [
+    "IN"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ccacfa5f19d5?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Frederick, MD"
+   ],
+   "states": [
+    "MD"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ce3dcef99675?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Wichita, KS"
+   ],
+   "states": [
+    "KS"
+   ],
+   "cities": [
+    "Wichita"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-e874e782dca3?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "New Haven, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ede6f26d50a0?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Sarasota, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "cities": [
+    "Sarasota"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-0103ba039f86?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Mutual of Omaha Mortgage",
@@ -11319,6 +10397,98 @@
    "company": "Mutual of Omaha Mortgage",
    "title": "Sales Training Program – Reverse Mortgage Loan Officer",
    "places": [
+    "Cincinnati, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "cities": [
+    "Cincinnati"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-1d7be480a117?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Madison, WI"
+   ],
+   "states": [
+    "WI"
+   ],
+   "cities": [
+    "Madison"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-3387b51ba241?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Pittsburgh, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "cities": [
+    "Pittsburgh"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-33f479672c44?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Milwaukee, WI"
+   ],
+   "states": [
+    "WI"
+   ],
+   "cities": [
+    "Milwaukee"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-3b2c521afadd?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
     "Fort Wayne, IN"
    ],
    "states": [
@@ -11362,12 +10532,8 @@
   {
    "company": "Mutual of Omaha Mortgage",
    "title": "Sales Training Program – Reverse Mortgage Loan Officer",
-   "places": [
-    "California"
-   ],
-   "states": [
-    "CA"
-   ],
+   "places": [],
+   "states": [],
    "cities": [],
    "fields": [
     "tech sales",
@@ -11400,6 +10566,29 @@
    "season": null,
    "posted": "2026-11-17",
    "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-732068b00318?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Orlando, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "cities": [
+    "Orlando"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-9bc14ff08fce?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Mutual of Omaha Mortgage",
@@ -11468,6 +10657,431 @@
    "company": "Mutual of Omaha Mortgage",
    "title": "Sales Training Program – Reverse Mortgage Loan Officer",
    "places": [
+    "Tampa, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "cities": [
+    "Tampa"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-bcdc6b52c90e?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "St. Louis, MO"
+   ],
+   "states": [
+    "MO"
+   ],
+   "cities": [
+    "St. Louis"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-07047fcbbb7c?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Myrtle Beach, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "cities": [
+    "Myrtle Beach"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-377c42dce5a7?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Boston, MA"
+   ],
+   "states": [
+    "MA"
+   ],
+   "cities": [
+    "Boston"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-9f80646651d8?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Ontario, CA"
+   ],
+   "states": [
+    "CA"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-b0178570a2f9?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Bowling Green, KY"
+   ],
+   "states": [
+    "KY"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ff261061637f?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "San Jose, CA"
+   ],
+   "states": [
+    "CA"
+   ],
+   "cities": [
+    "San Francisco"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-16f6c42b9054?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Omaha, NE"
+   ],
+   "states": [
+    "NE"
+   ],
+   "cities": [
+    "Omaha"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-236a45d598c9?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Waco, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-4e89d9808753?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Ann Arbor, MI"
+   ],
+   "states": [
+    "MI"
+   ],
+   "cities": [
+    "Detroit"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-66562d88bf53?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Austin, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "cities": [
+    "Austin"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-90718ec1bd86?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Minneapolis, MN"
+   ],
+   "states": [
+    "MN"
+   ],
+   "cities": [
+    "Minneapolis"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-a6080ae0993a?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Branson, MO"
+   ],
+   "states": [
+    "MO"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-7c72a7fc3e80?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Alexandria, MN"
+   ],
+   "states": [
+    "MN"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-89be4e1979d1?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Newark, NJ"
+   ],
+   "states": [
+    "NJ"
+   ],
+   "cities": [
+    "New York"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ceb1e4c4812a?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Fort Myers, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "cities": [
+    "Fort Myers"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-f31760d2e7f7?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Portland, ME"
+   ],
+   "states": [
+    "ME"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-256496be87f8?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Baltimore/DC, MD"
+   ],
+   "states": [
+    "MD"
+   ],
+   "cities": [
+    "Baltimore"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-6005ac9854fb?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Durham, NC"
+   ],
+   "states": [
+    "NC"
+   ],
+   "cities": [
+    "Raleigh-Durham"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-78b731adbd1e?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
     "Toledo, OH"
    ],
    "states": [
@@ -11486,6 +11100,189 @@
    "season": null,
    "posted": "2026-11-17",
    "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-9a0bc4e563da?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "San Diego, CA"
+   ],
+   "states": [
+    "CA"
+   ],
+   "cities": [
+    "San Diego"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-499772415de1?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Kansas City, MO"
+   ],
+   "states": [
+    "MO"
+   ],
+   "cities": [
+    "Kansas City"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-4b2faf624d6a?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Green Bay",
+    "Independence/Northern, WI"
+   ],
+   "states": [
+    "WI"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-68fecc849839?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Phoenix, AZ"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "cities": [
+    "Phoenix"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-c2f27c960f37?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Los Angeles, CA"
+   ],
+   "states": [
+    "CA"
+   ],
+   "cities": [
+    "Los Angeles"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-c3bf403590f3?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Salt Lake City, UT"
+   ],
+   "states": [
+    "UT"
+   ],
+   "cities": [
+    "Salt Lake City"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-fae18162f227?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Richmond, VA"
+   ],
+   "states": [
+    "VA"
+   ],
+   "cities": [
+    "Richmond"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-4a30203f5d28?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Nashville, TN"
+   ],
+   "states": [
+    "TN"
+   ],
+   "cities": [
+    "Nashville"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-57c1121d48f9?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Mutual of Omaha Mortgage",
@@ -11514,6 +11311,29 @@
    "company": "Mutual of Omaha Mortgage",
    "title": "Sales Training Program – Reverse Mortgage Loan Officer",
    "places": [
+    "Houston, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "cities": [
+    "Houston"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-953bc169ace4?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
     "Indianapolis, IN"
    ],
    "states": [
@@ -11532,6 +11352,71 @@
    "season": null,
    "posted": "2026-11-17",
    "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-97cd48bd4f26?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "OKC, OK"
+   ],
+   "states": [
+    "OK"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ae7be340b636?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Lexington, KY"
+   ],
+   "states": [
+    "KY"
+   ],
+   "cities": [
+    "Lexington"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-ae94bcea2425?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Riverside, CA"
+   ],
+   "states": [
+    "CA"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-b52efbfbdda8?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Mutual of Omaha Mortgage",
@@ -11558,6 +11443,94 @@
    "company": "Mutual of Omaha Mortgage",
    "title": "Sales Training Program – Reverse Mortgage Loan Officer",
    "places": [
+    "Palm Springs, CA"
+   ],
+   "states": [
+    "CA"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-fd95198162b0?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Cleveland, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "cities": [
+    "Cleveland"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-587f2b1ae7cd?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "The Villages, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-6d72e58bb29b?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Miami, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "cities": [
+    "Miami"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-a195a7dbedfb?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
     "Dayton, OH"
    ],
    "states": [
@@ -11576,6 +11549,50 @@
    "season": null,
    "posted": "2026-11-17",
    "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-a4e472d5f0b6?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "West Palm Beach, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "cities": [
+    "Miami"
+   ],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-c170778917cc?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Mutual of Omaha Mortgage",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "places": [
+    "Rochester, MN"
+   ],
+   "states": [
+    "MN"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "financial services sales",
+    "fintech sales"
+   ],
+   "kind": "retail-sales",
+   "pay": "$100,000/yr",
+   "season": null,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-c9b741ee2b0a?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Mohawk Industries",
@@ -18825,7 +18842,7 @@
   },
   {
    "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
    "places": [
     "Johnson City, TN"
    ],
@@ -18846,7 +18863,7 @@
   },
   {
    "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
    "places": [
     "Allentown, PA"
    ],
@@ -18869,7 +18886,7 @@
   },
   {
    "company": "Mutual of Omaha Mortgage",
-   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
+   "title": "Sales Training Program – Reverse Mortgage Loan Officer",
    "places": [
     "Detroit, MI"
    ],
@@ -25451,39 +25468,6 @@
    "url": "https://salesjobs.now/jobs/insurance-sales-agent-development-program-8bce6efa4d60?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
-   "company": "Sherwin-Williams",
-   "title": "2026 Management & Sales Training Program",
-   "places": [
-    "Baltimore, MD",
-    "Westminster, MD",
-    "Annapolis, MD",
-    "Timonium, MD",
-    "Dundalk, MD",
-    "Bel Air, MD",
-    "Glen Burnie, MD"
-   ],
-   "states": [
-    "MD"
-   ],
-   "cities": [
-    "Baltimore"
-   ],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$55,100/yr",
-   "season": null,
-   "posted": "2026-06-09",
-   "url": "https://salesjobs.now/jobs/2026-management-sales-training-program-3dfae9dc1221?utm_source=github&utm_medium=new-grad-sales-list",
-   "facts": [
-    "No visa sponsorship"
-   ],
-   "terms": {
-    "visa": "no"
-   }
-  },
-  {
    "company": "Graybar",
    "title": "Sales Trainee",
    "places": [
@@ -25760,35 +25744,6 @@
    "terms": {
     "gpa": 3.5,
     "who": "New college grads, any major"
-   }
-  },
-  {
-   "company": "Sherwin-Williams",
-   "title": "2026 Management & Sales Training Program - Southside Coastal Virginia",
-   "places": [
-    "Virginia Beach, VA",
-    "Norfolk, VA",
-    "Chesapeake, VA"
-   ],
-   "states": [
-    "VA"
-   ],
-   "cities": [
-    "Virginia Beach"
-   ],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "retail-sales",
-   "pay": "$53,000/yr",
-   "season": null,
-   "posted": "2026-03-30",
-   "url": "https://salesjobs.now/jobs/2026-management-sales-training-program-southside-coastal-virginia-5dd50b0ebb38?utm_source=github&utm_medium=new-grad-sales-list",
-   "facts": [
-    "No visa sponsorship"
-   ],
-   "terms": {
-    "visa": "no"
    }
   },
   {

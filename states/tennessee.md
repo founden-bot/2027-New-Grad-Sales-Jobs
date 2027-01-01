@@ -5,7 +5,7 @@ description: "29 open new grad sales jobs and training programs in Tennessee, at
 
 # New grad sales jobs and training programs in Tennessee (2027)
 
-**29 open at 15 companies, newest first. Updated Dec 31, 2026.**
+**29 open at 15 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Tennessee on SalesJobs.Now](https://salesjobs.now/tennessee-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -24,8 +24,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-a77e93b5ea7f?utm_source=github&utm_medium=new-grad-sales-list) | Brownsville, TN |  | Dec 2 |
 | Sherwin-Williams | [Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/management-sales-training-program-floorcovering-3eda9473f5e3?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree by program start · No visa sponsorship | Memphis, TN |  | Nov 30 |
 | Coca-Cola Consolidated | [Trainee Driver Route Sales](https://salesjobs.now/jobs/trainee-driver-route-sales-ead2ba25f449?utm_source=github&utm_medium=new-grad-sales-list) | Johnson City, TN | $168.07/day | Nov 18 |
-| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-1d74351c4ab5?utm_source=github&utm_medium=new-grad-sales-list) | Chattanooga, TN | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-bb2412083dd0?utm_source=github&utm_medium=new-grad-sales-list) | Knoxville, TN | $100,000/yr | Nov 17 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-1d74351c4ab5?utm_source=github&utm_medium=new-grad-sales-list) | Chattanooga, TN | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-57c1121d48f9?utm_source=github&utm_medium=new-grad-sales-list) | Nashville, TN | $100,000/yr | Nov 17 |
 | Coca-Cola Consolidated | [Driver Trainee Route Sales](https://salesjobs.now/jobs/driver-trainee-route-sales-24a5cf0a5ecd?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, TN | $112–$140/day | Nov 17 |
 | Coca-Cola Consolidated | [Driver Trainee Route Sales](https://salesjobs.now/jobs/driver-trainee-route-sales-2146f2e7a3d7?utm_source=github&utm_medium=new-grad-sales-list) | Cookeville, TN | $112–$140/day | Nov 17 |

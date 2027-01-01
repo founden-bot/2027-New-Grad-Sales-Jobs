@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Virginia (2027)"
-description: "37 open new grad sales jobs and training programs in Virginia, at Sherwin-Williams, Kemper, Ryder and others. Updated every day."
+description: "36 open new grad sales jobs and training programs in Virginia, at Sherwin-Williams, Kemper, Ryder and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Virginia (2027)
 
-**37 open at 17 companies, newest first. Updated Dec 31, 2026.**
+**36 open at 17 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Virginia on SalesJobs.Now](https://salesjobs.now/virginia-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -33,8 +33,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Sherwin-Williams | [Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/management-sales-training-program-floorcovering-e3db618f2a18?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Salem, VA |  | Nov 20 |
 | Sherwin-Williams | [Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/management-sales-training-program-floorcovering-3b4e899bd8b9?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Springfield, VA |  | Nov 20 |
 | Sherwin-Williams | [Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/management-sales-training-program-floorcovering-50daea3cfca9?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Richmond, VA |  | Nov 20 |
-| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-4a30203f5d28?utm_source=github&utm_medium=new-grad-sales-list) | Richmond, VA | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-0c791c4bd65d?utm_source=github&utm_medium=new-grad-sales-list) | Fredericksburg, VA | $100,000/yr | Nov 17 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-4a30203f5d28?utm_source=github&utm_medium=new-grad-sales-list) | Richmond, VA | $100,000/yr | Nov 17 |
 | Ryder | [Rental Sales Trainee](https://salesjobs.now/jobs/rental-sales-trainee-499bb372cc99?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders | Richmond, VA | $55,000/yr | Nov 11 |
 | Daikin Applied | [Ignite Sales Development Program - Virginia Beach, VA - July 2027](https://salesjobs.now/jobs/ignite-sales-development-program-virginia-beach-va-july-2027-cdf8deaf6038?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July · No visa sponsorship | Virginia Beach, VA | $34/hr | Nov 11 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-c2b96c973e4e?utm_source=github&utm_medium=new-grad-sales-list) | Richmond, VA |  | Nov 7 |
@@ -48,5 +48,4 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-e978696fb7b9?utm_source=github&utm_medium=new-grad-sales-list) | Farmville, VA |  | Sep 15 |
 | Veritiv | [Sales Trainee, Packaging](https://salesjobs.now/jobs/sales-trainee-packaging-6ffb20885bce?utm_source=github&utm_medium=new-grad-sales-list) | Virginia |  | Sep 4 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-674ca38d08d3?utm_source=github&utm_medium=new-grad-sales-list) | Richmond, VA | $25.00/hr | Jun 4 |
-| Sherwin-Williams | [2026 Management & Sales Training Program - Southside Coastal Virginia](https://salesjobs.now/jobs/2026-management-sales-training-program-southside-coastal-virginia-5dd50b0ebb38?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Virginia Beach, VA and 2 more places | $53,000/yr | Mar 30 |
 | memoryBlue | [High-Tech Sales Development Representative (December 2026 & May 2027 Grads)](https://salesjobs.now/jobs/high-tech-sales-development-representative-december-2026-may-2027-grads-be4dd481eae5?utm_source=github&utm_medium=new-grad-sales-list)<br>December 2026 and May 2027 graduates | Tysons, VA |  | Dec 16, 2022 |

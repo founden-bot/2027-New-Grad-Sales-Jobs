@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Kansas (2027)"
-description: "10 open new grad sales jobs and training programs in Kansas, at Shamrock Trading Corporation, Sherwin-Williams, Steadily and others. Updated every day."
+description: "11 open new grad sales jobs and training programs in Kansas, at Shamrock Trading Corporation, Sherwin-Williams, Steadily and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Kansas (2027)
 
-**10 open at 7 companies, newest first. Updated Dec 31, 2026.**
+**11 open at 8 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Kansas on SalesJobs.Now](https://salesjobs.now/kansas-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| CarMax | [Sales Consultant Trainee - Part Time](https://salesjobs.now/jobs/sales-consultant-trainee-part-time-1fa0cecfc225?utm_source=github&utm_medium=new-grad-sales-list) | Wichita, KS | $7.75–$20/hr | Dec 31 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Mid Kansas District)](https://salesjobs.now/jobs/2027-management-sales-training-program-mid-kansas-district-f0b80ac171ed?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders by program start · No visa sponsorship | Wichita, KS and 1 more place |  | Dec 14 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Springfield District)](https://salesjobs.now/jobs/2027-management-sales-training-program-springfield-district-fcf31406c8e0?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Springfield, MO and 4 more places |  | Dec 7 |
 | Shamrock Trading Corporation | [Business Development Representative - Sales - December 2026 Graduates](https://salesjobs.now/jobs/business-development-representative-sales-december-2026-graduates-117620ebcdf9?utm_source=github&utm_medium=new-grad-sales-list)<br>December 2026 graduates | Overland Park, KS |  | Dec 1 |

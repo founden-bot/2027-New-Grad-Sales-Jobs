@@ -1,11 +1,11 @@
 ---
 title: "CarMax: new grad sales jobs and training programs (2027)"
-description: "18 open new grad sales jobs and training programs at CarMax. Updated every day."
+description: "19 open new grad sales jobs and training programs at CarMax. Updated every day."
 ---
 
 # CarMax: new grad sales jobs and training programs (2027)
 
-**18 open, newest first. Updated Dec 31, 2026.**
+**19 open, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [CarMax on SalesJobs.Now](https://salesjobs.now/platforms/carmax?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| CarMax | [Sales Consultant Trainee - Part Time](https://salesjobs.now/jobs/sales-consultant-trainee-part-time-1fa0cecfc225?utm_source=github&utm_medium=new-grad-sales-list) | Wichita, KS | $7.75–$20/hr | Dec 31 |
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-222e6c63a445?utm_source=github&utm_medium=new-grad-sales-list) | Ft Myers, FL | $20/hr | Dec 28 |
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-ff93645f1d97?utm_source=github&utm_medium=new-grad-sales-list) | Urbandale, IA | $8.76–$20/hr | Dec 11 |
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-943fb31f3480?utm_source=github&utm_medium=new-grad-sales-list) | Torrance, CA | $17.82–$20/hr | Dec 11 |

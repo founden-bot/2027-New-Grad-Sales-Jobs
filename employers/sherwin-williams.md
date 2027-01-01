@@ -1,11 +1,11 @@
 ---
 title: "Sherwin-Williams: new grad sales jobs and training programs (2027)"
-description: "137 open new grad sales jobs and training programs at Sherwin-Williams. Updated every day."
+description: "135 open new grad sales jobs and training programs at Sherwin-Williams. Updated every day."
 ---
 
 # Sherwin-Williams: new grad sales jobs and training programs (2027)
 
-**137 open, newest first. Updated Dec 31, 2026.**
+**135 open, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Sherwin-Williams on SalesJobs.Now](https://salesjobs.now/platforms/sherwin-williams?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 
@@ -144,8 +144,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Sherwin-Williams | [2026 Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/2026-management-sales-training-program-floorcovering-a444b391f8a6?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Tampa, FL and 8 more places |  | Aug 26 |
 | Sherwin-Williams | [2026 Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/2026-management-sales-training-program-floorcovering-2b2187aa1bae?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Durham, NC and 8 more places |  | Aug 26 |
 | Sherwin-Williams | [2027 Management & Sales Training Program (Wyoming)](https://salesjobs.now/jobs/2027-management-sales-training-program-wyoming-e119ca46454d?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Casper, WY and 11 more places |  | Aug 25 |
-| Sherwin-Williams | [2026 Management & Sales Training Program](https://salesjobs.now/jobs/2026-management-sales-training-program-3dfae9dc1221?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Baltimore, MD and 6 more places | $55,100/yr | Jun 9 |
-| Sherwin-Williams | [2026 Management & Sales Training Program - Southside Coastal Virginia](https://salesjobs.now/jobs/2026-management-sales-training-program-southside-coastal-virginia-5dd50b0ebb38?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Virginia Beach, VA and 2 more places | $53,000/yr | Mar 30 |
 | Sherwin-Williams | [2026 Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/2026-management-sales-training-program-floorcovering-cbc22f7f9195?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders by program start · No visa sponsorship | Cincinnati, OH and 6 more places |  | Mar 23 |
 | Sherwin-Williams | [2026 Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/2026-management-sales-training-program-floorcovering-70a802c035ff?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders by program start · No visa sponsorship | Valley View, OH and 7 more places |  | Mar 17 |
 | Sherwin-Williams | [2026 Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/2026-management-sales-training-program-floorcovering-0a44a85345ec?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Downey, CA and 7 more places |  | Dec 11, 2025 |

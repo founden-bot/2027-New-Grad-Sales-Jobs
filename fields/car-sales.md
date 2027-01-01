@@ -1,11 +1,11 @@
 ---
 title: "Car sales jobs for new graduates and training programs (2027)"
-description: "21 open car sales jobs for new graduates and training programs, at CarMax, Mills Auto Group, Ken Garff Automotive Group. Updated every day."
+description: "22 open car sales jobs for new graduates and training programs, at CarMax, Mills Auto Group, Ken Garff Automotive Group. Updated every day."
 ---
 
 # Car sales jobs for new graduates and training programs (2027)
 
-**21 open at 3 companies, newest first. Updated Dec 31, 2026.**
+**22 open at 3 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| CarMax | [Sales Consultant Trainee - Part Time](https://salesjobs.now/jobs/sales-consultant-trainee-part-time-1fa0cecfc225?utm_source=github&utm_medium=new-grad-sales-list) | Wichita, KS | $7.75–$20/hr | Dec 31 |
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-222e6c63a445?utm_source=github&utm_medium=new-grad-sales-list) | Ft Myers, FL | $20/hr | Dec 28 |
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-ff93645f1d97?utm_source=github&utm_medium=new-grad-sales-list) | Urbandale, IA | $8.76–$20/hr | Dec 11 |
 | CarMax | [Sales Consultant Trainee](https://salesjobs.now/jobs/sales-consultant-trainee-943fb31f3480?utm_source=github&utm_medium=new-grad-sales-list) | Torrance, CA | $17.82–$20/hr | Dec 11 |

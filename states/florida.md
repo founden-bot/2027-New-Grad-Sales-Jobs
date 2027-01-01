@@ -5,7 +5,7 @@ description: "69 open new grad sales jobs and training programs in Florida, at S
 
 # New grad sales jobs and training programs in Florida (2027)
 
-**69 open at 19 companies, newest first. Updated Dec 31, 2026.**
+**69 open at 19 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Florida on SalesJobs.Now](https://salesjobs.now/florida-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -40,11 +40,11 @@ Every job here was still on its company's own careers page at our last reading, 
 | Raymond James | [Financial Advisor Trainee (Winter Park, FL)](https://salesjobs.now/jobs/financial-advisor-trainee-winter-park-fl-3057987af567?utm_source=github&utm_medium=new-grad-sales-list) | Winter Park, FL |  | Nov 19 |
 | Raymond James | [AMP Financial Advisor Trainee (Orlando, FL)](https://salesjobs.now/jobs/amp-financial-advisor-trainee-orlando-fl-5d5ed8650f67?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL |  | Nov 19 |
 | Sherwin-Williams | [Management & Sales Training Program (2027)](https://salesjobs.now/jobs/management-sales-training-program-2027-919de0a5d641?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree by program start · No visa sponsorship | Tampa, FL and 2 more places |  | Nov 18 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-4707fcdd9530?utm_source=github&utm_medium=new-grad-sales-list) | Jacksonville, FL | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-0103ba039f86?utm_source=github&utm_medium=new-grad-sales-list) | Sarasota, FL | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-9bc14ff08fce?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-bcdc6b52c90e?utm_source=github&utm_medium=new-grad-sales-list) | Tampa, FL | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-f31760d2e7f7?utm_source=github&utm_medium=new-grad-sales-list) | Fort Myers, FL | $100,000/yr | Nov 17 |
-| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-4707fcdd9530?utm_source=github&utm_medium=new-grad-sales-list) | Jacksonville, FL | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-6d72e58bb29b?utm_source=github&utm_medium=new-grad-sales-list) | The Villages, FL | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-a195a7dbedfb?utm_source=github&utm_medium=new-grad-sales-list) | Miami, FL | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-c170778917cc?utm_source=github&utm_medium=new-grad-sales-list) | West Palm Beach, FL | $100,000/yr | Nov 17 |

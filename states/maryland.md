@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Maryland (2027)"
-description: "22 open new grad sales jobs and training programs in Maryland, at Sherwin-Williams, Kemper, 3 Day Blinds and others. Updated every day."
+description: "21 open new grad sales jobs and training programs in Maryland, at Kemper, Sherwin-Williams, 3 Day Blinds and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Maryland (2027)
 
-**22 open at 12 companies, newest first. Updated Dec 31, 2026.**
+**21 open at 12 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Maryland on SalesJobs.Now](https://salesjobs.now/maryland-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -34,4 +34,3 @@ Every job here was still on its company's own careers page at our last reading, 
 | United Rentals | [Sales Development Program Sales Associate - Trench Safety](https://salesjobs.now/jobs/sales-development-program-sales-associate-trench-safety-c09285164ef0?utm_source=github&utm_medium=new-grad-sales-list) | Hyattsville, MD | $32.65–$48.95/hr | Aug 20 |
 | Freedom Mortgage | [Sales Training Program - Financial Services](https://salesjobs.now/jobs/sales-training-program-financial-services-e9dabecb3b27?utm_source=github&utm_medium=new-grad-sales-list)<br>College graduates with a bachelor's degree · No visa sponsorship | Columbia, MD | $55,000–$65,000/yr | Jul 24 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-9393567a04dc?utm_source=github&utm_medium=new-grad-sales-list) | Baltimore, MD | $32–$46.05/hr | Jun 25 |
-| Sherwin-Williams | [2026 Management & Sales Training Program](https://salesjobs.now/jobs/2026-management-sales-training-program-3dfae9dc1221?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Baltimore, MD and 6 more places | $55,100/yr | Jun 9 |

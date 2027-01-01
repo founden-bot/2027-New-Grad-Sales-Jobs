@@ -5,7 +5,7 @@ description: "12 open new grad sales jobs and training programs in and around Cl
 
 # New grad sales jobs and training programs in Cleveland (2027)
 
-**12 open at 9 companies, newest first. Updated Dec 31, 2026.**
+**12 open at 9 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Cleveland on SalesJobs.Now](https://salesjobs.now/cleveland-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -15,8 +15,8 @@ Every job here was still on its company's own careers page at our last reading, 
 |---|---|---|---|---|
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-8dd3e67f2337?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, OH | $25/hr | Dec 8 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-75a61daba49a?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, OH |  | Dec 1 |
-| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-587f2b1ae7cd?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, OH | $100,000/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-067a703d40e8?utm_source=github&utm_medium=new-grad-sales-list) | Akron, OH | $100,000/yr | Nov 17 |
+| Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-587f2b1ae7cd?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, OH | $100,000/yr | Nov 17 |
 | RR Donnelley | [Sales Associate Development Program](https://salesjobs.now/jobs/sales-associate-development-program-556ce4cedfc9?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July | Cleveland, OH | $50,000–$60,000/yr | Nov 9 |
 | Avery Dennison | [Sales Early Career Program (ECP) Associate](https://salesjobs.now/jobs/sales-early-career-program-ecp-associate-5f45069fbd21?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Mentor, OH | $64,000/yr | Oct 31 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-48d69e537383?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, OH |  | Oct 30 |

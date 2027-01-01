@@ -1,11 +1,11 @@
 ---
 title: "New grad sales jobs and training programs in Baltimore (2027)"
-description: "8 open new grad sales jobs and training programs in and around Baltimore, at Sherwin-Williams, Bank of America, Freedom Mortgage and others. Updated every day."
+description: "7 open new grad sales jobs and training programs in and around Baltimore, at Bank of America, Freedom Mortgage, Kemper and others. Updated every day."
 ---
 
 # New grad sales jobs and training programs in Baltimore (2027)
 
-**8 open at 7 companies, newest first. Updated Dec 31, 2026.**
+**7 open at 7 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Baltimore on SalesJobs.Now](https://salesjobs.now/baltimore-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -20,4 +20,3 @@ Every job here was still on its company's own careers page at our last reading, 
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-5f53c14e17bf?utm_source=github&utm_medium=new-grad-sales-list) | Baltimore, MD |  | Sep 14 |
 | Freedom Mortgage | [Sales Training Program - Financial Services](https://salesjobs.now/jobs/sales-training-program-financial-services-e9dabecb3b27?utm_source=github&utm_medium=new-grad-sales-list)<br>College graduates with a bachelor's degree · No visa sponsorship | Columbia, MD | $55,000–$65,000/yr | Jul 24 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-9393567a04dc?utm_source=github&utm_medium=new-grad-sales-list) | Baltimore, MD | $32–$46.05/hr | Jun 25 |
-| Sherwin-Williams | [2026 Management & Sales Training Program](https://salesjobs.now/jobs/2026-management-sales-training-program-3dfae9dc1221?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Baltimore, MD and 6 more places | $55,100/yr | Jun 9 |

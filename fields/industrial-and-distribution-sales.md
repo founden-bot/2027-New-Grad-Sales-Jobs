@@ -1,11 +1,11 @@
 ---
 title: "Industrial and distribution sales jobs for new graduates and training programs (2027)"
-description: "480 open industrial and distribution sales jobs for new graduates and training programs, at Sherwin-Williams, Penske Truck Leasing, Graybar and others. Updated every day."
+description: "478 open industrial and distribution sales jobs for new graduates and training programs, at Sherwin-Williams, Penske Truck Leasing, Graybar and others. Updated every day."
 ---
 
 # Industrial and distribution sales jobs for new graduates and training programs (2027)
 
-**480 open at 53 companies, newest first. Updated Dec 31, 2026.**
+**478 open at 53 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -110,10 +110,10 @@ Every job here was still on its company's own careers page at our last reading, 
 | Sherwin-Williams | [2027 Management & Sales Training Program - Dallas Fort Worth, TX](https://salesjobs.now/jobs/2027-management-sales-training-program-dallas-fort-worth-tx-f8ed6c21a0e4?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Irving, TX and 14 more places |  | Dec 8 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-6381e93d1d07?utm_source=github&utm_medium=new-grad-sales-list) | Valdosta, GA | $50,000/yr | Dec 8 |
 | Rexel | [2027 Sales & Operations Development Program (Starting June 2027)](https://salesjobs.now/jobs/2027-sales-operations-development-program-starting-june-2027-735bea3e4c90?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts June · GPA 3.0 or higher | Portland, OR |  | Dec 8 |
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-b850154fa83e?utm_source=github&utm_medium=new-grad-sales-list) | Lexington, SC |  | Dec 8 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-8dd3e67f2337?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, OH | $25/hr | Dec 8 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-a6fb4cedac75?utm_source=github&utm_medium=new-grad-sales-list) | Zelienople, PA | $25/hr | Dec 8 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-15c523cd8903?utm_source=github&utm_medium=new-grad-sales-list) | East Windsor, CT | $25/hr | Dec 8 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-b850154fa83e?utm_source=github&utm_medium=new-grad-sales-list) | Lexington, SC |  | Dec 8 |
 | Daikin Applied | [Ignite Sales Development Program - Pittsburgh, PA - July 2027](https://salesjobs.now/jobs/ignite-sales-development-program-pittsburgh-pa-july-2027-078ed3137354?utm_source=github&utm_medium=new-grad-sales-list)<br>Starts July · No visa sponsorship | Pittsburgh, PA | $34/hr | Dec 8 |
 | Continental | [Field Sales Trainee - Passenger & Light Truck Tire](https://salesjobs.now/jobs/field-sales-trainee-passenger-light-truck-tire-8fe7f187dbae?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's graduates, or finishing by August 2027 · No visa sponsorship · Money for moving |  |  | Dec 8 |
 | Sherwin-Williams | [2027 Management & Sales Training Program - Los Angeles District](https://salesjobs.now/jobs/2027-management-sales-training-program-los-angeles-district-715d947837bc?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Los Angeles, CA and 15 more places |  | Dec 7 |
@@ -469,7 +469,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-9393567a04dc?utm_source=github&utm_medium=new-grad-sales-list) | Baltimore, MD | $32–$46.05/hr | Jun 25 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-08c17c5750be?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, OH | $22.00–$25.00/hr | Jun 19 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-27632298d50f?utm_source=github&utm_medium=new-grad-sales-list) | Norton, MA |  | Jun 11 |
-| Sherwin-Williams | [2026 Management & Sales Training Program](https://salesjobs.now/jobs/2026-management-sales-training-program-3dfae9dc1221?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Baltimore, MD and 6 more places | $55,100/yr | Jun 9 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-3ae9c6e94c93?utm_source=github&utm_medium=new-grad-sales-list) | Stevens Point, WI | $25.00/hr | Jun 4 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-674ca38d08d3?utm_source=github&utm_medium=new-grad-sales-list) | Richmond, VA | $25.00/hr | Jun 4 |
 | Shaw Industries | [Commercial Sales Trainee - Connecticut](https://salesjobs.now/jobs/commercial-sales-trainee-connecticut-0d4e434c933a?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent college graduates or early-career professionals · Starts January, 10 weeks · Corporate housing options during training | Cartersville, GA |  | Jun 3 |
@@ -477,7 +476,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Buckeye Corrugated (BCI) | [Sales Business Trainee](https://salesjobs.now/jobs/sales-business-trainee-42d4a2557077?utm_source=github&utm_medium=new-grad-sales-list) | Rochester, NY | $52,000–$60,000/yr | Jun 1 |
 | SunSource | [Technical Sales Development Program](https://salesjobs.now/jobs/technical-sales-development-program-d4f7b6b62903?utm_source=github&utm_medium=new-grad-sales-list)<br>Recent graduates and early-career professionals · Money for moving, where applicable | Minneapolis, MN | $55,000–$60,000/yr | May 4 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-701f2ef6baca?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, OH | $53,000/yr | Apr 9 |
-| Sherwin-Williams | [2026 Management & Sales Training Program - Southside Coastal Virginia](https://salesjobs.now/jobs/2026-management-sales-training-program-southside-coastal-virginia-5dd50b0ebb38?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Virginia Beach, VA and 2 more places | $53,000/yr | Mar 30 |
 | Ryder | [Rental Sales Management Trainee](https://salesjobs.now/jobs/rental-sales-management-trainee-0b2cd41ce53e?utm_source=github&utm_medium=new-grad-sales-list) | Portland, ME |  | Mar 30 |
 | Sherwin-Williams | [2026 Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/2026-management-sales-training-program-floorcovering-cbc22f7f9195?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's degree holders by program start · No visa sponsorship | Cincinnati, OH and 6 more places |  | Mar 23 |
 | TOPPAN Packaging | [Sales Trainee - Flexibles](https://salesjobs.now/jobs/sales-trainee-flexibles-14a7dbf3354c?utm_source=github&utm_medium=new-grad-sales-list) | Charlotte, NC | $61,500–$65,000/yr | Mar 21 |
