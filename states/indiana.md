@@ -5,7 +5,7 @@ description: "29 open new grad sales jobs and training programs in Indiana, at S
 
 # New grad sales jobs and training programs in Indiana (2027)
 
-**29 open at 13 companies, newest first. Updated Jan 1, 2027.**
+**29 open at 13 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Indiana on SalesJobs.Now](https://salesjobs.now/indiana-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -19,7 +19,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Bone Dry Roofing | [Roofing Sales Trainee / Paid Career Development Program](https://salesjobs.now/jobs/roofing-sales-trainee-paid-career-development-program-020ed60279cb?utm_source=github&utm_medium=new-grad-sales-list)<br>High school graduates; no degree needed · Starts February 15, 3 weeks · Lodging during training travel | Indianapolis, IN |  | Dec 15 |
 | Sherwin-Williams | [Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/management-sales-training-program-floorcovering-12cb478f75c0?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Indianapolis, IN |  | Dec 4 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-748a16457b45?utm_source=github&utm_medium=new-grad-sales-list) | Fort Wayne, IN | $20.00/hr | Nov 30 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-a2793ce45ae6?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-a2793ce45ae6?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $25/hr | Nov 25 |
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-c835a996a498?utm_source=github&utm_medium=new-grad-sales-list) | South Bend, IN | $19.00–$22.00/hr | Nov 23 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-ba720230f450?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Nov 19 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-1236ed1d1848?utm_source=github&utm_medium=new-grad-sales-list) | French Lick, IN | $100,000/yr | Nov 17 |

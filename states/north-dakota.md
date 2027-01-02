@@ -5,7 +5,7 @@ description: "2 open new grad sales jobs and training programs in North Dakota, 
 
 # New grad sales jobs and training programs in North Dakota (2027)
 
-**2 open at 2 companies, newest first. Updated Jan 1, 2027.**
+**2 open at 2 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [North Dakota on SalesJobs.Now](https://salesjobs.now/programs?state=north-dakota&utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

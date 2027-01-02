@@ -5,7 +5,7 @@ description: "8 open new grad sales jobs and training programs at UnitedHealth G
 
 # UnitedHealth Group: new grad sales jobs and training programs (2027)
 
-**8 open, newest first. Updated Jan 1, 2027.**
+**8 open, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [UnitedHealth Group on SalesJobs.Now](https://salesjobs.now/platforms/unitedhealth-group?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 

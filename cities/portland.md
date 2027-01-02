@@ -5,7 +5,7 @@ description: "6 open new grad sales jobs and training programs in and around Por
 
 # New grad sales jobs and training programs in Portland (2027)
 
-**6 open at 6 companies, newest first. Updated Jan 1, 2027.**
+**6 open at 6 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Portland on SalesJobs.Now](https://salesjobs.now/portland-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

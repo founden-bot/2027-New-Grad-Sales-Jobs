@@ -5,7 +5,7 @@ description: "10 open new grad sales jobs and training programs at Coca-Cola Con
 
 # Coca-Cola Consolidated: new grad sales jobs and training programs (2027)
 
-**10 open, newest first. Updated Jan 1, 2027.**
+**10 open, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Coca-Cola Consolidated on SalesJobs.Now](https://salesjobs.now/platforms/coca-cola-consolidated?utm_source=github&utm_medium=new-grad-sales-list) says how it hires and pays.
 

@@ -2,7 +2,7 @@
 
 Open US jobs whose company trains you to sell: sales development programs, rotational programs, trainee jobs and seats kept for new graduates. These are normal paid jobs whose first months are training.
 
-**1,083 open jobs at 109 companies in all 50 states and the District of Columbia. Updated Jan 1, 2027.**
+**1,083 open jobs at 109 companies in all 50 states and the District of Columbia. Updated Jan 2, 2027.**
 
 [SalesJobs.Now](https://salesjobs.now/programs?utm_source=github&utm_medium=new-grad-sales-list) reads the companies' own careers pages every day and this list follows once a day. Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. Pay is shown only where the posting states it (564 of them do).
 
@@ -172,12 +172,12 @@ The field is what the company sells.
 | Graybar | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-748a16457b45?utm_source=github&utm_medium=new-grad-sales-list) | Fort Wayne, IN | $20.00/hr | Nov 30 |
 | Applied Industrial Technologies | [Sales and Management Trainee - COMET](https://salesjobs.now/jobs/sales-and-management-trainee-comet-cdf8c48ae1ff?utm_source=github&utm_medium=new-grad-sales-list) | Tonawanda, NY |  | Nov 30 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-d1d233c74008?utm_source=github&utm_medium=new-grad-sales-list) | Clare, MI | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-5537a41ef38b?utm_source=github&utm_medium=new-grad-sales-list) | Rockford, IL | $25/hr | Nov 26 |
 | JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-97810ca974b1?utm_source=github&utm_medium=new-grad-sales-list) | Wadsworth, IL | $25/hr | Nov 26 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-10211cd6a0e9?utm_source=github&utm_medium=new-grad-sales-list) | Bloomington, IL | $25/hr | Nov 26 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-a2793ce45ae6?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-ddb05bcda29e?utm_source=github&utm_medium=new-grad-sales-list) | De Pere, WI | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list) | Wyoming, MI | $25/hr | Nov 26 |
 | BBI Logistics | [Account Executive - May 2027 Grads](https://salesjobs.now/jobs/account-executive-may-2027-grads-dfce5d15606d?utm_source=github&utm_medium=new-grad-sales-list)<br>May 2027 graduates |  | up to $137,000/yr | Nov 26 |
 | BBI Logistics | [Account Executive - December 2026 Grads](https://salesjobs.now/jobs/account-executive-december-2026-grads-850808ac0711?utm_source=github&utm_medium=new-grad-sales-list)<br>December 2026 graduates | Columbus, OH | up to $137,000/yr | Nov 26 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-5537a41ef38b?utm_source=github&utm_medium=new-grad-sales-list) | Rockford, IL | $25/hr | Nov 25 |
 | 3MG Roofing & Solar | [Roofing Sales Trainee](https://salesjobs.now/jobs/roofing-sales-trainee-721f6601e4f3?utm_source=github&utm_medium=new-grad-sales-list) | Orlando, FL | $34,000/yr | Nov 25 |
 | United Rentals | [Sales Development Program Sales Associate - Fluid Solutions](https://salesjobs.now/jobs/sales-development-program-sales-associate-fluid-solutions-50703f049248?utm_source=github&utm_medium=new-grad-sales-list) | Branch SAO San Antonio, TX |  | Nov 24 |
 | 3 Day Blinds | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-0f5ee4a90ff5?utm_source=github&utm_medium=new-grad-sales-list) | Monroe Township, NJ | $68,200–$87,100/yr | Nov 24 |

@@ -5,7 +5,7 @@ description: "384 open account executive jobs for new graduates and training pro
 
 # Account executive jobs for new graduates and training programs (2027)
 
-**384 open at 48 companies, newest first. Updated Jan 1, 2027.**
+**384 open at 48 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -138,9 +138,9 @@ Every job here was still on its company's own careers page at our last reading, 
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-6a8e80a1ccdf?utm_source=github&utm_medium=new-grad-sales-list) | Tulsa, OK |  | Dec 8 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-4027900dd460?utm_source=github&utm_medium=new-grad-sales-list) | Eagan, MN | $25/hr | Dec 8 |
 | Red Bull | [Inside Sales Trainee](https://salesjobs.now/jobs/inside-sales-trainee-c973d9d516f7?utm_source=github&utm_medium=new-grad-sales-list) | Denver, CO | $41,600–$62,400/yr | Dec 8 |
+| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-15c523cd8903?utm_source=github&utm_medium=new-grad-sales-list) | East Windsor, CT | $25/hr | Dec 8 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-8dd3e67f2337?utm_source=github&utm_medium=new-grad-sales-list) | Cleveland, OH | $25/hr | Dec 8 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-a6fb4cedac75?utm_source=github&utm_medium=new-grad-sales-list) | Zelienople, PA | $25/hr | Dec 8 |
-| Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-15c523cd8903?utm_source=github&utm_medium=new-grad-sales-list) | East Windsor, CT | $25/hr | Dec 8 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-b850154fa83e?utm_source=github&utm_medium=new-grad-sales-list) | Lexington, SC |  | Dec 8 |
 | Continental | [Field Sales Trainee - Passenger & Light Truck Tire](https://salesjobs.now/jobs/field-sales-trainee-passenger-light-truck-tire-8fe7f187dbae?utm_source=github&utm_medium=new-grad-sales-list)<br>Bachelor's graduates, or finishing by August 2027 · No visa sponsorship · Money for moving |  |  | Dec 8 |
 | Red Bull | [Sales Trainee](https://salesjobs.now/jobs/sales-trainee-fd346e3514c7?utm_source=github&utm_medium=new-grad-sales-list) | Worcester, MA |  | Dec 7 |

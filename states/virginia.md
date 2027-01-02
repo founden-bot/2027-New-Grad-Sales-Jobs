@@ -5,7 +5,7 @@ description: "36 open new grad sales jobs and training programs in Virginia, at 
 
 # New grad sales jobs and training programs in Virginia (2027)
 
-**36 open at 17 companies, newest first. Updated Jan 1, 2027.**
+**36 open at 17 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Virginia on SalesJobs.Now](https://salesjobs.now/virginia-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 

@@ -1,7 +1,7 @@
 {
  "source": "SalesJobs.Now (https://salesjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "jobs": [
   {
    "company": "Red Bull",
@@ -5030,6 +5030,28 @@
    "company": "Penske Truck Leasing",
    "title": "Sales and Operations Management Trainee",
    "places": [
+    "East Windsor, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "cities": [
+    "Hartford"
+   ],
+   "fields": [
+    "logistics sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": "$25/hr",
+   "season": null,
+   "posted": "2026-12-08",
+   "url": "https://salesjobs.now/jobs/sales-and-operations-management-trainee-15c523cd8903?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "Penske Truck Leasing",
+   "title": "Sales and Operations Management Trainee",
+   "places": [
     "Cleveland, OH"
    ],
    "states": [
@@ -5067,28 +5089,6 @@
    "season": null,
    "posted": "2026-12-08",
    "url": "https://salesjobs.now/jobs/sales-and-operations-management-trainee-a6fb4cedac75?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "Penske Truck Leasing",
-   "title": "Sales and Operations Management Trainee",
-   "places": [
-    "East Windsor, CT"
-   ],
-   "states": [
-    "CT"
-   ],
-   "cities": [
-    "Hartford"
-   ],
-   "fields": [
-    "logistics sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": "$25/hr",
-   "season": null,
-   "posted": "2026-12-08",
-   "url": "https://salesjobs.now/jobs/sales-and-operations-management-trainee-15c523cd8903?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "Penske Truck Leasing",
@@ -7285,6 +7285,25 @@
    "company": "JX Enterprises",
    "title": "Business Development Trainee",
    "places": [
+    "Rockford, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "cities": [],
+   "fields": [
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-development",
+   "pay": "$25/hr",
+   "season": null,
+   "posted": "2026-11-26",
+   "url": "https://salesjobs.now/jobs/business-development-trainee-5537a41ef38b?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "JX Enterprises",
+   "title": "Business Development Trainee",
+   "places": [
     "Wadsworth, IL"
    ],
    "states": [
@@ -7299,6 +7318,46 @@
    "season": null,
    "posted": "2026-11-26",
    "url": "https://salesjobs.now/jobs/business-development-trainee-97810ca974b1?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "JX Enterprises",
+   "title": "Business Development Trainee",
+   "places": [
+    "De Pere, WI"
+   ],
+   "states": [
+    "WI"
+   ],
+   "cities": [],
+   "fields": [
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-development",
+   "pay": "$25/hr",
+   "season": null,
+   "posted": "2026-11-26",
+   "url": "https://salesjobs.now/jobs/business-development-trainee-ddb05bcda29e?utm_source=github&utm_medium=new-grad-sales-list"
+  },
+  {
+   "company": "JX Enterprises",
+   "title": "Business Development Trainee",
+   "places": [
+    "Wyoming, MI"
+   ],
+   "states": [
+    "MI"
+   ],
+   "cities": [
+    "Grand Rapids"
+   ],
+   "fields": [
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-development",
+   "pay": "$25/hr",
+   "season": null,
+   "posted": "2026-11-26",
+   "url": "https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "JX Enterprises",
@@ -7323,22 +7382,20 @@
    "company": "JX Enterprises",
    "title": "Business Development Trainee",
    "places": [
-    "Indianapolis, IN"
+    "Elmhurst, IL"
    ],
    "states": [
-    "IN"
+    "IL"
    ],
-   "cities": [
-    "Indianapolis"
-   ],
+   "cities": [],
    "fields": [
     "industrial and distribution sales"
    ],
    "kind": "sales-development",
-   "pay": "$25/hr",
+   "pay": "$27/hr",
    "season": null,
    "posted": "2026-11-26",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-a2793ce45ae6?utm_source=github&utm_medium=new-grad-sales-list"
+   "url": "https://salesjobs.now/jobs/business-development-trainee-87949c11a6d0?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "BBI Logistics",
@@ -7442,65 +7499,6 @@
    "company": "JX Enterprises",
    "title": "Business Development Trainee",
    "places": [
-    "Rockford, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "cities": [],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": "$25/hr",
-   "season": null,
-   "posted": "2026-11-25",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-5537a41ef38b?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "JX Enterprises",
-   "title": "Business Development Trainee",
-   "places": [
-    "De Pere, WI"
-   ],
-   "states": [
-    "WI"
-   ],
-   "cities": [],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": "$25/hr",
-   "season": null,
-   "posted": "2026-11-25",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-ddb05bcda29e?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "JX Enterprises",
-   "title": "Business Development Trainee",
-   "places": [
-    "Wyoming, MI"
-   ],
-   "states": [
-    "MI"
-   ],
-   "cities": [
-    "Grand Rapids"
-   ],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": "$25/hr",
-   "season": null,
-   "posted": "2026-11-25",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-e6d74746e226?utm_source=github&utm_medium=new-grad-sales-list"
-  },
-  {
-   "company": "JX Enterprises",
-   "title": "Business Development Trainee",
-   "places": [
     "Bolingbrook, IL"
    ],
    "states": [
@@ -7522,20 +7520,22 @@
    "company": "JX Enterprises",
    "title": "Business Development Trainee",
    "places": [
-    "Elmhurst, IL"
+    "Indianapolis, IN"
    ],
    "states": [
-    "IL"
+    "IN"
    ],
-   "cities": [],
+   "cities": [
+    "Indianapolis"
+   ],
    "fields": [
     "industrial and distribution sales"
    ],
    "kind": "sales-development",
-   "pay": "$27/hr",
+   "pay": "$25/hr",
    "season": null,
    "posted": "2026-11-25",
-   "url": "https://salesjobs.now/jobs/business-development-trainee-87949c11a6d0?utm_source=github&utm_medium=new-grad-sales-list"
+   "url": "https://salesjobs.now/jobs/business-development-trainee-a2793ce45ae6?utm_source=github&utm_medium=new-grad-sales-list"
   },
   {
    "company": "3MG Roofing & Solar",

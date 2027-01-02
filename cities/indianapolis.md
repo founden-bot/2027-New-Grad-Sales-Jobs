@@ -5,7 +5,7 @@ description: "14 open new grad sales jobs and training programs in and around In
 
 # New grad sales jobs and training programs in Indianapolis (2027)
 
-**14 open at 10 companies, newest first. Updated Jan 1, 2027.**
+**14 open at 10 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Indianapolis on SalesJobs.Now](https://salesjobs.now/indianapolis-sales-jobs/training-programs?utm_source=github&utm_medium=new-grad-sales-list) has the same jobs with filters.
 
@@ -16,7 +16,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Sherwin-Williams | [2027 Management & Sales Training Program - Greenwood](https://salesjobs.now/jobs/2027-management-sales-training-program-greenwood-0f29c58f58b3?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Greenwood, IN and 7 more places | $53,000.00/yr | Dec 17 |
 | Bone Dry Roofing | [Roofing Sales Trainee / Paid Career Development Program](https://salesjobs.now/jobs/roofing-sales-trainee-paid-career-development-program-020ed60279cb?utm_source=github&utm_medium=new-grad-sales-list)<br>High school graduates; no degree needed · Starts February 15, 3 weeks · Lodging during training travel | Indianapolis, IN |  | Dec 15 |
 | Sherwin-Williams | [Management & Sales Training Program - Floorcovering](https://salesjobs.now/jobs/management-sales-training-program-floorcovering-12cb478f75c0?utm_source=github&utm_medium=new-grad-sales-list)<br>No visa sponsorship | Indianapolis, IN |  | Dec 4 |
-| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-a2793ce45ae6?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $25/hr | Nov 26 |
+| JX Enterprises | [Business Development Trainee](https://salesjobs.now/jobs/business-development-trainee-a2793ce45ae6?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $25/hr | Nov 25 |
 | Kemper | [Insurance Agent Trainee](https://salesjobs.now/jobs/insurance-agent-trainee-ba720230f450?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN |  | Nov 19 |
 | Mutual of Omaha Mortgage | [Sales Training Program – Reverse Mortgage Loan Officer](https://salesjobs.now/jobs/sales-training-program-reverse-mortgage-loan-officer-97cd48bd4f26?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $100,000/yr | Nov 17 |
 | Penske Truck Leasing | [Sales and Operations Management Trainee](https://salesjobs.now/jobs/sales-and-operations-management-trainee-edf2f157aa1b?utm_source=github&utm_medium=new-grad-sales-list) | Indianapolis, IN | $25/hr | Nov 11 |
