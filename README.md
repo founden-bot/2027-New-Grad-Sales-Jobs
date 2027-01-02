@@ -13,6 +13,7 @@ Ask three things before you sign: where you will work after training, what you e
 - Still studying? Sales internships have their own list: [Sales Internships, Summer 2027](https://github.com/founden-bot/Summer-2027-Sales-Internships)
 - Looking in Europe? Its graduate sales jobs and internships have their own list: [Sales Internships and Graduate Sales Jobs in Europe, 2027](https://github.com/founden-bot/Europe-Sales-Internships-Graduate-Jobs-2027)
 - Looking for a permanent role? [Remote US sales development jobs](https://salesjobs.now/?work=sales-development&remote=1&sort=recent&country=US&utm_source=github&utm_medium=new-grad-sales-list#live-roles) or [compare roles and countries](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?role=sdr&country=US).
+- 2027 Q1 pay & prep: [Entry-Level SDR/BDR OTE Guide](https://salesjobs.now/ote/sdr-bdr?utm_source=github&utm_medium=new-grad-sales-list) · [Sales Quota & Split Benchmarks](https://salesjobs.now/sales-quota-benchmarks?utm_source=github&utm_medium=new-grad-sales-list) · [Free Sales Interview Drills](https://salesjobs.now/sales-interview-practice?utm_source=github&utm_medium=new-grad-sales-list) · [Sales Job-Search Tools](https://salesjobs.now/sales-job-search-tools?utm_source=github&utm_medium=new-grad-sales-list)
 - New sales jobs by email, free: [salesjobs.now](https://salesjobs.now/?utm_source=github&utm_medium=new-grad-sales-list)
 - The same list as data: [data/jobs.json](data/jobs.json), free to reuse with credit (CC BY 4.0)
 
